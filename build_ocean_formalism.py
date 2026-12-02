@@ -1042,10 +1042,11 @@ whose frame part is the teleparallel equivalent of General Relativity; the same
 law carries light and the other carriers and, if the field that gives mass does
 not respond to the rulers' overall scale, allows exactly three families of
 matter. A galaxy and the eddy of the medium around it are one region, and the
-energy rebuilt in the eddy, built from the Ocean the galaxy's own loans leave free,
+energy rebuilt in the eddy, built from the Ocean left free by the loans the galaxy's builds hold,
 with one limit, gives the baryonic Tully--Fisher and radial acceleration relations
 galaxy by galaxy; the limit has not followed the slowing of the expansion over
-eleven billion years. With the Ocean's own content and expansion, the microwave
+eleven billion years. With the Ocean's own content and expansion, and departures
+in the amount the measured distances and peaks read, the microwave
 background's peaks fall where they are measured, in place and in height.
 Neutrinoless double-beta
 decay must occur, and there is no light sterile neutrino.
@@ -1101,7 +1102,7 @@ exists apart from it, beside it or beyond it.
 
 What we call matter is the Ocean's own energy, gathered and circulating in
 place. What physics calls a particle is not an object but a pattern the Ocean
-keeps re-making. When a particle ``moves'', the place where the pattern is
+keeps re-making. When it ``moves'', the place where the pattern is
 re-made has shifted, the way a wave crosses a stadium while nobody leaves their
 seat. Light is a ripple in the same medium. A galaxy is a vast region of
 gathered energy and current. Every pattern exists against, alongside or within
@@ -1491,11 +1492,13 @@ the settled Ocean as its own is the energy of the Ocean's flow, which comes from
 the builds and powers the plexus, with no potential beside it. It withdrew the eleventh's reading of
 an eddy's limit as the most one place can have on loan: the Earth's builds hold far more
 on loan at the Earth's own place. Every build in an eddy holds its own loan, and
-the builds holding their loans are what hold the eddy up, as the eleventh found; only the ceiling is withdrawn. As matter thins out the expansion
-slows, but it levels off at a steady rate set by the energy of the Ocean's flow.
-The one speed times that steady rate is an acceleration, $5.8$ to
-$6.2 \times 10^{-10}\,\mathrm{m\,s^{-2}}$, and the eddy's limit, about
-$1.2 \times 10^{-10}\,\mathrm{m\,s^{-2}}$, is measured at about a fifth of it. The
+the builds holding their loans are what hold the eddy up, as the eleventh found; only the ceiling is withdrawn. It found that as matter thins out the expansion
+slows, but levels off at a steady rate set by the energy of the Ocean's flow
+(the thirteenth found the supply falling short first).
+The one speed times that steady rate was an acceleration of $5.8$ to
+$6.2 \times 10^{-10}\,\mathrm{m\,s^{-2}}$ ($5.5$ to $5.7$ at the fourteenth's
+expansion rate), and the eddy's limit, about
+$1.2 \times 10^{-10}\,\mathrm{m\,s^{-2}}$, was measured at about a fifth of it. The
 candidate for why is that one thing sets both: the flow's energy, acting
 through the plexus it powers. How the plexus brings the builds' loans at every eddy's
 center to the same amount is not known. It also gave the eddy a
@@ -1519,8 +1522,7 @@ measurements as well as the standard dark-matter account does, where superfluid
 dark matter failed (Section~\ref{sec:galactic}). It also fitted the eddy to $153$ real
 galaxies one by one, and the form the framework had used, set by a galaxy's
 total mass alone, failed. The eddy now answers at each place to the galaxy's own
-turning there, and is built only from the Ocean the galaxy's own loans leave
-free. With one limit for every galaxy, it does nearly as well as the measured
+turning there, and is built only from the Ocean left free by the loans the galaxy's builds hold. With one limit for every galaxy, it does nearly as well as the measured
 radial acceleration relation itself (Section~\ref{sec:galactic}). It also checked
 the settled Ocean's slow thinning against how the observable universe has actually
 expanded. Measured against the DESI survey's galaxy distances and three sets of
@@ -1531,9 +1533,9 @@ the same result without it (Section~\ref{sec:withinbeat}). Where the framework
 had used numbers fitted by the standard account, it now uses measurements
 instead. The expansion history used to test the eddy's limit in distant
 galaxies, and the settled Ocean's share of the expansion, which sets the flow's
-energy, now come from that same fit to the measured expansion. The Hubble
-constant now comes only from its direct measurements
-(Section~\ref{sec:galactic}).
+energy, now come from that same fit to the measured expansion. The expansion
+rate today came only from its direct measurements
+(the fourteenth takes it from the Ocean's own content).
 The analyses, their data and
 the fits are published with this version, in the repository's milky-way, sparc
 and expansion folders, so anyone can rerun them. And it draws how a
@@ -1543,7 +1545,8 @@ pattern's one speed is shared between its travel and its own rhythm
 \medskip
 \noindent
 \textbf{The fourteenth} is the one this version records. It computed the
-microwave background's spectrum with the Ocean's own content and expansion, and
+microwave background's spectrum by the standard calculation, given the Ocean's
+own content and expansion, and
 the peaks come out where they are measured, in place and in height. The
 measured distances read the departures at about $5.2$ times the energy of
 ordinary matter and the peaks' heights at about $5.4$, and the two agree, so the
@@ -1553,11 +1556,8 @@ distance sound traveled before the light was set free; the framework had taken
 it from nearby distances, which read it higher, and that difference is open.
 The relation that gives the strength of gravity from the electron mass is read
 with the settled Ocean's own steady rate in place of the standard account's
-cosmological constant. And it gives a candidate for what makes the phase's
-departures: what the builds of the first pairs hold on loan at the second build,
-which has no settled Ocean to return to. With the measured amount, that gives
-the Ocean's amount $v$ its first value, of order a GeV. The calculations are
-published with this version, in the repository's peaks and departures folders.
+cosmological constant. The calculations are
+published with this version, in the repository's peaks folder.
 
 \medskip
 \noindent
@@ -1617,20 +1617,20 @@ disturbance and not to the medium, it is the size of a storm, not a second
 setting of the air.
 
 Where it stands: an eddy that answers at each distance to the galaxy's stars and
-gas inside it, built from the Ocean the galaxy's own loans leave free, with one
+gas inside it, built from the Ocean left free by the loans the galaxy's builds hold, with one
 limit,
 fits the rotation of $153$ nearby galaxies one by one nearly as well as the
 measured radial acceleration relation, and the Milky Way's up-and-down motions
 about as well as dark matter (Section~\ref{sec:galactic}). Two things are not
 done: showing that the Ocean's law makes and holds such an eddy, and what sets
 its size; and deriving the limit. The limit is where the gap sits: the galaxy's
-own turning at which its loans tie up half the Ocean that can be lent. It is about a
+own turning at which the loans its builds hold tie up half the Ocean that can be lent. It is about a
 fifth of the acceleration made from the one speed and the expansion's steady
 rate, and it has not changed in eleven billion years. The candidate for what sets
 it is the energy of the Ocean's flow, acting through the plexus it powers, a
 property of the medium's state rather than a setting with no reason behind it.
-How much of it can be lent is not known, and the limit's value is taken from
-measurement. Until it is derived, the gap stays on this list.
+How much of it can be lent, about one part in forty-four, is read from the
+limit's measured value, not derived. Until it is derived, the gap stays on this list.
 
 \noindent
 \textbf{The strength of gravity.} Gravity is extraordinarily weak. Between two
@@ -1691,9 +1691,9 @@ No independent particulate entities are posited. An excitation of the medium
 that is localized in the sense of Section~\ref{sec:threshold} is called a
 \emph{localized excitation}; one that is not is a \emph{coherent excitation}.
 ``Matter'' and ``the matter sector'' denote the localized
-population of the one medium, never a second substance. Particle-like behavior
---- the exchange of energy, momentum and charge in whole units at a single point
---- is treated as a property of how excitations of a quantum field interact,
+population of the one medium, never a second substance. The
+exchange of energy, momentum and charge in whole units at a single point, which
+physics reads as the mark of a particle, is treated as a property of how excitations of a quantum field interact,
 not as evidence of objects (Section~\ref{sec:threshold}). The word
 ``particle'' appears only when describing other work, and is marked as that
 work's term. Two tags mark status: \textbf{[Candidate]}, a reading the framework
@@ -1746,10 +1746,19 @@ other part of the Ocean's own field. Its rate of turning is that place's clock,
 and the flow runs along its slope. It has no wave of its own. Not the phase of a
 wave.
 \item[The settled Ocean] The Ocean as the build keeps it by default: its amount
-held at $v$ and its phase turned at each place, borrowing nothing. Matter
-borrows from it, and it moves in rivers and turns in eddies. Its energy per
+held at $v$ and its phase turned at each place, borrowing nothing. Its energy per
 volume, the flow's energy, stays fixed as it expands while the builds supply it
 (Section~\ref{sec:withinbeat}).
+\item[Departures] A category of patterns, built in the build like every pattern,
+that are neither settled Ocean nor matter. Settled Ocean is the build's default;
+departures are not. The Ocean's rivers and eddies are two types
+(Section~\ref{sec:galactic}). Departures have no pressure of their own, do not
+ring with the sound the light carries, and thin as the Ocean grows
+(Section~\ref{sec:lawopen}).
+\item[The density differences] The small differences of density from place to
+place with which a beat begins, about one part in $10^{5}$: where the Ocean was
+built a little earlier or later. They are differences of density, not a stretch
+or a squeeze, and later gathered into galaxies (Section~\ref{sec:acrossbeats}).
 \item[Flow] The Ocean's own motion, described by the medium four-velocity
 $u^{\mu}$. Flow is not limited by the carrying speed $c_{s}$; where it
 outruns $c_{s}$ for an observer, there is a horizon (Section~\ref{sec:onespeed}).
@@ -1781,7 +1790,7 @@ can be scrambled; the state is not destroyed.
 and charge. Two patterns of the same form can carry very different amounts.
 The conserved carried quantities are what survives annihilation, Hawking
 radiation and a beat transition.
-\item[Excitation] The Ocean's departure from its background state at some
+\item[Excitation] A change of the Ocean from its background state at some
 location: a pattern together with what it carries. Matter and light are
 excitations; so is a galaxy.
 \item[Light] A free wave of the plexus, all of its carrying speed spent in
@@ -1796,7 +1805,9 @@ fluid (Appendix~\ref{sec:beatrebuild}).
 loosened and cooled enough to be a gas no longer. ``Normal'' means only that:
 an ordinary fluid, not a gas, and not yet built. It is the same at every place.
 The build builds the Ocean out of it nearly all at once, and with the first
-build, time and the new beat begin. The light it is built into is the microwave
+build, time and the new beat begin. The first build makes pairs from it, and
+almost every pair meets and returns to light; on the candidate of
+Section~\ref{sec:withinbeat}, that light is the microwave
 background (Section~\ref{sec:antimatter}, Appendix~\ref{sec:beatrebuild}).
 \item[Healing length] The shortest distance over which the Ocean's own amount
 can bend before it springs back: the width of a dent, near the Planck length,
@@ -1888,8 +1899,9 @@ the dynamo, and nothing but the plexus draws on this energy
 (Section~\ref{sec:lawrules}). Its size is the beat's, taken from measurement.
 \item[The expansion rate] How fast the Ocean flows apart (Section~\ref{sec:withinbeat}).
 Its value today, $H_{0}$, is what other work calls the Hubble constant. It is not
-constant: it falls while matter dominates and levels off at a steady rate set by
-the flow's energy. This framework takes its value today from its own content,
+constant: it falls while matter dominates. While the builds supply the flow it would
+level off at a steady rate set by the flow's energy; the supply has fallen short
+for the last $1.3$ to $2.9$ billion years (Section~\ref{sec:withinbeat}). This framework takes its value today from its own content,
 about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ (Section~\ref{sec:withinbeat}).
 \item[Gravity] The uneven making of time: each place makes its own time, slower
 where there is more to rebuild, and each rebuild leans toward the slower side,
@@ -1921,7 +1933,7 @@ settled Ocean's fall.
 \item[Eddy] A region of the Ocean's current, set going by a larger current and
 then holding itself, in which a galaxy sits; far bigger than the galaxy. It acts
 through the energy of the build in it, which adds to the load, and it is built
-only from the Ocean the galaxy's own loans leave free (Section~\ref{sec:galactic}).
+only from the Ocean left free by the loans the galaxy's builds hold (Section~\ref{sec:galactic}).
 \item[Swirl in time] The eddy's uneven making of time: each build within it
 leans and slows toward where there is more to rebuild, more so toward its
 center. Rotation in one plane is a swirl in space.
@@ -1957,10 +1969,9 @@ which the Heartbeat belongs.
 \section{The Field Equation}\label{sec:field}
 
 The governing equation for the ``Ocean'' metric is formulated as Einstein
-geometry coupled to a dynamic scalar vacuum medium. The central revision
-relative to the original formulation is that the viscous response is treated as
-a \emph{stress contribution} rather than as a replacement for the geometric
-Einstein tensor:
+geometry coupled to a dynamic scalar vacuum medium. The viscous
+response is treated as a \emph{stress contribution} beside the geometric
+Einstein tensor, not as a replacement for it:
 \begin{equation}
 \Gmn + P(\phi)\,\gmn \;=\; \kappa(\phi)\Big[\,\Tmat + \Tphi + \Pimn \,\Big],
 \qquad
@@ -2060,8 +2071,7 @@ itself, so the phase has no potential and no gap, and the mass-gap entry of
 the table in Section~\ref{sec:threshold} vanishes for it. In a laboratory
 superfluid the phase's long-wavelength excitation is a sound wave; in the Ocean
 the build holds the phase's turning fixed (Section~\ref{sec:lawrules}), so a
-ripple of the turning cannot form, and what departs from the settled phase is
-carried with the Ocean's flow instead of traveling as sound. The excitation of
+ripple of the turning cannot form, and what differs from the settled turning is carried with the Ocean's flow instead of traveling as sound. The excitation of
 the modulus is heavy: it is the amount mode, whose minimum energy is the cost
 of a dent, near the Planck energy (Section~\ref{sec:lawrules}), far beyond
 reach. The localized excitations of Section~\ref{sec:threshold} are patterns on
@@ -2108,7 +2118,7 @@ about one part in $10^{23}$ (Section~\ref{sec:onespeed}), the ratio
 $a = 2\mu^{2}/(\lambda v^{2})$ must lie below about $10^{-23}$. In the build's terms
 the phase has no wave of its own (Section~\ref{sec:lawrules}), and the one-speed
 test falls to the plexus, which carries light and matter alike; what remains of
-stiffness is that the amount's departure from $v$, the fraction $a/2$, is far
+stiffness is that the amount's shift from $v$, the fraction $a/2$, is far
 too small to be seen. There is
 no separate phase rate to set beyond that: time is made in the build, so the
 turning cannot be fast or slow against any outside clock, and a change that
@@ -2163,9 +2173,11 @@ scalar field rather than a universal constant:
 The \emph{Heartbeat} hypothesis proposes that the scalar field evolves through
 the phases of a beat: expansion (``diastole''), driven by the Ocean's pressure,
 and contraction (``systole''), which is the reclaiming carrying the Ocean once
-the drive runs out (Section~\ref{sec:collapse}). A complete model must derive
-the pressure's evolution from a field potential or equation of state rather
-than prescribing it by hand.
+the drive runs out (Section~\ref{sec:collapse}). Within a beat the
+law gives the pressure, with no potential: while the builds supply its flow, the
+settled Ocean's energy per volume stays fixed, so $w = -1$
+(Equation~\eqref{eq:buildphase}). How the supply runs down across the beat is
+not yet derived (Section~\ref{sec:program}).
 
 \subsection{Effective coupling \texorpdfstring{$\kappa(\phi)$}{κ(φ)}}
 
@@ -2380,8 +2392,7 @@ with it the settled Ocean's own, so $w$ rises above $-1$, further as the volume
 goes on growing, until nothing gathered is left and the drive runs out
 (Section~\ref{sec:collapse}). The dent tunes the dynamo, so $G$ and the
 electron's mass, which the tuning sets, do not change with it. Nothing carries
-$w$ below $-1$: the build builds settled Ocean and no more, so nothing fills it
-beyond its default, and with its amount held at $v$ the settled Ocean has none
+$w$ below $-1$: the build builds settled Ocean and no more, so nothing fills it beyond what the build keeps, and with its amount held at $v$ the settled Ocean has none
 of the extra freedoms the survey's authors name for a crossing \cite{desi2025}.
 If the crossing is confirmed, the framework as written is wrong
 (Section~\ref{sec:killopen}).
@@ -2401,31 +2412,56 @@ $13.7$ and $7.2$. That form dips to $w \approx -1.02$ to $-1.22$ at redshift
 $1.5$; the shape that never crosses $-1$ fits about as well, so these distances
 do not require the crossing. The shortfall begins at redshift $0.10$ to $0.23$,
 about $1.3$ to $2.9$ billion years ago, and the settled Ocean's energy per volume
-is today $5$ to $10$ percent below its default. That default, the share of the
-expansion the builds hold while the drive keeps up, comes out at $0.727$ to
-$0.764$ of the critical density. The analysis is published with
+is today $5$ to $10$ percent below what the builds keep while the supply
+holds. That level is $0.727$ to $0.764$ of the total energy per volume that
+sets the expansion rate today. The analysis is published with
 this version, in the repository's expansion folder.
 
 \paragraph{The expansion rate today.} The background's hot and cold spots are
 spaced on the sky by the distance sound traveled in the light and the first
 matter before the light was set free, against the distance the light has
 traveled since. With the Ocean's own content, the light, three kinds of
-neutrino, the ordinary matter the light elements give \cite{fields2020}, and
+neutrino, the ordinary matter that the standard account's calculation of the first
+minutes gives from the measured light elements \cite{fields2020}, and
 departures in the amount the measured expansion gives, and with the expansion
 history above, the measured spacing \cite{planck2018params} gives the expansion
-rate today as $66$ to $68\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. DESI's distances with
-the same sound distance give the same \cite{desi2025}. The departures there
+rate today as $66$ to $68\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. DESI's distances, read
+through the same expansion history and sound distance, give the same
+\cite{desi2025}. The departures there
 carry about $5.2$ times the energy of ordinary matter. Computed in full with the
 same content \cite{lewis2000}, the background's spectrum puts the peaks' heights
 where they are measured \cite{planck2018spectra} when the departures carry
-$5.36 \pm 0.05$ times; the distances' reading is $5.22$ to $5.25$, within $1.6$
-standard deviations of it, and the two together give about $5.3$, with the
-expansion rate today still $66$ to $68$. Nearby distances read the expansion
+$5.36 \pm 0.05$ times. The distances' reading is $5.22$ to $5.25$, each
+$\pm 0.07$; with both uncertainties counted, the two are within $1.6$ standard
+deviations of each other. Together they give about $5.3$, with the expansion
+rate today still $66$ to $68$.
+
+The inputs are these. The light is at
+$2.7255\,\mathrm{K}$, as measured \cite{fixsen2009}. The three kinds of
+neutrino are taken as massless, sharing the light's energy as the standard
+account's thermal history gives. Helium is $0.245$ of ordinary matter by mass,
+as measured where few heavier elements have formed \cite{aver2021}. Ordinary
+matter is held at the light elements' value, a baryon-to-photon ratio of
+$6.1 \times 10^{-10}$ \cite{fields2020}; its $3$ percent uncertainty is not in
+the $\pm 0.05$. How much of the light was scattered after the first stars
+heated the gas, an optical depth of $0.051$, is the standard account's fit to
+the polarization on the largest angles \cite{planck2018params}. The size and
+slope of the density differences the peaks grow from are fitted to the peaks,
+since the Ocean does not yet derive them (Section~\ref{sec:program}). The
+calculation is the standard one, with departures in the place it gives cold
+dark matter, a slot that carries only what departures do there: they have no
+pressure of their own, do not ring with the sound the light carries, and thin
+as the Ocean grows. The Ocean's expansion history takes the place of its
+cosmological constant. Before the light was set free the Ocean's content and
+the standard account's are the same, so the heights read the amount the
+standard account reads \cite{planck2018params}; what the Ocean adds is the
+expansion history and the distances' reading, which agrees. Nearby distances read the expansion
 rate higher (Section~\ref{sec:lawopen}).
 
 \paragraph{The microwave background.} \textbf{[Candidate]} The microwave
-background is the light the first builds made out of the normal fluid: pairs in
-enormous numbers, almost every one meeting and returning to light
+background is the light the first builds' pairs returned to. The first builds
+made pairs out of the normal fluid in enormous numbers, and almost every one met
+and returned to light
 (Sections~\ref{sec:antimatter} and~\ref{sec:acrossbeats}). In the hot early
 beat that light and the first matter, the transition plasma, carried sound
 together. Light, whose waves all travel at the one speed and have no lowest
@@ -2559,8 +2595,8 @@ They are differences of density, not a stretch or a squeeze. Begun this way
 rather than by inflation, the beat carries essentially no long-wavelength primordial
 gravitational waves, the prediction the Steinhardt--Turok model reaches by a
 slow contraction. The present upper limit on their amplitude relative to the
-density fluctuations, from Planck combined with BICEP2/Keck Array data, is
-$r < 0.056$ \cite{planck2018inflation}, and forthcoming microwave-background
+density fluctuations, from BICEP/Keck data through 2018 combined with Planck
+and WMAP, is $r < 0.036$ at $95$ percent confidence \cite{bicepkeck2021}, and forthcoming microwave-background
 experiments will test it much further. A detection of primordial gravitational
 waves would count against the Heartbeat as described here; continued
 non-detection would leave it viable.
@@ -2573,7 +2609,7 @@ high-to-low differences remained (Section~\ref{sec:collapse}) and its reclaiming
 took everything away at every place at once, so that the gas of light at the bottom is
 the same everywhere without needing contact, the normal fluid forms from it at
 almost the same point everywhere, and the build builds it nearly all at once. It must be shown that this produces the
-observed uniformity and its spectrum of departures. The same
+observed uniformity and the spectrum of its density differences. The same
 account must also supply flatness, which inflation otherwise explains: in the
 cyclic model the long accelerated expansion of each cycle flattens and smooths
 what follows \cite{steinhardt2002}, and the Heartbeat would need its
@@ -2705,7 +2741,7 @@ that keeps an eddy going once it is set. Nothing reaches across: each of the
 river's builds reads the bound matter only through what is at its own place
 (Section~\ref{sec:buildstate}), and nothing draws on the river's flow but the
 plexus (Section~\ref{sec:lawrules}). The eddy's builds are the river's, bent
-round the bound matter, and like every build they are supplied from the plexus,
+round the bound matter, and like every build after the beat's first they are supplied from the plexus,
 through the reclaiming that hands its energy forward to the build
 (Section~\ref{sec:buildreclaim}). That is why an eddy is far bigger than its
 galaxy: it is made of the river's builds, not the galaxy's. The river goes on
@@ -2761,17 +2797,16 @@ Fitted to the rotation curves of the $175$ nearby galaxies of the SPARC database
 \cite{li2018}, each galaxy with its stars' mass for its light, its distance and
 its tilt held near their measured values, the eddy with one limit for every galaxy
 does nearly as well as the measured relation itself on the $153$ with the best
-data: $\chi^{2}$ of $14\,358$ against $13\,729$ on $2678$ degrees of freedom
-($3168$ measured speeds, less the stars' mass, distance and tilt of each galaxy
-and the bulge's mass of the $31$ with one), and a
-residual scatter of $0.061$~dex against $0.057$. Its limit comes out at
+data: $\chi^{2}$ of $14\,358$ against $13\,729$ on $2677$ degrees of freedom
+($3168$ measured speeds, less the stars' mass, distance and tilt of each galaxy,
+the bulge's mass of the $31$ with one, and the one limit), and, on the speeds
+measured to within ten percent, as Li et al. use, a residual scatter of $0.061$~dex against $0.057$. Its limit comes out at
 $1.12 \times 10^{-10}\,\mathrm{m\,s^{-2}}$, as the relation's does. Freed galaxy
 by galaxy, the limit improves the fits little ($16$ percent in $\chi^{2}$, $11$ for
 the relation), and the limits the galaxies then take do not follow their mass
 (Figure~\ref{fig:sparc}). In gas-rich dwarfs, whose mass is measured best, the
 eddy follows the slowly rising curves: in DDO~154 a reduced $\chi^{2}$ of $3.2$,
-against the relation's $3.5$. An eddy set by the galaxy's total mass alone, the
-form this framework used before, fails the same test: in DDO~154 it gives $187$,
+against the relation's $3.5$. An eddy set by the galaxy's total mass alone fails the same test: in DDO~154 it gives $187$,
 its best limit for all galaxies together is $0.50$, and the limit each galaxy
 needs falls with its mass, its surface brightness and its share of gas, since
 such an eddy is already flat near the middle of galaxies whose gas reaches far
@@ -2798,7 +2833,8 @@ not.}
 \centering
 \includegraphics[width=0.55\textwidth]{fig_free_share.pdf}
 \caption{The share of the Ocean left free to build the eddy, read off the
-measured speeds of the $153$ SPARC galaxies at $2696$ radii as
+measured speeds of the $153$ SPARC galaxies at the $2696$ radii whose speeds are measured to within
+ten percent, as
 $(g - g_{\mathrm{bar}})/\sqrt{g_{N}g_{\dagger}}$, against the galaxy's own turning
 over the limit, with the second relation of Equation~\eqref{eq:eddyload}. Half is
 free where the two are equal.}
@@ -2806,8 +2842,9 @@ free where the two are equal.}
 \end{figure}
 
 \paragraph{The limit belongs to the loans.} By Equation~\eqref{eq:eddyload} the
-limit is the galaxy's own turning at which its loans tie up half the Ocean that
-can be lent at a place. A galaxy's loans per volume are its binding energy per
+limit is the galaxy's own turning at which the loans its builds hold tie up half
+the Ocean that can be lent at a place. The loans a galaxy's builds hold, per
+volume, are its binding energy per
 volume (Section~\ref{sec:earthrebuild}), $g_{N}^{2}/8\pi G$ for its turning
 $g_{N}$, and deep inside the tie-up goes as that energy, so the Ocean that can be
 lent at a place is about $(3/2)\,g_{\dagger}^{2}/8\pi G \approx 1.3 \times
@@ -2833,13 +2870,13 @@ Milky Way eddy's center is only two to three millionths above its edge.
 
 \textbf{[Candidate]} What sets the amount that can be lent is the energy of the
 Ocean's flow, per volume, acting through the plexus it powers: the only quantity
-of the Ocean that is the same at every place and held fixed as the Ocean expands
+of the Ocean that is the same at every place and held fixed as the Ocean expands while the supply holds
 (Section~\ref{sec:lawrules}). From the one speed and the dent alone no
 acceleration within sixty powers of ten of the limit can be formed, and a
 galaxy's own mass gives a different one for every galaxy. That energy per volume
 sets an acceleration, the one speed times the expansion's steady rate (the rate
-at which the expansion levels off once matter has thinned out, while the supply
-holds), $5.5$ to $5.7 \times 10^{-10}\,\mathrm{m\,s^{-2}}$. That takes the
+at which the expansion would level off once matter had thinned out, if the supply
+held), $5.5$ to $5.7 \times 10^{-10}\,\mathrm{m\,s^{-2}}$. That takes the
 expansion rate today from the Ocean's own content, about
 $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, and the settled Ocean's share as the
 expansion measured in Section~\ref{sec:withinbeat} gives it. The limit is about
@@ -2864,7 +2901,7 @@ following the expansion rate gives too much in two of the three beyond redshift
 two, about $0.23$ and $0.28$ where at most $0.08$ and $0.26$ are found. The tightest,
 zC~406690, puts the limit at redshift $2.2$ at most $1.7$ times today's, where
 the expansion rate then was $3.3$ times today's. In these compact disks the
-galaxy's own loans leave little Ocean free at the half-light radius, so the test
+loans the galaxy's builds hold leave little Ocean free at the half-light radius, so the test
 is weaker than it would be farther out. The median
 eddy's share of a hundred such disks falls from $0.38$ at redshift $0.85$ to
 $0.17$ at $2.44$ \cite{nestorshachar2023}, as a fixed limit allows and a limit
@@ -2979,7 +3016,7 @@ big and steep enough to gather more of the Ocean on its own, outside currents,
 and neighboring eddies that compete for it. The measured pattern fits.
 Black-hole mass tracks the spread of speeds in classical bulges and elliptical
 galaxies tightly and steeply, as about its $4.4$th power, tracks pseudobulges,
-whose motion is partly ordered rotation, only weakly, and does not track galaxy
+whose stars' travel is partly ordered rotation, only weakly, and does not track galaxy
 disks or the outer rotation speed; galaxies with no bulge still hold black holes
 of $10^{5}$ to $10^{6}$ solar masses \cite{kormendy2013}. The share of galaxies
 holding one falls toward low mass, and some, such as M33, show none above about
@@ -3184,8 +3221,7 @@ kind, so regions in different states have different thresholds. This connects
 the present section to the Heartbeat cosmology: a change of the Ocean's state is
 also a change in what it is \emph{able to hold} as matter. At the end of a beat
 the dynamo can no longer hold the electron's kind, and the electron can no
-longer form (Section~\ref{sec:collapse}). Within a beat such departures are
-confined to extreme states, such as a beat transition or the core of a
+longer form (Section~\ref{sec:collapse}). Within a beat such changes are confined to extreme states, such as a beat transition or the core of a
 collapsed object; elsewhere the threshold holds the value fixed for the beat,
 as the next consequence states.
 
@@ -3219,7 +3255,7 @@ than four parts in $10^{4}$ over the present expansion epoch.
 \noindent
 \textbf{It introduces a preferred frame.} The dispersion
 relation~\eqref{eq:dispersion} is stated in the rest frame of $u^{\mu}$. This is
-honest (real superfluids do exactly this), but it is a departure from exact local
+honest (real superfluids do exactly this), but it is a break from exact local
 Lorentz invariance and must be reconciled with precision tests.
 Section~\ref{sec:framedrag} reconciles it: uniform travel leaves no trace at
 first order, and below the one speed no wake, provided the plexus's own waves
@@ -3480,7 +3516,7 @@ lies. The $k^{4}$ term would allow wavelength-dependent leakage, but it carries 
 in the stiff Ocean (Section~\ref{sec:onespeed}).
 
 \textbf{Observation.} Horizon-scale imaging and gravitational-wave ringdowns
-agree with General Relativity, so any departure must lie inside the horizon or
+agree with General Relativity, so any difference must lie inside the horizon or
 below current sensitivity.
 
 Two further obligations are recorded in Section~\ref{sec:program}. A black
@@ -3540,7 +3576,7 @@ horizon outward travel is still possible, and so is escape.
 the horizon: no wall, flash or jolt, as the equivalence principle requires.
 Distant observers never see the crossing: the traveler's light reddens, slows
 and fades, and the last image dims at the edge. The traveler's own clock runs
-normally. \textbf{[Framework]} The horizon is a point of no return: before it,
+as it always does. \textbf{[Framework]} The horizon is a point of no return: before it,
 escape is possible; after it, it is not. It is not a physical thing, not a
 surface, and not an edge of the Ocean, which is whole and connected across it.
 The same point holds for every pattern, since every pattern has the same
@@ -3630,10 +3666,11 @@ introduced at the threshold.
 A separate question is whether the medium remains smooth for all time. The framework cannot appeal to
 dissipation alone to secure this. Viscosity is conventionally expected to drain
 an energy cascade before it concentrates without bound, but that expectation is
-not a theorem: finite-time blowup constructions for the forced three-dimensional
-Navier--Stokes equations were announced in September 2026 and, while they remain
-subject to independent verification and do not transfer directly to a
-relativistic scalar medium, they remove the intuition that a viscous continuum is
+not a theorem: a finite-time blowup construction for the forced
+three-dimensional Navier--Stokes equations was announced in September 2026
+\cite{openai2026ns}, with a proof checked in Lean, and, while it remains subject
+to independent verification and does not transfer directly to a relativistic
+scalar medium, it removes the intuition that a viscous continuum is
 automatically globally regular. In any case the settled Ocean dissipates
 nothing: its shear and bulk viscosities $\eta(\phi)$ and $\zeta(\phi)$ vanish
 (Section~\ref{sec:viscosity}), so regularity cannot rest on them.
@@ -3691,7 +3728,7 @@ failure to a specified state of the medium, so that the possibility cannot be
 invoked case by case.
 
 This section's argument rests on the framework's own structure. It does not
-depend on the blowup constructions cited above, which await independent
+depend on the blowup construction cited above, which awaits independent
 verification.
 
 A successful formulation should explicitly establish:
@@ -4496,9 +4533,8 @@ phase rate $\mu$ (Section~\ref{sec:complex}), so its cosmological pressure need
 not be such a function. In the build's terms it is not: the settled Ocean's
 pressure is the negative of its energy per volume, which the build holds fixed
 at every place as the Ocean expands (Equation~\eqref{eq:buildphase}), so
-$d\ln p/d\ln n = 0$; the phase carries no sound wave of its own, and its
-departures, carried with the settled Ocean's fall, have none either
-(Section~\ref{sec:lawrules}).
+$d\ln p/d\ln n = 0$; the phase carries no sound wave of its own, and
+departures have none either (Section~\ref{sec:lawopen}).
 
 \subsection{The strong field and the point of no return}
 \label{sec:strongfield}
@@ -4548,7 +4584,7 @@ Horizon Telescope finds the shadow of Sagittarius~A* within about ten percent of
 that value: a fractional deviation of $-0.04^{+0.09}_{-0.10}$ or $-0.08 \pm
 0.09$ for the two determinations of its mass and distance, and no evidence of a
 surface \cite{eht2022sgra}. The orbit of the star S0-2 about the same black hole
-gives $(2 + 2\gamma - \beta)/3 = 1.1 \pm 0.19$ (reported there); the Ocean gives
+gives $(2 + 2\gamma - \beta)/3 = 1.10 \pm 0.19$ \cite{gravity2020}; the Ocean gives
 one.
 \item \textbf{What separates the Ocean from the nearest precedents.} The
 exponential metric of Section~\ref{sec:timecurrent} satisfies rule~(a) but not
@@ -4734,8 +4770,8 @@ outside is General Relativity's spinning hole and depends only on mass and
 spin, as Section~\ref{sec:blackholes} requires. Followed in the Ocean's own
 slicing, the surfaces of constant phase $\theta = \mu_{\infty}[t + F(r)]$ above,
 which are the build's clock, the slices pass smoothly through the point of no
-return and through the hole's inner edge, and stay spacelike throughout. On them the rulers'
-departure from equal-in-every-direction, measured by the Cotton--York tensor
+return and through the hole's inner edge, and stay spacelike throughout. On them how far the rulers are
+from equal in every direction, measured by the Cotton--York tensor
 of the six push numbers, is zero without spin, zero at first order in spin, and
 grows as the square of the spin, checked numerically for spins up to $0.9$. That is why the first-order account above needed no rule by direction.
 The shape and shadow of a spinning hole and the ringdown after a merger are
@@ -5086,7 +5122,7 @@ the microwave background. What remained is about six matter patterns per ten
 billion of light: the baryon-to-photon ratio is
 $(6.104 \pm 0.058) \times 10^{-10}$ from the standard account's fit to the
 microwave background and
-$(6.148 \pm 0.191) \times 10^{-10}$ from the light elements, in agreement
+$(6.148 \pm 0.191) \times 10^{-10}$ from deuterium, in agreement
 \cite{fields2020}. The rebuild must give that number. The measured difference
 between how builds and reclaimings behave \cite{lhcb2025} is where to look for
 it.
@@ -5150,7 +5186,7 @@ $c_{s}$; the Ocean's capacity for rebuilding; the dent's tuning
 6 & version & which of two versions (what changes in a decay) \\
 7 & what must balance & what measurement calls charge \\
 8 & pairing & which reclaiming is its own, or none \\
-9 & loan & what it has borrowed from the surrounding Ocean \\
+9 & loan & what its build has borrowed from the surrounding Ocean \\
 10 & extent & how far across the Ocean it reaches \\
 \hline
 & \textbf{Read where it is} & \\
@@ -5276,7 +5312,8 @@ the dynamo, and nothing but the plexus draws on its energy
 turn. When building stops at the end of a beat, the flow stops with it
 (Section~\ref{sec:collapse}). Its size is the beat's, read from the measured
 expansion (Sections~\ref{sec:withinbeat} and~\ref{sec:galactic}): about $5.4$ to $5.9 \times
-10^{-10}\,\mathrm{J\,m^{-3}}$. Neither $V_{0}$
+10^{-10}\,\mathrm{J\,m^{-3}}$ while the supply holds. Today it is $5$ to
+$10$ percent less. Neither $V_{0}$
 nor $\mu_{0}$ is seen by itself, as a
 change that reaches every place alike is not. Near a mass, with the Ocean in step
 from afar, the law allows one flow: the settled Ocean falls freely from rest far
@@ -5284,13 +5321,14 @@ away, as every pattern does (Equation~\eqref{eq:phaseedge}), and nothing piles u
 each place's build produces the Ocean there, and counted with its supply
 the settled Ocean's net current is zero, so its fall carries nothing in. The
 settled Ocean falls freely because it borrows nothing: its build needs no more
-than it carries, supplied, as every build is, from the reclaiming of the built
+than it carries, supplied, as every build after the beat's first is, from the
+reclaiming of the built
 plexus (Section~\ref{sec:buildreclaim}). The builds of patterns and eddies borrow: a
 pattern's build needs more than the pattern carries, and it borrows the rest
 from the Ocean next to it; a pattern whose build borrowed nothing would have to be
 made of settled Ocean, and none is known. Each build at work, holding its loan, resists there
-(Section~\ref{sec:galactic}). A departure, where the supply does not exactly
-cancel the settled Ocean's current, is carried with the settled Ocean's fall. The same
+(Section~\ref{sec:galactic}). Where the supply does not exactly cancel the
+settled Ocean's current, what is left over is carried with the settled Ocean's fall. The same
 structure, a clock field held at a fixed rate, has been studied as a single fluid
 that gives both a fixed energy density and a part that falls with volume and has
 no sound of its own \cite{lim2010}.
@@ -5300,8 +5338,8 @@ ripples of the settled amount and phase come in two kinds: a sound wave of the
 phase with no lowest energy, at $c_{s}^{2} = (1 + a)/(1 + 3a)$, and a heavy ripple
 of the amount, whose lowest energy is the cost of a dent. In the build's terms
 the turning is held fixed (Equation~\eqref{eq:buildphase}), so the phase's ripple
-cannot form: the phase carries no sound wave of its own, and its departures are
-carried with the flow. The heavy ripple remains, far beyond reach with the dent
+cannot form: the phase carries no sound wave of its own, and whatever the supply does not
+cancel is carried with the flow. The heavy ripple remains, far beyond reach with the dent
 near the Planck energy (below). Together with the re-made state's two
 stretch-and-squeeze waves, that is all the Ocean's own part carries. \emph{Light
 is not among them.} Light is a wave of the plexus. One requirement follows: the
@@ -5362,14 +5400,14 @@ the present state $\lambda > 0$. Where the settled
 Ocean's fall lines meet, at a mass's center or between masses, the phase keeps
 one value, since each place makes its own and the fall carries nothing in.
 Inside a mass, where they meet, the builds there hold their loans, and holding
-them resists. What the departures do where the lines meet belongs with the
-phase's departures (Section~\ref{sec:lawopen}). The re-made state's first-order law has
-exactly two waves; any departure from it adds four more, which binary pulsars
+them resists. What departures do where the lines meet is open
+(Section~\ref{sec:lawopen}). The re-made state's first-order law has
+exactly two waves; any change to it adds four more, which binary pulsars
 rule out. Beyond first order the law inherits Einstein's form, provided the
 plexus's grain picks out no frame, which the cosmic-ray bounds already require
-(Section~\ref{sec:onespeed}). The plexus's own waves carry energy in proportion
-to their frequency, the only sea that lets nothing feel drag
-(Section~\ref{sec:plexuslaw}).
+(Section~\ref{sec:onespeed}). The plexus's own waves must carry energy in
+proportion to their frequency, the only sea that lets nothing feel drag
+(Section~\ref{sec:plexuslaw}); that is required of them, not yet derived.
 
 \subsection{The family the rebuild allows}
 \label{sec:family}
@@ -5568,7 +5606,9 @@ scale, since if it does the count gives $+\tfrac{1}{6}$ and a gravity that
 repels (Section~\ref{sec:lawrules}); and whether further kinds of wave exist. \emph{To do:} make the count
 exact and reproduce the measured value of $G$. \emph{Settled by:} calculation,
 then comparison with the laboratory-measured value of $G$. \emph{Fails if} the
-exact count cannot give the measured $G$, or gives a gravity that repels.
+exact count cannot give the measured $G$, or gives a gravity that repels, or
+if the neutrino masses prove to be in the inverted ordering and neutrinoless
+double-beta decay is not seen (Section~\ref{sec:predictions}).
 \item \textbf{The plexus's own waves.} \emph{Open:} their spectrum. \emph{To do:}
 derive it, and show that each wave's energy is in proportion to its frequency
 and that the waves give the frame law of Section~\ref{sec:plexuslaw}.
@@ -5592,9 +5632,9 @@ builds supply its flow, and $w$ can only rise above $-1$ as the supply runs
 down; compare that shape directly with the measured distances, not through a
 fitted form. With DESI's second release and three supernova samples it fits
 about as well as the survey's form, with one number fewer, and needs no crossing
-(Section~\ref{sec:withinbeat}); repeat with later releases, and with the
-microwave background, using the distance sound traveled in the early beat that
-the Ocean's own content gives. \emph{Settled by:} measurement,
+(Section~\ref{sec:withinbeat}); repeat with later releases, and with DESI's ruler set by the
+distance sound traveled in the early beat that the Ocean's own content gives,
+rather than left free. \emph{Settled by:} measurement,
 DESI's later releases with the microwave background and supernovae.
 \emph{Fails if} a crossing of $w = -1$ is confirmed.
 \end{itemize}
@@ -5627,13 +5667,15 @@ drive those differences give the forward flow, how much of it reaches the settle
 and so when the shortfall begins and how fast it deepens. Fitted to the
 measured distances, it begins at redshift $0.10$ to $0.23$, with what is gathered
 driving about its own energy into the plexus every $1.3$ to $3.2$ billion years
-(Section~\ref{sec:withinbeat}); the Ocean must give that drive, which must meet
+(Section~\ref{sec:withinbeat}): $2.8$ to $3.2$ where the settled Ocean's energy,
+not made up, is spread over the growing volume, and $1.3$ to $1.4$ where its
+current thins. The Ocean must give that drive, which must meet
 at least $3H$ times the settled Ocean's energy per volume, and how far the
 dynamo's output reaches (Section~\ref{sec:program}). How the settled Ocean's
 energy per volume thins where the drive does not make it up is also open; the
-two readings tried, its energy spread over the growing volume or its current
-thinning, give the same fitted ranges.
-\item \emph{The eddy's limit.} How the tie-up compounds inward
+two readings tried, its energy spread over the growing volume or its current thinning, fit the measured distances about equally well.
+\item \emph{The eddy's limit.} Its value is the scale gap
+(Section~\ref{sec:killopen}). Open here: how the tie-up compounds inward
 (Equation~\eqref{eq:eddyload}); how a round eddy comes to answer to the turning
 averaged over the sphere at each distance, when each build reads only its own
 place; how an eddy answers to the turning of its galaxy's neighbors, if at
@@ -5641,10 +5683,10 @@ all; how much each build borrows at a place and how
 much it resists while holding what it has borrowed; why the eddy's core holds
 more per area the larger the galaxy; the eddy's shape far from the disk; the difference weak lensing reports between early- and late-type galaxies
 far out; and the black-hole threshold in the swirl's speed in time
-(Section~\ref{sec:galactic}). If the settled Ocean thins once the expansion
-speeds up (Section~\ref{sec:withinbeat}), whether an eddy's limit follows the
+(Section~\ref{sec:galactic}). If the settled Ocean thins once the shortfall
+begins (Section~\ref{sec:withinbeat}), whether an eddy's limit follows the
 flow's energy at its place, and so is slightly lower today than before the
-speed-up, or keeps the limit it was set with; and by how much.
+shortfall, or keeps the limit it was set with; and by how much.
 \item \emph{The eddy's beginning.} How much one of the Ocean's rivers carries
 above the settled Ocean; how far bound matter bends a river's builds round
 itself; where an eddy's swirl hands back to its river; and whether bound
@@ -5653,7 +5695,7 @@ have eddies of their own (Section~\ref{sec:galactic}).
 \item \emph{What the eddy has not been tested on.} Galaxies held up by the random
 travel of their stars rather than by rotation, ellipticals and dwarf
 spheroidals; the early disks
-galaxy by galaxy; and how the departures the first builds leave grow into the
+galaxy by galaxy; and how the density differences the first builds leave grow into the
 large-scale web, and where and when galaxies form in it.
 \item \emph{The plexus law's open items.} The strong books' hand term; the scale
 near $10^{15}$~GeV the neutrinos' masses need by the standard account's seesaw
@@ -5667,33 +5709,23 @@ rebuild's terms (Section~\ref{sec:family}).
 \item \emph{The acoustic peaks.} The peaks' relative heights need something,
 present from the hot early beat on, that holds the places where matter has
 gathered steady while the light and the first matter ring \cite{skordis2021}.
-The phase's departures do (Equation~\eqref{eq:buildphase}). Computed with the
+Departures do. Computed with the
 Ocean's own content and expansion, the background's spectrum puts the peaks
 where they are measured, in place and in height: the measured distances read
 the departures at about $5.2$
 times the energy of ordinary matter, the peaks' heights at about $5.4$, the two
 within $1.6$ standard deviations, together about $5.3$
-(Section~\ref{sec:withinbeat}). Open: deriving that amount, from what makes a
-departure (the next item).
-\item \emph{The phase's departures.} The phase's law in the build's terms is
-written and has no gap (Equation~\eqref{eq:buildphase}). A departure carries
-energy that thins with volume and has no pressure of its own, as cold dark
-matter does \cite{lim2010}. The eddy is such a departure
-(Section~\ref{sec:galactic}); what holds it up, the builds in it holding their
-loans, is not yet in the law, which as written lets a departure only fall. Open:
-writing that into the law, and what keeps their energy positive
-(Section~\ref{sec:preservation}). \textbf{[Candidate]} What makes a departure
-is what the builds of the first pairs hold on loan at the second build, with no
-settled Ocean yet to return to (Appendix~\ref{sec:beatrebuild}). By the rule that
-sizes every loan, the share of capacity at the build's own place, each grows as
-the cube of what the pattern carries. For the amount the measured distances and
-the peaks' heights read, each is about two electron volts. That places the second
-build where each pattern carried a few billion GeV, and the Ocean's amount $v$ at
-about a GeV, the first value the framework gives for $v$. Open: fixing $v$
-independently, which would turn the amount from a reading into a prediction.
-Also open: whether the energy of the build in an eddy is held as
-one; whether a departure carried with the flow is the cheap, slow disturbance
-the scale-hierarchy route requires (Section~\ref{sec:sec7open},
+(Section~\ref{sec:withinbeat}). Open: deriving that amount, from how much departures carry in the
+hot early beat (the next item).
+\item \emph{Departures.} Departures are patterns, rivers and eddies among them;
+they have no pressure of their own and carry energy that thins as the Ocean
+grows. An eddy is set going where a river's builds are bent round bound matter
+and held (Section~\ref{sec:galactic}, a candidate); what holds it up, the builds
+in it holding their loans, is not yet in the law. Open: writing that into the
+law; what makes the Ocean's rivers; how much departures carry in the hot early
+beat, which the peaks read (Section~\ref{sec:withinbeat}); what keeps their
+energy positive (Section~\ref{sec:preservation}); whether a departure is the
+cheap, slow disturbance the scale-hierarchy route requires (Section~\ref{sec:sec7open},
 item~\ref{open:hierarchy}); and what departures do where the settled Ocean's
 fall lines meet (Section~\ref{sec:lawrules}).
 \item \emph{Energy's books across expansion.} That what the build supplies
@@ -5702,6 +5734,12 @@ balances what stretched waves give up (Section~\ref{sec:waveenergy}).
 where in General Relativity what falls in piles up without limit; what the
 rebuild does there, and the region within it, toward the ring where General Relativity fails, belongs
 with the core (Section~\ref{sec:framedrag}).
+\item \emph{A black hole's core.} How the reversed flow crosses back out of the
+core, and so whether the return is slow enough, seen from afar, to fit
+everything observed of black holes; whether compression strengthens or weakens
+the field the dynamo sustains there; and by which route the state returns to
+the Ocean, as Hawking radiation, through the flow-through of the core, or at a
+beat transition (Sections~\ref{sec:traveller} and~\ref{sec:edge}).
 \item \emph{The couplings in $C$.} How the Ocean's amount and phase couple to the
 re-made state that carries the geometry, to the dissipative stress, including
 whether $\Pimn$ has any role beyond the damping by light in the hot early beat
@@ -5835,13 +5873,9 @@ waves, but not yet the observed family.
 \oceanneed{6\baselineskip}
 \paragraph{1. The law.}
 \begin{itemize}
-\item \textbf{The phase's departures.} The phase's law in the build's terms is
-written (Equation~\eqref{eq:buildphase}): no outside time, no gap, the settled
-Ocean at $w = -1$ and falling freely near every mass, borrowing nothing.
-Determine what makes a departure from the settled phase, whether an eddy's
-energy is held as one, and how the builds in it, each holding its own loan,
-hold it up; and follow what departures, carried with the fall, do where its
-lines meet (Section~\ref{sec:lawrules}, Health).
+\item \textbf{Departures.} Determine what makes the Ocean's rivers, and how the
+builds in an eddy, each holding its own loan, hold it up; and follow what
+departures do where the settled Ocean's fall lines meet (Section~\ref{sec:lawrules}, Health).
 \item \textbf{Write the one-speed law.} Write the Ocean's law out in full on its
 own field of rulers and clocks, with no fixed speed anywhere, from a covariant
 action rather than stress terms put in by hand; derive how the Ocean's state
@@ -5863,7 +5897,8 @@ Ocean whose flow runs the dynamo, so the loop as a whole loses nothing. What the
 dynamo must make up beyond it is new Ocean: the settled Ocean keeps a fixed
 energy per volume while the volume grows (Equation~\eqref{eq:buildphase}), so
 over any region the dynamo must deliver at least $3H$ times that energy per
-volume, about $3.5$ to $3.9 \times 10^{-27}\,\mathrm{W\,m^{-3}}$ today (how energy's books
+volume, about $3.5$ to $3.9 \times 10^{-27}\,\mathrm{W\,m^{-3}}$ to hold it there at today's expansion
+rate (how energy's books
 close across expansion is open, Section~\ref{sec:lawopen}). Determine the drive
 that what is gathered, matter and its eddies, gives per amount gathered, against
 the Ocean's resistance at the dent's width, and how far the output reaches
@@ -5968,8 +6003,8 @@ require (Section~\ref{sec:sec7open}, item~\ref{open:lepton}), and that the long-
 electric charge requires is the plexus's light.
 \item \textbf{Hearing the medium.} The phase has no wave of its own
 (Section~\ref{sec:lawrules}), so it carries no long-range force; the amount's
-ripple is gapped near the Planck energy and reaches nothing. Confirm that a
-departure of the phase, carried with the flow, couples to matter only through
+ripple is gapped near the Planck energy and reaches nothing. Confirm that
+departures couple to matter only through
 the load, so that torsion-balance and atom-interferometer bounds on a fifth
 force are met without a further condition.
 \end{itemize}
@@ -6034,7 +6069,7 @@ place, set by the energy of the Ocean's flow through the plexus, the candidate
 for what sets it; fit the high-redshift
 disks galaxy by galaxy \cite{nestorshachar2023}; check pressure-supported
 galaxies and dwarf spheroidals directly; and determine whether star clusters and
-wide pairs of stars have eddies of their own, against their measured motions.
+wide pairs of stars have eddies of their own, against how they are measured to travel.
 \end{itemize}
 \item \textbf{Prograde and retrograde stars.} The eddy's net in-plane turning, at
 most $16$ to $20\,\mathrm{km\,s^{-1}}$ at the Sun, turns prograde and retrograde
@@ -6043,7 +6078,7 @@ stars at the same place differently, by up to $2vV_{s}/r$
 prograde ones.
 \item \textbf{Galaxies with no eddy.} Bound matter that no river has bent into
 an eddy shows no extra turning at all, not a reduced one
-(Section~\ref{sec:galactic}). Measure the internal motions of the members of the
+(Section~\ref{sec:galactic}). Measure how the stars travel within each member of the
 line of galaxies in the NGC~1052 group \cite{vandokkum2022}: each formed from the
 stopped gas should show none, and the two remnants at its leading ends the full
 extra turning of an eddy. So far only NGC~1052-DF2 and NGC~1052-DF4 have been
@@ -6089,17 +6124,18 @@ no longer be supplied, with $\rho$ as what resets at the transition
 contraction around is the loosening grip of the black-hole item (above,
 Equation~\eqref{eq:grip}; Appendix~\ref{sec:beatrebuild}).
 \item \textbf{The acoustic peaks.} Derive how much energy
-the phase's departures carry from the hot early beat onward
-(Equation~\eqref{eq:buildphase}). With the amount the measured distances read,
+departures carry from the hot early beat onward. With the amount the measured
+distances and the peaks' heights read,
 the microwave background's spectrum and the baryon acoustic scale come out as
 measured (Section~\ref{sec:withinbeat}); a derived amount must land there.
 \item \textbf{The settled Ocean's pressure} \emph{(decisive)}. Compare $w = -1$
 until the shortfall begins and above it after, never below $-1$, directly with
 the measured distances, as Section~\ref{sec:withinbeat} does for DESI's second
-release and three supernova samples; repeat with later releases, and with the
-microwave background, using the distance sound traveled in the early beat that
-the Ocean's own content gives.
-\item \textbf{The growth of structure.} From the departures the first builds
+release and three supernova samples; repeat with later releases, and with DESI's ruler set by the
+distance sound traveled in the early beat that the Ocean's own content gives,
+rather than left free.
+\item \textbf{The growth of structure.} From the density differences the first
+builds
 leave, follow how structure grows: the clustering of matter on large scales,
 lensing by it, and where and when galaxies form, against galaxy surveys and the
 earliest galaxies seen.
@@ -6113,12 +6149,11 @@ any exchange term with the microwave background and light-element abundances
 \item \textbf{The bottom's sameness.} Show that
 reclaiming at every place at once, and the normal fluid forming at almost the
 same point everywhere and being built nearly all at once, produce the background's uniformity and the
-spectrum of the departures the peaks grow from (Section~\ref{sec:acrossbeats}).
+spectrum of the density differences the peaks grow from (Section~\ref{sec:acrossbeats}).
 \end{itemize}
 
 
 % =========================================================================
-\newpage
 \section{Predictions}
 \label{sec:predictions}
 
@@ -6130,7 +6165,7 @@ where it would, it is also among the things that would kill it
 \item \textbf{No long-wavelength primordial gravitational waves.} The beat
 begins with nothing to stretch and squeeze over long distances
 (Section~\ref{sec:acrossbeats}). \emph{Test:} their amplitude relative to the
-density fluctuations, at present $r < 0.056$ \cite{planck2018inflation}.
+density fluctuations, at present $r < 0.036$ \cite{bicepkeck2021}.
 \emph{Settled by:} observation under way, the microwave-background polarization
 experiments. \emph{Wrong if} such waves are found.
 \item \textbf{Neutrinoless double-beta decay.} With the empty setting not built,
@@ -6139,12 +6174,13 @@ antineutrino (Section~\ref{sec:predict}). \emph{Test:} its rate; the present
 limit is a half-life above $3.8 \times 10^{26}$ years in $^{136}$Xe
 \cite{kamlandzen2024}. \emph{Settled by:} experiment under way, KamLAND-Zen and
 the other searches, together with the ordering of the neutrino masses from
-oscillation experiments. \emph{Wrong if} the masses are shown to be in the
+oscillation experiments; under the normal ordering the rate can lie below their
+reach. \emph{Wrong if} the masses are shown to be in the
 inverted ordering, where the rate cannot be small, and the next generation of
 searches does not see it. The framework would then fail with the account of the
 families: a partner built in every family brings gravity's count to zero
 (Section~\ref{sec:family}).
-\item \textbf{No sterile neutrino.} The empty setting is not built
+\item \textbf{No light sterile neutrino.} The empty setting is not built
 (Section~\ref{sec:family}). \emph{Test:} short-baseline searches; the search with
 two beams finds none \cite{microboone2025}. \emph{Settled by:} experiment under
 way, MicroBooNE so far and the further short-baseline detectors. \emph{Wrong if}
@@ -6155,9 +6191,9 @@ gravity still attracts.
 
 % =========================================================================
 \newpage
-\section{Summary of the Revised Formalism}\label{sec:summary}
+\section{Summary of the Formalism}\label{sec:summary}
 
-The revised Ocean framework rests on a single premise: there is no empty space.
+The Ocean framework rests on a single premise: there is no empty space.
 The Ocean is one continuous medium without edges or outside, and everything
 in it, matter and light included, is a pattern of that medium. Gravity is
 proposed to be the medium's response to concentrated energy. The mathematical
@@ -6231,15 +6267,17 @@ arXiv:astro-ph/9812133.
 
 \bibitem{desi2025}
 DESI Collaboration, \emph{DESI DR2 results II: Measurements of baryon acoustic
-oscillations and cosmological constraints}, arXiv:2503.14738 (2025).
+oscillations and cosmological constraints}, Phys. Rev. D \textbf{112}, 083515
+(2025); doi:10.1103/tr6y-kpc6; arXiv:2503.14738.
 
 \bibitem{scolnic2022}
 D.~Scolnic \emph{et al.}, \emph{The Pantheon+ analysis: the full data set and
-light-curve release} (2022); doi:10.3847/1538-4357/ac8b7a; arXiv:2112.03863.
+light-curve release}, Astrophys. J. \textbf{938}, 113 (2022);
+doi:10.3847/1538-4357/ac8b7a; arXiv:2112.03863.
 
 \bibitem{brout2022}
-D.~Brout \emph{et al.}, \emph{The Pantheon+ analysis: cosmological constraints}
-(2022); doi:10.3847/1538-4357/ac8e04; arXiv:2202.04077.
+D.~Brout \emph{et al.}, \emph{The Pantheon+ analysis: cosmological constraints},
+Astrophys. J. \textbf{938}, 110 (2022); doi:10.3847/1538-4357/ac8e04; arXiv:2202.04077.
 
 \bibitem{des2024}
 DES Collaboration, \emph{The Dark Energy Survey: cosmology results with
@@ -6272,19 +6310,30 @@ Planck Collaboration (N.~Aghanim et al.), \emph{Planck 2018 results. V.
 CMB power spectra and likelihoods}, Astron. Astrophys. \textbf{641}, A5 (2020);
 arXiv:1907.12875.
 
+\bibitem{fixsen2009}
+D.~J. Fixsen, \emph{The temperature of the cosmic microwave background},
+Astrophys. J. \textbf{707}, 916 (2009); arXiv:0911.1955.
+
+\bibitem{aver2021}
+E.~Aver, D.~A. Berg, K.~A. Olive, R.~W. Pogge, J.~J. Salzer and E.~D. Skillman,
+\emph{Improving helium abundance determinations with Leo P as a case study},
+J. Cosmol. Astropart. Phys. \textbf{03}, 027 (2021); arXiv:2010.04180.
+
+
 \bibitem{hudodelson2002}
 W.~Hu and S.~Dodelson, \emph{Cosmic microwave background anisotropies}, Annu.
-Rev. Astron. Astrophys. \textbf{40} (2002);
+Rev. Astron. Astrophys. \textbf{40}, 171 (2002);
 doi:10.1146/annurev.astro.40.060401.093926; arXiv:astro-ph/0110414.
 
 \bibitem{steinhardt2002}
 P.~J. Steinhardt and N.~Turok, \emph{A cyclic model of the universe}, Science
 \textbf{296}, 1436 (2002); doi:10.1126/science.1070462; arXiv:hep-th/0111030.
 
-\bibitem{planck2018inflation}
-Planck Collaboration, \emph{Planck 2018 results. X. Constraints on inflation},
-Astron. Astrophys. \textbf{641}, A10 (2020); doi:10.1051/0004-6361/201833887;
-arXiv:1807.06211.
+\bibitem{bicepkeck2021}
+BICEP/Keck Collaboration (P.~A.~R. Ade et al.), \emph{Improved constraints on
+primordial gravitational waves using Planck, WMAP, and BICEP/Keck observations
+through the 2018 observing season}, Phys. Rev. Lett. \textbf{127}, 151301
+(2021); doi:10.1103/PhysRevLett.127.151301; arXiv:2110.00483.
 
 \bibitem{lelli2017}
 F.~Lelli, S.~S. McGaugh, J.~M. Schombert and M.~S. Pawlowski, \emph{One law to
@@ -6319,7 +6368,7 @@ trail of dark-matter-free galaxies from a bullet-dwarf collision}, Nature
 \bibitem{famaey2012}
 B.~Famaey and S.~S. McGaugh, \emph{Modified Newtonian Dynamics (MOND):
 Observational phenomenology and relativistic extensions}, Living Rev.
-Relativity (2012); doi:10.12942/lrr-2012-10; arXiv:1112.3960.
+Relativity \textbf{15}, 10 (2012); doi:10.12942/lrr-2012-10; arXiv:1112.3960.
 
 \bibitem{lelli2016sparc}
 F.~Lelli, S.~S. McGaugh and J.~M. Schombert, \emph{SPARC: Mass models for 175
@@ -6355,7 +6404,8 @@ Not. R. Astron. Soc. \textbf{470}, 1259 (2017); arXiv:1703.09230.
 
 \bibitem{eilers2019}
 A.-C.~Eilers, D.~W. Hogg, H.-W. Rix and M.~K. Ness, \emph{The circular velocity
-curve of the Milky Way from 5 to 25 kpc}, arXiv:1810.09466 (2018).
+curve of the Milky Way from 5 to 25 kpc}, Astrophys. J. \textbf{871}, 120
+(2019); doi:10.3847/1538-4357/aaf648; arXiv:1810.09466.
 
 \bibitem{zhang2013}
 L.~Zhang, H.-W. Rix, G.~van de Ven, J.~Bovy, C.~Liu and G.~Zhao, \emph{The
@@ -6473,6 +6523,12 @@ Event Horizon Telescope Collaboration, \emph{First Sagittarius A* Event Horizon
 Telescope results. VI. Testing the black hole metric}, Astrophys. J. Lett.
 \textbf{930}, L17 (2022); doi:10.3847/2041-8213/ac6756; arXiv:2311.09484.
 
+\bibitem{openai2026ns}
+OpenAI, \emph{Finite time blowup for Navier--Stokes} (8 September 2026), with a
+formalization in Lean; \mbox{https://openai.com/index/navier-stokes-solution/};
+github.com/openai/NavierStokesAndEuler.
+
+
 \bibitem{hahn1950}
 E.~L. Hahn, \emph{Spin echoes}, Phys. Rev. \textbf{80}, 580 (1950);
 doi:10.1103/PhysRev.80.580.
@@ -6493,8 +6549,7 @@ Advances in Astronomy \textbf{2011}, 829340 (2011); arXiv:1012.3045.
 
 \bibitem{chavanis2026}
 P.-H. Chavanis, \emph{Polytropes, logotropes, the universal value of the surface
-density of dark matter halos, and the value of the cosmological constant},
-arXiv:2603.21302.
+density of dark matter halos, and the value of the cosmological constant}, arXiv:2603.21302 (2026).
 
 \bibitem{visser2002}
 M.~Visser, \emph{Sakharov's induced gravity: a modern perspective}, Mod. Phys.
@@ -6632,6 +6687,13 @@ dark matter?}, Phys. Rev. D \textbf{69}, 123524 (2004); arXiv:astro-ph/0212114.
 E.~Gourgoulhon, \emph{3+1 formalism and bases of numerical relativity},
 lecture notes, arXiv:gr-qc/0703035 (2007); Sections 8.2.5, 8.3.3 and 9.2.2.
 
+\bibitem{gravity2020}
+GRAVITY Collaboration (R.~Abuter et al.), \emph{Detection of the Schwarzschild
+precession in the orbit of the star S2 near the Galactic centre massive black
+hole}, Astron. Astrophys. \textbf{636}, L5 (2020);
+doi:10.1051/0004-6361/202037813; arXiv:2004.07187.
+
+
 \bibitem{everitt2011}
 C.~W.~F. Everitt \emph{et al.}, \emph{Gravity Probe B: Final results of a space
 experiment to test general relativity}, Phys. Rev. Lett. \textbf{106}, 221101
@@ -6697,7 +6759,8 @@ arXiv:1606.02744.
 
 \bibitem{lim2010}
 E.~A. Lim, I.~Sawicki and A.~Vikman, \emph{Dust of dark energy},
-arXiv:1003.5751 (2010).
+J. Cosmol. Astropart. Phys. \textbf{05}, 012 (2010);
+doi:10.1088/1475-7516/2010/05/012; arXiv:1003.5751.
 
 \bibitem{pdg2024}
 Particle Data Group, S.~Navas et al., \emph{Review of Particle Physics}, Phys.
@@ -6732,18 +6795,21 @@ arXiv:astro-ph/0212293.
 
 \bibitem{skordis2021}
 C.~Skordis and T.~Z\l{}o\'snik, \emph{New relativistic theory for modified
-Newtonian dynamics}, arXiv:2007.00082 (2021).
+Newtonian dynamics}, Phys. Rev. Lett. \textbf{127}, 161302 (2021);
+doi:10.1103/PhysRevLett.127.161302; arXiv:2007.00082.
 
 \bibitem{riess2024}
 A.~G. Riess, D.~Scolnic, G.~S. Anand, L.~Breuval \emph{et al.}, \emph{JWST
 validates HST distance measurements: selection of supernova subsample explains
-differences in JWST estimates of local $H_{0}$}, arXiv:2408.11770 (2024).
+differences in JWST estimates of local $H_{0}$}, Astrophys. J. \textbf{977}, 120
+(2024); doi:10.3847/1538-4357/ad8c21; arXiv:2408.11770.
 
 \bibitem{freedman2025}
 W.~L. Freedman, B.~F. Madore, I.~S. Jang, T.~J. Hoyt, A.~J. Lee and
 K.~A. Owens, \emph{Status report on the Chicago-Carnegie Hubble Program (CCHP):
 measurement of the Hubble constant using the Hubble and James Webb Space
-Telescopes}, arXiv:2408.06153 (2025).
+Telescopes}, Astrophys. J. \textbf{985}, 203 (2025);
+doi:10.3847/1538-4357/adce78; arXiv:2408.06153.
 
 \bibitem{tdcosmo2025}
 TDCOSMO Collaboration (S.~Birrer \emph{et al.}), \emph{TDCOSMO 2025:
@@ -6802,7 +6868,7 @@ expands, each holding the amount at $v$ and turning the phase at its own place.
 The eddy was set going where one of the Ocean's rivers passed the
 bound matter at the Milky Way's middle: the river's builds near it were bent
 round it and held (Section~\ref{sec:galactic}). Its builds are the river's,
-supplied like every build from the plexus, and the river has gone on bringing
+supplied, like every build after the beat's first, from the plexus, and the river has gone on bringing
 bodies, each with its own builds.
 
 \item \textbf{It keeps itself going.} Once set going, the eddy needs nothing from
@@ -6826,8 +6892,8 @@ in use from the galaxy and its eddy together, near the Sun, is a few millionths.
 
 \item \textbf{Where the eddy takes over.} The galaxy's own turning, averaged over
 the sphere, falls to the eddy's limit at about $6.3$~kpc, inside the Sun's own
-radius: there the galaxy's loans tie up half the Ocean. Inside, the stars and gas
-set most of the load and their loans leave little Ocean free; outside, the eddy
+radius: there the loans the galaxy's builds hold tie up half the Ocean. Inside,
+the stars and gas set most of the load and the loans their builds hold leave little Ocean free; outside, the eddy
 carries the speed outward. At the Sun the eddy supplies about $38$ percent of the
 turning: the radial turning is $1.62$ times the baryons' alone, the vertical
 turning only $10$ to $18$ percent more within a kiloparsec of the midplane.
@@ -6836,10 +6902,9 @@ turning only $10$ to $18$ percent more within a kiloparsec of the midplane.
 Milky Way's center it is tight enough that time stops: Sagittarius~A*, whose own
 rebuild Appendix~\ref{sec:holerebuild} follows, about $4.3 \times 10^{6}$ solar
 masses. The galaxy's central bulge is a boxy one, an almost end-on bar built out
-of the disk, with no sign of a classical bulge; its motion is partly ordered
+of the disk, with no sign of a classical bulge; its stars' travel is partly ordered
 rotation, and its black hole is small for the galaxy, as black holes in such
-bulges are \cite{kormendy2013}. Near the middle the galaxy's loans tie up
-nearly all the Ocean, and the eddy adds little there.
+bulges are \cite{kormendy2013}. Near the middle the loans the galaxy's builds hold tie up nearly all the Ocean, and the eddy adds little there.
 
 \item \textbf{The Sun and the Earth, carried.} The Sun, at $8.1$~kpc, circles the
 center at about $230\,\mathrm{km\,s^{-1}}$. It is not carried by a current: it is
@@ -6989,26 +7054,19 @@ so wherever building can happen, building comes first.
 Nothing triggers it. It is left-handed, as it always was. With the first build
 time is made again: the new beat's first moment. \textbf{[Candidate]} The first
 build is the only one in the beat supplied by the fluid rather than by a
-reclaiming. The fluid gives it energy and nothing else: no kind of wave, since
-the plexus has not yet emerged, no pairing, and books that are empty. From energy
+reclaiming. The fluid gives it energy and nothing else: no pairing,
+and books that are empty. From energy
 alone a build can make a pattern only as a pair, a build and a reclaiming that do
 not belong to each other (Section~\ref{sec:antimatter}), so the first build makes
-pairs in enormous numbers. Its reclaiming takes them down and hands forward what
+pairs in enormous numbers, and the plexus they are built on emerges with it; from
+the first build on, the plexus is there at every build. Its reclaiming takes them down and hands forward what
 a build is made from. The next build rebuilds the pairs and builds the Ocean
-around them, keeping it as the settled Ocean, its amount held at $v$, and the
-plexus emerges with it. The normal fluid is the same at every place, so the
+around them, keeping it as the settled Ocean, its amount held at $v$. The normal fluid is the same at every place, so the
 Ocean's phase begins the same at every place.
 
-Every build of a pattern borrows from the Ocean next to it, and the loan returns
-to where it came from as the build moves on (Section~\ref{sec:earthrebuild}). At
-this second build no settled Ocean exists yet for a loan to return to, so what the
-builds of the pairs hold on loan there stays above the settled state. These are
-the phase's departures: one at every pattern, each small, made everywhere alike
-(Section~\ref{sec:lawopen}). Almost every pair then meets and returns to light,
-the lightest kind over the first seconds, and what is left is about six matter
-patterns for every ten billion of light, as measured
-(Section~\ref{sec:antimatter}). The departures stay, and thin only as the Ocean
-grows.
+Almost every pair meets and returns to light, and what is left is about six
+matter patterns for every ten billion of light, as measured
+(Section~\ref{sec:antimatter}).
 
 \item \textbf{The first flow.} There is no flow without a build. The first builds
 turn the phase at each place, the new beat's first flow; the flow drives the
@@ -7020,7 +7078,7 @@ supply of every build runs as it will for the rest of the beat.
 Ocean's flow per volume belong to the beat. The new beat's may match the last one's or may not; nothing guarantees
 either.
 
-\item \textbf{The light the normal fluid was built into.} The pairs' light is a
+\item \textbf{The light the pairs returned to.} The pairs' light is a
 large share of the beat's energy at first and a tiny one today. In the hot
 early beat it and the first matter carried sound together at about
 $c_{s}/\sqrt{3}$; the light was set free once the expansion had cooled it to
@@ -7032,12 +7090,10 @@ everything away at every place at once, so the gas of light at the bottom was th
 everywhere without any place needing to reach another; the normal fluid formed
 from it at almost the same point everywhere, and the build built it nearly all
 at once. The background is the same in
-every direction to about one part in $10^{5}$; the departures are where the
-``almost'' shows. They are a difference of density from place to place, not a
-stretch or a squeeze,
+every direction to about one part in $10^{5}$; the density
+differences are where the ``almost'' shows. They are not a stretch or a squeeze,
 and the plexus starts again as one connected state, so the beat carries
-essentially no long-wavelength primordial gravitational waves; the present limit
-is $r < 0.056$ (Section~\ref{sec:acrossbeats}).
+essentially no long-wavelength primordial gravitational waves; the present limit is $r < 0.036$ (Section~\ref{sec:acrossbeats}).
 \end{enumerate}
 
 \subsection{A black hole's core and a change of beat}
@@ -7070,7 +7126,7 @@ the energy staying in the plexus as heat while what was built, and its disorder,
 is reclaimed. It leaves open deriving the grip's rule from the Ocean's law;
 whether the turn is free of instabilities; how the gas of light loosens after
 the turn; at what temperature it becomes the normal fluid; whether the normal fluid forms and is built evenly
-enough to give the measured departures and
+enough to give the measured density differences and
 flatness; the six matter patterns per ten billion of light; and whether the
 next beat's settings match this one's.
 
@@ -7293,7 +7349,7 @@ Composition & $\sim 4\times 10^{51}$ confined patterns on gapped plexus waves & 
 Phase \& Flow ($\theta, u^\mu$) & The settled Ocean falls freely toward and through it, $11.2\,\mathrm{km\,s^{-1}}$ at the surface; no horizon & Smooth across the edge; the settled Ocean falls freely through it (Eq.~\eqref{eq:phaseedge}); zero phase circulation \\
 Reclaiming \& Sense & Matches build locally ($< 10^{-45}$ mismatch); radioactive $\beta$-decays release unmatched $\bar{\nu}_e$ & Strips infalling patterns of kind, version, and matter/antimatter sense without annihilation \\
 Capacity Share & $1.4\times 10^{-9}$ at the surface; clocks slow by $\sim 7\times 10^{-10}$ & Reaches $1$ at the point of no return ($2GM/c_0^2$); clock rate $U \to 0$ seen from afar \\
-The Scoop (Loan) & Gravitational binding energy ($\sim 4\times 10^{-10}\,M_\oplus$), returned as the Earth moves on & Total rest energy held on loan by the builds inside the horizon; the part held for its spin extractable in the ergosphere \\
+The Scoop (Loan) & Gravitational binding energy ($\sim 5\times 10^{-10}\,M_\oplus$), returned as the Earth moves on & Total rest energy held on loan by the builds inside the horizon; the part held for its spin extractable in the ergosphere \\
 Frame-Dragging Tilt & Re-made tilt $s$ turns GP-B gyroscopes by $-39.2\text{ mas yr}^{-1}$ & Tilt exceeds $c_s$ in the ergosphere, enforcing co-rotation; falls off as $2G(J\times r)/(c_0^2 r^3)$ \\
 Interior Regularity & Hydrostatic pressure ($360\text{ GPa}$ at center) supported by confined matter patterns & Stiffness cannot halt collapse; loosening of grip $\kappa(\phi)$ at $\varepsilon_c$ turns collapse into flow-through \\
 Return of State & Continuous as the pattern travels; geoneutrinos and heat escape freely & Early jets/accretion outside; Hawking radiation ($10^{87}\text{ yr}$) and core random walk ($\gtrsim 10^{39}\text{ yr}$) \\

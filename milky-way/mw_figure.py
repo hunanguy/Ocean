@@ -17,7 +17,7 @@ import mw_data as D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BLUE, AQUA, INK, INK2, GRID = "#2a78d6", "#1baf7a", "#0b0b0b", "#52514e", "#e4e3df"
-MODELS = (("cdm", INK2, "--", "cold dark matter"), ("parallel", BLUE, "-", "force parallel to the baryons"),
+MODELS = (("cdm", INK2, "--", "cold dark matter"), ("parallel", BLUE, "-", "parallel to the baryons"),
           ("eddy", AQUA, "-", "eddy of Equation 15"))
 
 

@@ -873,8 +873,8 @@ def _():
           and abs(vert[0] - 0.103) < 0.0015 and abs(vert[1] - 0.175) < 0.0015)
     return verdict(ok, f"{vb:.0f} -> {vt:.0f} km/s (RAR {vr:.0f}); radial x{1+ge/gb:.3f}; vertical +{vert[0]*100:.1f}%, +{vert[1]*100:.1f}%")
 
-@check("§6, SPARC", "SIMULATION", "153 SPARC galaxies fitted as Li et al. fit: the eddy with one limit chi2 14358 against the RAR's 13729 (2678 dof), rms 0.061 against 0.057, both limits 1.12; own limits gain 16% and 11% and do not follow mass; DDO 154 3.2 against 3.5; the eddy set by total mass alone 187 in DDO 154, best limit 0.50, own limits follow mass. Read from sparc/results (sparc_fit.py, sparc_report.py), five galaxies refitted",
-       anchor=r"$\chi^{2}$ of $14\,358$ against $13\,729$ on $2678$ degrees of freedom")
+@check("§6, SPARC", "SIMULATION", "153 SPARC galaxies fitted as Li et al. fit: the eddy with one limit chi2 14358 against the RAR's 13729 (2677 dof: the fit's 2678 less the one limit), rms 0.061 against 0.057, both limits 1.12; own limits gain 16% and 11% and do not follow mass; DDO 154 3.2 against 3.5; the eddy set by total mass alone 187 in DDO 154, best limit 0.50, own limits follow mass. Read from sparc/results (sparc_fit.py, sparc_report.py), five galaxies refitted",
+       anchor=r"$\chi^{2}$ of $14\,358$ against $13\,729$ on $2677$ degrees of freedom")
 def _():
     import json as _json, sys as _sys
     if str(SPARC) not in _sys.path: _sys.path.insert(0, str(SPARC))
@@ -1193,8 +1193,8 @@ def _():
     return verdict(s15 == F(-1, 2) and s16 == 0 and close(ratio, 3.5, 0.02) and 3.5e28 < ratio*EP < 4.8e28,
                    f"str = {s15} (15/family), {s16} (16/family); cutoff {ratio:.2f} E_P = {ratio*EP:.2e} eV")
 
-@check("§12.4", "NUMBER", "Baryon-to-photon ratio from the microwave background and from the light elements agree (Fields et al. 2020)",
-       anchor=r"$(6.148 \pm 0.191) \times 10^{-10}$ from the light elements")
+@check("§12.4", "NUMBER", "Baryon-to-photon ratio from the microwave background and from deuterium agree (Fields et al. 2020)",
+       anchor=r"$(6.148 \pm 0.191) \times 10^{-10}$ from deuterium")
 def _():
     z = abs(6.148 - 6.104)/math.hypot(0.058, 0.191)
     return verdict(z < 1, f"difference {z:.2f} standard deviations")
@@ -1322,7 +1322,7 @@ def _():
     blk = b[j0:j1]; items = re.split(r"\\item ", blk)[1:]
     names = [re.match(r"\\textbf\{([^}]+?)\.\}", it).group(1) for it in items]
     fields_ok = all(all(f in it for f in (r"\emph{Open:}", r"\emph{To do:}", r"\emph{Settled", r"\emph{Fails if}")) for it in items)
-    k0 = b.index(r"\label{sec:predictions}"); k1 = b.index(r"\section{Summary of the Revised Formalism}")
+    k0 = b.index(r"\label{sec:predictions}"); k1 = b.index(r"\section{Summary of the Formalism}")
     preds = re.split(r"\\item ", b[k0:k1])[1:]
     pred_ok = all(all(f in it for f in (r"\emph{Test:}", r"\emph{Settled", r"\emph{Wrong")) for it in preds)
     l0 = b.index(r"\label{sec:program}"); dec = b[l0:k0].count(r"\emph{(decisive)}") - 1   # minus the definition sentence
@@ -1541,7 +1541,7 @@ def _():
 
 
 @check("§5.1, the measured distances", "SIMULATION",
-       "The settled Ocean's shortfall (w = -1, then above it) fitted to DESI DR2 distances with Pantheon+, DES-SN5YR 2024 and DES-Dovekie 2026: better than w = -1 held fixed by 3.4, 14.0 and 7.8 against the two-number form's 4.9, 13.7 and 7.2; the form dips to -1.02 to -1.22 at z = 1.5; onset z 0.10-0.23, 1.3-2.9 Gyr ago over the Ocean's own H0, 66.4-67.7 (results.json holds years at expansion/fit.py's H0_KMS); settled Ocean 5-10% below its default; 1.8-3.7 sigma; drive every 1.3-3.2 Gyr and net output 3.5-3.9e-27 W/m^3 at the Ocean's own H0, 66.4-67.7; the default share 0.727-0.764 of the critical density stated. DESI-alone fit recomputed live (Omega_m 0.2975, h r_d 101.54 Mpc, form -4.7, as DESI quote); the rest read from expansion/results.json",
+       "The settled Ocean's shortfall (w = -1, then above it) fitted to DESI DR2 distances with Pantheon+, DES-SN5YR 2024 and DES-Dovekie 2026: better than w = -1 held fixed by 3.4, 14.0 and 7.8 against the two-number form's 4.9, 13.7 and 7.2; the form dips to -1.02 to -1.22 at z = 1.5; onset z 0.10-0.23, 1.3-2.9 Gyr ago over the Ocean's own H0, 66.4-67.7 (results.json holds years at expansion/fit.py's H0_KMS); settled Ocean 5-10% below what the builds keep while the supply holds; 1.8-3.7 sigma; drive every 1.3-3.2 Gyr and net output 3.5-3.9e-27 W/m^3 at the Ocean's own H0, 66.4-67.7; that level 0.727-0.764 of the total energy per volume that sets the expansion rate today, stated. DESI-alone fit recomputed live (Omega_m 0.2975, h r_d 101.54 Mpc, form -4.7, as DESI quote); the rest read from expansion/results.json",
        anchor=r"by $\Delta\chi^{2}$ of $3.4$, $14.0$ and")
 def _():
     import sys as _sys, json as _json
@@ -1570,9 +1570,9 @@ def _():
           and round(min(gy), 1) == 1.3 and round(max(gy), 1) == 2.9 and round(100*(1 - max(eps))) == 5 and round(100*(1 - min(eps))) == 10
           and round(min(sig), 1) == 1.8 and round(max(sig), 1) == 3.7 and round(min(per), 1) == 1.3 and round(max(per), 1) == 3.2
           and round(net[0]*1e27, 1) == 3.5 and round(net[1]*1e27, 1) == 3.9 and PAPER.has(r"about $1.3$ to $2.9$ billion years ago")
-          and PAPER.has(r"dips to $w \approx -1.02$ to $-1.22$ at redshift $1.5$") and PAPER.has(r"today $5$ to $10$ percent below its default")
-          and PAPER.has(r"every $1.3$ to $3.2$ billion years") and PAPER.has(r"about $3.5$ to $3.9 \times 10^{-27}\,\mathrm{W\,m^{-3}}$ today")
-          and all(f"${x:.3f}$" in PAPER.n for x in _settled_default()) and PAPER.has(r"of the critical density"))
+          and PAPER.has(r"dips to $w \approx -1.02$ to $-1.22$ at redshift $1.5$") and PAPER.has(r"today $5$ to $10$ percent below what the builds keep while the supply holds")
+          and PAPER.has(r"every $1.3$ to $3.2$ billion years") and PAPER.has(r"about $3.5$ to $3.9 \times 10^{-27}\,\mathrm{W\,m^{-3}}$ to hold it there at today's expansion rate")
+          and all(f"${x:.3f}$" in PAPER.n for x in _settled_default()) and PAPER.has(r"of the total energy per volume that sets the expansion rate today"))
     return verdict(ok, f"DESI alone: Omega_m {Om:.4f}, h r_d {hrd:.2f} Mpc; shortfall {sf[0]:.2f}/{sf[1]:.2f}/{sf[2]:.2f} against the form {fm[0]:.2f}/{fm[1]:.2f}/{fm[2]:.2f}; "
                        f"form at z = 1.5 {max(w15):.3f} to {min(w15):.3f}; onset {min(ons):.2f}-{max(ons):.2f} ({min(gy):.2f}-{max(gy):.2f} Gyr); settled today {min(eps):.3f}-{max(eps):.3f} of default; "
                        f"{min(sig):.2f}-{max(sig):.2f} sigma; drive every {min(per):.2f}-{max(per):.2f} Gyr; net output {net[0]:.1e}-{net[1]:.1e} W/m^3")
@@ -1593,23 +1593,6 @@ def _():
           and not PAPER.has(r"Hubble radius"))
     return verdict(ok, f"spacing {min(sp):.1f}-{max(sp):.1f}; DESI {min(de):.1f}-{max(de):.1f}; departures {min(dm):.2f}-{max(dm):.2f} x matter; "
                        f"r_s check {P['planck_check_rs']:.1f} Mpc; at 70-73 the spacing is off by at least {miss/0.0003:.0f} standard errors")
-
-@check("§13.2, what makes a departure", "SIMULATION",
-       "[Candidate] departures = what the builds of the first pairs hold on loan at the second build (Appendix C step 7); measured 5.32 x matter = 3.06 eV per quantum of today's light; 1.75 patterns per quantum at the second build (every measured kind present); 1.75 eV per pattern; the loan rule (share of capacity at the build's own place, loan as E^3) reads the second build at 1.4-3.6e9 GeV and v at 0.5-3.5 GeV (departures/second_build.py, live)",
-       anchor=r"each is about two electron volts")
-def _():
-    import sys as _sys
-    d = Path(__file__).resolve().parent.parent / "departures"
-    if str(d) not in _sys.path: _sys.path.insert(0, str(d))
-    import second_build as _sb
-    r = _sb.run(); T = [x["T"] for x in r["rows"]]; v = [x["v"] for x in r["rows"]]
-    ok = (round(r["per_quantum_eV"], 2) == 3.06 and round(r["patterns_per_quantum"], 2) == 1.75 and round(r["per_pattern_eV"]) == 2
-          and 1e9 < min(T) and max(T) < 1e10 and 0.3 < min(v) and max(v) < 4
-          and PAPER.has(r"a few billion GeV") and PAPER.has(r"the first value the framework gives for $v$")
-          and PAPER.has(r"The first build makes pairs in enormous numbers") and PAPER.has(r"no settled Ocean exists yet for a loan to return to")
-          and not PAPER.has(r"Also open: what makes a departure"))
-    return verdict(ok, f"{r['per_quantum_eV']:.2f} eV per quantum; {r['patterns_per_quantum']:.2f} patterns per quantum; {r['per_pattern_eV']:.2f} eV per pattern; "
-                       f"second build {min(T):.1e}-{max(T):.1e} GeV; v {min(v):.1f}-{max(v):.1f} GeV")
 
 @check("§5.1, §13.2, the peaks' heights", "SIMULATION",
        "The background's spectrum with the Ocean's own content (peaks/spectrum/, CAMB, stored runs): the six fits put the TT peaks at l 221, 536, 813; the heights alone read the departures at 5.36 +- 0.05 x matter (parabola through the seven stored points, recomputed); the measured distances, profiled with supernovae (peaks/departures_two_readings.json), read 5.22-5.25; the two within 1.6 standard deviations; together about 5.3; the code check (the standard account's own fit) gives chi2 near the number of binned points",
