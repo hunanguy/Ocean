@@ -7,7 +7,7 @@ from scipy.stats import chi2 as CHI2, norm
 from model import model_E, chi2_of, weff
 from supernovae import Sample, DIRS
 
-H0_KMS = 70.0           # only to turn redshift and rates into years; nothing is fitted to it
+H0_KMS = 67.0           # only to turn redshift and rates into years; nothing is fitted to it
 def lookback_gyr(z, Om=0.31):
     from scipy.integrate import quad
     return quad(lambda x: 1/((1+x)*np.sqrt(Om*(1+x)**3 + 1 - Om)), 0, z)[0]*977.8/H0_KMS
