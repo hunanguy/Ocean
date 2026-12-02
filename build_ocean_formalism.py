@@ -1045,7 +1045,7 @@ matter. A galaxy and the eddy of the medium around it are one region, and the
 energy rebuilt in the eddy, built from the Ocean left free by the loans the galaxy's builds hold,
 with one limit, gives the baryonic Tully--Fisher and radial acceleration relations
 galaxy by galaxy; the limit has not followed the slowing of the expansion over
-eleven billion years. With the Ocean's own content and expansion, and departures
+eleven billion years. With the Ocean's own expansion, and departures
 in the amount the measured distances and peaks read, the microwave
 background's peaks fall where they are measured, in place and in height.
 Neutrinoless double-beta
@@ -1535,7 +1535,8 @@ instead. The expansion history used to test the eddy's limit in distant
 galaxies, and the settled Ocean's share of the expansion, which sets the flow's
 energy, now come from that same fit to the measured expansion. The expansion
 rate today came only from its direct measurements
-(the fourteenth takes it from the Ocean's own content).
+(the fourteenth takes it from the distance sound traveled before the light was
+set free).
 The analyses, their data and
 the fits are published with this version, in the repository's milky-way, sparc
 and expansion folders, so anyone can rerun them. And it draws how a
@@ -1545,13 +1546,11 @@ pattern's one speed is shared between its travel and its own rhythm
 \medskip
 \noindent
 \textbf{The fourteenth} is the one this version records. It computed the
-microwave background's spectrum by the standard calculation, given the Ocean's
-own content and expansion, and
+microwave background's spectrum by the standard calculation, with the Ocean's own expansion, and
 the peaks come out where they are measured, in place and in height. The
 measured distances read the departures at about $5.2$ times the energy of
-ordinary matter and the peaks' heights at about $5.4$, and the two agree, so the
-acoustic peaks leave the list of what would kill the framework. The same content
-gives the expansion rate today, about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, from the
+ordinary matter and the peaks' heights at about $5.4$, and the two agree. That amount is read from the measurements, not yet derived,
+so the acoustic peaks stay on the list of what would kill the framework. The same calculation gives the expansion rate today, about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, from the
 distance sound traveled before the light was set free; the framework had taken
 it from nearby distances, which read it higher, and that difference is open.
 The relation that gives the strength of gravity from the electron mass is read
@@ -1581,6 +1580,15 @@ What would end the framework as written, named so that a reader does not have
 to hunt for them; each is open, and leaves this list once settled
 (Section~\ref{sec:killopen}). They are in the order they are being worked, the
 likeliest to end the framework first.
+
+\noindent
+\textbf{The acoustic peaks.} The microwave background's peaks need something
+present from the hot early beat on that has no pressure of its own and does not
+ring with the sound \cite{skordis2021}. The Ocean's departures are of that kind. How much they
+carry is read from the measurements, not yet derived, and until the Ocean gives
+it, the peaks stay on this list. With that amount and the Ocean's own expansion,
+the peaks fall where they are measured, in place and in height
+(Section~\ref{sec:killopen}).
 
 \noindent
 \textbf{Galaxy clusters.} Whether the Ocean gives clusters of galaxies the
@@ -1901,7 +1909,8 @@ the dynamo, and nothing but the plexus draws on this energy
 Its value today, $H_{0}$, is what other work calls the Hubble constant. It is not
 constant: it falls while matter dominates. While the builds supply the flow it would
 level off at a steady rate set by the flow's energy; the supply has fallen short
-for the last $1.3$ to $2.9$ billion years (Section~\ref{sec:withinbeat}). This framework takes its value today from its own content,
+for the last $1.3$ to $2.9$ billion years (Section~\ref{sec:withinbeat}). This framework takes its value today from the distance sound traveled before
+the light was set free,
 about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ (Section~\ref{sec:withinbeat}).
 \item[Gravity] The uneven making of time: each place makes its own time, slower
 where there is more to rebuild, and each rebuild leans toward the slower side,
@@ -2420,16 +2429,15 @@ this version, in the repository's expansion folder.
 \paragraph{The expansion rate today.} The background's hot and cold spots are
 spaced on the sky by the distance sound traveled in the light and the first
 matter before the light was set free, against the distance the light has
-traveled since. With the Ocean's own content, the light, three kinds of
-neutrino, the ordinary matter that the standard account's calculation of the first
+traveled since. With the light, three kinds of neutrino, the ordinary matter that the standard account's calculation of the first
 minutes gives from the measured light elements \cite{fields2020}, and
 departures in the amount the measured expansion gives, and with the expansion
 history above, the measured spacing \cite{planck2018params} gives the expansion
 rate today as $66$ to $68\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. DESI's distances, read
 through the same expansion history and sound distance, give the same
 \cite{desi2025}. The departures there
-carry about $5.2$ times the energy of ordinary matter. Computed in full with the
-same content \cite{lewis2000}, the background's spectrum puts the peaks' heights
+carry about $5.2$ times the energy of ordinary matter. Computed in full with the same light, neutrinos, matter and departures
+\cite{lewis2000}, the background's spectrum puts the peaks' heights
 where they are measured \cite{planck2018spectra} when the departures carry
 $5.36 \pm 0.05$ times. The distances' reading is $5.22$ to $5.25$, each
 $\pm 0.07$; with both uncertainties counted, the two are within $1.6$ standard
@@ -2452,8 +2460,8 @@ calculation is the standard one, with departures in the place it gives cold
 dark matter, a slot that carries only what departures do there: they have no
 pressure of their own, do not ring with the sound the light carries, and thin
 as the Ocean grows. The Ocean's expansion history takes the place of its
-cosmological constant. Before the light was set free the Ocean's content and
-the standard account's are the same, so the heights read the amount the
+cosmological constant. Before the light was set free, the light, neutrinos, matter and departures are
+what the standard account counts as well, so the heights read the amount the
 standard account reads \cite{planck2018params}; what the Ocean adds is the
 expansion history and the distances' reading, which agrees. Nearby distances read the expansion
 rate higher (Section~\ref{sec:lawopen}).
@@ -2877,7 +2885,8 @@ galaxy's own mass gives a different one for every galaxy. That energy per volume
 sets an acceleration, the one speed times the expansion's steady rate (the rate
 at which the expansion would level off once matter had thinned out, if the supply
 held), $5.5$ to $5.7 \times 10^{-10}\,\mathrm{m\,s^{-2}}$. That takes the
-expansion rate today from the Ocean's own content, about
+expansion rate today from the distance sound traveled before the light was set
+free, about
 $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, and the settled Ocean's share as the
 expansion measured in Section~\ref{sec:withinbeat} gives it. The limit is about
 $0.2$ of that acceleration (between $0.17$ and $0.26$ within the measurement's
@@ -3415,8 +3424,7 @@ temperature was finer than a dent a little earlier: about $2$~milliseconds of
 far time earlier for a black hole of one solar mass, about $2.5$~hours for
 Sagittarius~A*. No wave is squeezed up from below the dent; every wave that
 leaves grew, within that time, out of what the rebuild makes fresh at the finest
-scale. What is made there, in step with the clock of its place, is the plexus's own
-running, not content (Section~\ref{sec:lawrules}); it becomes the glow only as
+scale. What is made there, in step with the clock of its place, is the plexus's own running, not load (Section~\ref{sec:lawrules}); it becomes the glow only as
 the clocks part, at the black hole's own size. Calculations for
 fluids whose waves stop at a shortest length find the same thermal glow,
 whatever happens below that length \cite{unruh1995, brout1995}. Accounts that
@@ -4834,16 +4842,16 @@ already drawn cannot respond again: the grip at a place is the part of the
 capacity there not already drawn. It is read at the finest scale the Ocean has,
 the width of a dent, $\xi = \hbar c_{0}/E_{\mathrm{dent}}$, which is also the
 shortest wave of the plexus (Section~\ref{sec:lawrules}). The share there is the
-energy of what is in a region of that width against the capacity of that width,
-$(8\pi G/3)\,\varepsilon\,\xi^{2}/c_{0}^{4}$ for contents of energy density
+load in a region of that width against the capacity of that width,
+$(8\pi G/3)\,\varepsilon\,\xi^{2}/c_{0}^{4}$ for a load of energy density
 $\varepsilon$, and
 \begin{equation}
 \kappa_{\mathrm{eff}} = \kappa\left(1 - \frac{\varepsilon}{\varepsilon_{c}}\right), \qquad
 \varepsilon_{c} = \frac{3c_{0}^{4}}{8\pi G\,\xi^{2}} ,
 \label{eq:grip}
 \end{equation}
-with $\varepsilon/\varepsilon_{c}$ the share. Only what is in the Ocean counts, not the
-energy of its flow or of the plexus's running (Sections~\ref{sec:sides}
+with $\varepsilon/\varepsilon_{c}$ the share. Only the load counts, not the
+energy of the Ocean's flow or of the plexus's running (Sections~\ref{sec:sides}
 and~\ref{sec:lawrules}). At a share of one the capacity at
 a place is fully drawn,
 what is in it does not slow the clocks there, and a collapsing region stops
@@ -5380,11 +5388,11 @@ because nothing is outside it to press on it. The dent is the resonator, and
 the Planck scale is the dent seen through gravity, not a second scale. The
 plexus's waves reach down to the dent's width and no finer. The waves counted
 here are the plexus's own running, the background that carries the rulers and
-clocks; they are not contents of the Ocean and are not counted in its share
-(Section~\ref{sec:sides}). Contents are built above them, and a region a
-dent's width in radius holds contents only up to its capacity, about a
+clocks; they are not load and are not counted in the share
+(Section~\ref{sec:sides}). The load is built above them, and a region a
+dent's width in radius holds load only up to its capacity, about a
 twenty-fifth of one dent's energy (Equation~\eqref{eq:grip}): no wave as short
-as a dent is ever built as content, because the grip lets go first. A build's loan is a draw on the Ocean's energy at this scale, not on the energy
+as a dent is ever built into the load, because the grip lets go first. A build's loan is a draw on the Ocean's energy at this scale, not on the energy
 of its flow: the loans held by the Earth's builds, together the Earth's
 binding energy, come to about
 $2 \times 10^{11}\,\mathrm{J\,m^{-3}}$ at the Earth's own place, some $10^{20}$ times the
@@ -5575,6 +5583,18 @@ settled it leaves this list, and anything found that could end the framework
 joins it. They are in the order they are being worked, the likeliest to end the
 framework first. The work is set out in Section~\ref{sec:program}.
 \begin{itemize}
+\item \textbf{The acoustic peaks.} \emph{Open:} how much the departures carry.
+With the Ocean's own expansion, the background's spectrum puts the peaks where
+they are measured, in place and in height, when the departures carry about
+$5.3$ times the energy of ordinary matter, the amount the measured distances and
+the peaks' heights both read (Section~\ref{sec:withinbeat}). That amount is read,
+not derived, and it is the amount the standard account fits for its cold dark
+matter. \emph{To do:} derive from the Ocean how much the departures carry in the
+hot early beat, and the size and slope of the density differences the peaks
+grow from, then compute the spectrum with nothing fitted to the peaks.
+\emph{Settled by:} calculation, then comparison with the measured spectrum.
+\emph{Fails if} the derived amount does not put the peaks where they are
+measured.
 \item \textbf{Galaxy clusters.} \emph{Open:} whether the Ocean gives clusters of
 galaxies the turning they show, measured from how hot their gas is and how much
 they bend light, which their stars and gas alone fall far short of. A cluster is
@@ -5633,8 +5653,7 @@ down; compare that shape directly with the measured distances, not through a
 fitted form. With DESI's second release and three supernova samples it fits
 about as well as the survey's form, with one number fewer, and needs no crossing
 (Section~\ref{sec:withinbeat}); repeat with later releases, and with DESI's ruler set by the
-distance sound traveled in the early beat that the Ocean's own content gives,
-rather than left free. \emph{Settled by:} measurement,
+distance sound traveled in the early beat, rather than left free. \emph{Settled by:} measurement,
 DESI's later releases with the microwave background and supernovae.
 \emph{Fails if} a crossing of $w = -1$ is confirmed.
 \end{itemize}
@@ -5706,17 +5725,6 @@ below the dent; the odd hand count for patterns with no strong books; two weak
 directions; the grain's strength (Section~\ref{sec:plexuslaw}); the mixing
 between the neutrinos' kinds and the exact form of their oscillation in the
 rebuild's terms (Section~\ref{sec:family}).
-\item \emph{The acoustic peaks.} The peaks' relative heights need something,
-present from the hot early beat on, that holds the places where matter has
-gathered steady while the light and the first matter ring \cite{skordis2021}.
-Departures do. Computed with the
-Ocean's own content and expansion, the background's spectrum puts the peaks
-where they are measured, in place and in height: the measured distances read
-the departures at about $5.2$
-times the energy of ordinary matter, the peaks' heights at about $5.4$, the two
-within $1.6$ standard deviations, together about $5.3$
-(Section~\ref{sec:withinbeat}). Open: deriving that amount, from how much departures carry in the
-hot early beat (the next item).
 \item \emph{Departures.} Departures are patterns, rivers and eddies among them;
 they have no pressure of their own and carry energy that thins as the Ocean
 grows. An eddy is set going where a river's builds are bent round bound matter
@@ -5747,7 +5755,7 @@ whether $\Pimn$ has any role beyond the damping by light in the hot early beat
 plexus (Equation~\eqref{eq:eom}); the one-speed law and the Protection task of
 Section~\ref{sec:program} address them.
 \item \emph{The nearby expansion rate.} Distances to nearby galaxies read the
-expansion rate today higher than the Ocean's own content gives, about $73$ from
+expansion rate today higher than the sound distance does, about $73$ from
 Cepheid stars \cite{riess2024}, about $70$ from red giants \cite{freedman2025},
 with lensing time delays, which use no distance ladder, between them
 \cite{tdcosmo2025}, against about $67$ (Section~\ref{sec:withinbeat}). Open: what
@@ -6123,8 +6131,9 @@ no longer be supplied, with $\rho$ as what resets at the transition
 (Section~\ref{sec:complex}). What turns a
 contraction around is the loosening grip of the black-hole item (above,
 Equation~\eqref{eq:grip}; Appendix~\ref{sec:beatrebuild}).
-\item \textbf{The acoustic peaks.} Derive how much energy
-departures carry from the hot early beat onward. With the amount the measured
+\item \textbf{The acoustic peaks} \emph{(decisive)}. Derive how much energy
+departures carry from the hot early beat onward, and the size and slope of the
+density differences the peaks grow from. With the amount the measured
 distances and the peaks' heights read,
 the microwave background's spectrum and the baryon acoustic scale come out as
 measured (Section~\ref{sec:withinbeat}); a derived amount must land there.
@@ -6132,14 +6141,14 @@ measured (Section~\ref{sec:withinbeat}); a derived amount must land there.
 until the shortfall begins and above it after, never below $-1$, directly with
 the measured distances, as Section~\ref{sec:withinbeat} does for DESI's second
 release and three supernova samples; repeat with later releases, and with DESI's ruler set by the
-distance sound traveled in the early beat that the Ocean's own content gives,
-rather than left free.
+distance sound traveled in the early beat, rather than left free.
 \item \textbf{The growth of structure.} From the density differences the first
 builds
 leave, follow how structure grows: the clustering of matter on large scales,
 lensing by it, and where and when galaxies form, against galaxy surveys and the
 earliest galaxies seen.
-\item \textbf{The light elements.} With the Ocean's own content, compute the
+\item \textbf{The light elements.} With the Ocean's own expansion history,
+compute the
 expansion in the first minutes and the deuterium and helium it leaves, against
 their measured amounts.
 \item \textbf{The redshift budget.} Show where the energy lost by radiation
@@ -6239,6 +6248,11 @@ the relevant limits and demonstrating quantitative agreement with observations.
 D.~Clowe, M.~Brada\v{c}, A.~H. Gonzalez, M.~Markevitch, S.~W. Randall, C.~Jones
 and D.~Zaritsky, \emph{A direct empirical proof of the existence of dark
 matter}, arXiv:astro-ph/0608407 (2006).
+
+\bibitem{skordis2021}
+C.~Skordis and T.~Z\l{}o\'snik, \emph{New relativistic theory for modified
+Newtonian dynamics}, Phys. Rev. Lett. \textbf{127}, 161302 (2021);
+doi:10.1103/PhysRevLett.127.161302; arXiv:2007.00082.
 
 \bibitem{huang2013}
 K.~Huang, C.~Xiong and X.~Zhao, \emph{Scalar-field theory of dark matter},
@@ -6793,11 +6807,6 @@ R.~H. Sanders, \emph{Clusters of galaxies with modified Newtonian dynamics
 (MOND)}, Mon. Not. R. Astron. Soc. \textbf{342}, 901 (2003);
 arXiv:astro-ph/0212293.
 
-\bibitem{skordis2021}
-C.~Skordis and T.~Z\l{}o\'snik, \emph{New relativistic theory for modified
-Newtonian dynamics}, Phys. Rev. Lett. \textbf{127}, 161302 (2021);
-doi:10.1103/PhysRevLett.127.161302; arXiv:2007.00082.
-
 \bibitem{riess2024}
 A.~G. Riess, D.~Scolnic, G.~S. Anand, L.~Breuval \emph{et al.}, \emph{JWST
 validates HST distance measurements: selection of supernova subsample explains
@@ -7025,7 +7034,7 @@ the beat made and the disorder that was the arrangement of what was built.
 The flow's energy came from the builds and went to the plexus through the
 dynamo; with building stopped there is no flow, and the Ocean itself has no
 energy that was not already passed to the plexus. The plexus, not kept running, holds what it carries as heat,
-and heat is content: it counts in the share of the Ocean's capacity, as the
+and heat is load: it counts in the share of the Ocean's capacity, as the
 plexus's running did not (Section~\ref{sec:lawrules}). As the reclaiming draws
 the Ocean in, the heat is drawn in with it, alike everywhere.
 

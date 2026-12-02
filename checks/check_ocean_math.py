@@ -799,7 +799,7 @@ def _settled_default():
             sh.append(1/(Om*e0/(1 - Om) + e0))
     return min(sh), max(sh)
 
-@check("§6", "NUMBER", "The limit against the flow's energy per volume: c H_inf = 5.5-5.7e-10 for the Ocean's own expansion rate today, 66.4-67.7 (peaks/), with the settled Ocean's default share from Section 5.1; g_dag/(c H_inf) = 0.21-0.22 (0.17-0.26 with the 20% systematic); the Ocean that can be lent, (3/2) g_dag^2/8piG = 1.3e-11 J/m^3, one part in 42-46 of the flow's energy; a limit set through the horizon reached by then about 5x at z = 2.2 (the history of Section 5.1)",
+@check("§6", "NUMBER", "The limit against the flow's energy per volume: c H_inf = 5.5-5.7e-10 for the Ocean's own expansion rate today, 66.4-67.7 (peaks/), with the settled Ocean's share from Section 5.1; g_dag/(c H_inf) = 0.21-0.22 (0.17-0.26 with the 20% systematic); the Ocean that can be lent, (3/2) g_dag^2/8piG = 1.3e-11 J/m^3, one part in 42-46 of the flow's energy; a limit set through the horizon reached by then about 5x at z = 2.2 (the history of Section 5.1)",
        anchor=r"The limit is about $0.2$ of that acceleration (between")
 def _():
     from scipy.integrate import quad
@@ -814,7 +814,7 @@ def _():
     hz = [ph(E, 0)/ph(E, 2.2) for E in _ocean_histories()]
     st = (PAPER.has(r"$(3/2)\,g_{\dagger}^{2}/8\pi G \approx 1.3 \times") and PAPER.has(r"part in $42$ to $46$ of that energy per volume")
           and PAPER.has(r"$5.5$ to $5.7 \times 10^{-10}\,\mathrm{m\,s^{-2}}$. That takes the") and PAPER.has(r"between $0.17$ and $0.26$")
-          and PAPER.has(r"expansion rate today from the Ocean's own content, about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$")
+          and PAPER.has(r"expansion rate today from the distance sound traveled before the light was set free, about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$")
           and PAPER.has(r"would have been about $5$ times today's"))
     ok = (st and round(out[0][0]/1e-10, 1) == 5.5 and round(out[1][0]/1e-10, 1) == 5.7 and 0.20 < min(o[1] for o in out) and max(o[1] for o in out) < 0.22
           and round(0.8*out[1][1], 2) == 0.17 and round(1.2*out[0][1], 2) == 0.26 and close(pool, 1.3e-11, 0.03) and round(out[0][2]) == 42 and round(out[1][2]) == 46
