@@ -1,28 +1,28 @@
 Ocean_Scalar_Tensor_Hydrodynamics_v3_17 — reading manifest
 Version 3.17; 23 parts
-Document digest: 8255-6426-af5e
+Document digest: e098-e2aa-ada0
 
 Part | Token | SHA-256 | Title
-Abstract | 3be82f | 3be82fca8a56ccf916cb3d8598523b6b65d10d5f4c7760535a7b297ecf0a7d33 | Title, abstract and reader's note
-Preface | 2c1bd1 | 2c1bd1edfd9cd2677dcae6a010a3c4aa3132bedf400f3b640683f5da9956b356 | Preface: what this paper is for
-Glossary | 87c6eb | 87c6eb3a1bb2316f7cb6d68fa417443446b90f08dd44250b908feeb50e96ecc5 | Conventions and glossary
+Abstract | e68769 | e687692bc159cf099045de7cae9aec9e45a2861ae7884303fb6709b59affdd44 | Title, abstract and reader's note
+Preface | 91117e | 91117e79915c63c3bd6b0af826da45e4bde44f196b0fe60d26bc917b51c36cef | Preface: what this paper is for
+Glossary | 4dd66f | 4dd66f1ab0cf002df9299dc11898e6f7eb5076d139f1846e7fbb7087ee6ca3b2 | Conventions and glossary
 §1 | 9eff8e | 9eff8e425c34faa9e46484f9f5c5c8488c5f63fbad0cdf3be9244fc1d3d6e2ed | The Field Equation
 §2 | 4b87b6 | 4b87b6c46dd6574ef1efb5983af5db9669ef25eaf120d9bd6741e2c7e5edf96d | Tensor Definitions
 §3 | c5371c | c5371cd9b6cd4a9fdcdaddf2f9a2874bf9eb62aad28d98a7a3e7277497da8631 | Scalar-Field Dynamics
 §4 | 997ac7 | 997ac7a7fcf654f4f735247aee8e35e664309e693473051801a390e42e799def | The Ocean Interpretation
-§5 | e0e478 | e0e478e41b6dda0ca8b0545e8ca21540cc5b7d83b45c638854d5f64a559d177f | Cosmological Heartbeat
-§6 | 5331e2 | 5331e2cc3183fb6aaf8308a50d906388eab56dc52d546e4876c4720fc378ab73 | Galactic Dynamics
+§5 | 7f561b | 7f561b92750b73ffe8594862c1c6d7a517bbab08cc77b19585ffa576fcebec8b | Cosmological Heartbeat
+§6 | 62a249 | 62a2496e112ebe6fa896909ba48883424f258c48ee3cae2c9b5e09768b4940e4 | Galactic Dynamics
 §7 | 09b69b | 09b69bbb11cf9c53308e6f54e7619eb59448d629aed420343ffad97c389249db | The Localization Threshold
-§8 | 2946d7 | 2946d7d4e9da345ea8b9f055d5d526d0c17ad143d054b9ea16964d29e7d86d1d | Limiting Regimes
+§8 | a084af | a084afa407b2ddef4a6da2daadee3f434ba4a00701fc9ce1323fff5e0ca8002f | Limiting Regimes
 §9 | 609554 | 609554896c13b9ce37b8481983022b28d1286eda6f772dc1fb518a17677bb160 | Conservation and Consistency Conditions
 §10 | a8a4c4 | a8a4c445cfc921fa67cb98b449b2193ebbe8fad20414c0dec224a2708691be6f | Relation to Existing Work
-§11 | 0a3eaf | 0a3eafaad03364fcb2498bb1ad81f8cfe142c1148defe6fc4231fdcf08df9ce9 | One Speed and the Split
-§12 | d904d9 | d904d9b31cbfc3bdf0ea76ef636584d9d84cbb63015953cfa96590510b005591 | The Rebuild and the Law
-§13 | 74667b | 74667b7b4cc539aacd3c854a80ffcb1351dd867ccaad2091981d3c94be9fbe24 | Open Items
-§14 | 94b533 | 94b533d96477c8f77715c54034a58b31738530ad0fbd612ea0486e0386f948bc | Research Program
+§11 | f0f63e | f0f63e702f41a2a2d94fb64b02e33a7ed7b9e0247a2c97fdb45debb91174f964 | One Speed and the Split
+§12 | 49de75 | 49de7576b34d7672f24759a1fefc3c19b39d7878e86c5e1a6941b9cf668b8acc | The Rebuild and the Law
+§13 | 45ac7e | 45ac7ea5c06b52751769bbfbd86a4827a1be49413a06a818eebac907f64b5b6f | Open Items
+§14 | a9b829 | a9b8297923c16dad74d8b079a1e1fb7f671566f9f5950aa235136ff0797eda69 | Research Program
 §15 | 83d5d7 | 83d5d77a5885f3d5eed4e82384c5315a049e4c84ab92a0abddef302481f6323c | Predictions
 §16 | e931b5 | e931b5f610952a6cced21db8a19fea8b1e4c9ba6c31209f9064bf26be2138d4f | Summary of the Formalism
 Appendix A | d67e35 | d67e3515cd98f54bb3c852025934bcca3600c7f01be16c0c3ec0c466650f97c8 | The Rebuild of a Spinning Black Hole
 Appendix B | ad80f8 | ad80f89b92f75136f77fa3a03e24e4c14d6dc760180a7ce199fa41ead7cc5ae6 | The Rebuild of the Milky Way's Eddy
-Appendix C | 58a9af | 58a9af74dfaf36f1de20c0d5ec692415f6659c5e3dfda51cb17213084ebb489c | The Rebuild across a Change of Beat
-References | e6f24d | e6f24d90094041bb83dd2a075cd19d6e8658e22de2a120a9a689f13f486c9053 | References and reference basis
+Appendix C | cf7ee5 | cf7ee5fbd7688f86ee1f8ce0539dc4ec589730223ca41d9d769a4e42e43ead61 | The Rebuild across a Change of Beat
+References | 07df8f | 07df8fe22821c559fe01faee3773bd723d17c230fee49b26733cc9feb4f78e2e | References and reference basis
