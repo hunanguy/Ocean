@@ -563,13 +563,14 @@ def _():
     L = G**2*me**6/(alpha**6*hbar**4)
     return verdict(close(L, 1.36e-52, 0.005), f"{L:.4e} m^-2")
 
-@check("§14", "NUMBER", "G = alpha^3 hbar^2 sqrt(Lambda)/m_e^3 within ~10 percent with measured Lambda, a few percent with local H0",
-       anchor=r"comes within about ten percent of the measured $G$")
+@check("§14", "NUMBER", "G = alpha^3 hbar^2 sqrt(Lambda)/m_e^3 with Lambda = 3/c^2 (steady rate)^2, the settled Ocean's own (the Ocean's H0 66.4-67.7 from peaks/, default share 0.727-0.764 from Section 5.1): 0.91-0.95 of the measured G, within 5 to 9 percent",
+       anchor=r"it comes within $5$ to $9$ percent of the measured $G$")
 def _():
-    Lp = 3*(67.36e3/3.0857e22)**2*0.6847/c**2; Ll = 3*(73.0e3/3.0857e22)**2*0.6847/c**2
-    g1 = alpha**3*hbar**2*math.sqrt(Lp)/me**3/G; g2 = alpha**3*hbar**2*math.sqrt(Ll)/me**3/G
-    return verdict(abs(g1 - 1) < 0.12 and abs(g2 - 1) < 0.05,
-                   f"Planck 2018 Lambda: G ratio {g1:.3f}; H0 = 73 km/s/Mpc: {g2:.3f} (inputs: Planck 2018 H0 and Omega_Lambda)")
+    lo, hi = _settled_default()
+    L = [3*(H0_OCEAN[0]*1e3/3.0857e22)**2*lo/c**2, 3*(H0_OCEAN[1]*1e3/3.0857e22)**2*hi/c**2]
+    g = [alpha**3*hbar**2*math.sqrt(x)/me**3/G for x in L]
+    return verdict(round(100*(1 - g[0])) == 9 and round(100*(1 - g[1])) == 5 and not PAPER.has(r"within a few percent if the locally measured"),
+                   f"the settled Ocean's own Lambda {L[0]:.3e}-{L[1]:.3e} m^-2: G ratio {g[0]:.3f}-{g[1]:.3f}")
 
 @check("§8.1", "NUMBER", "Hawking temperature of a solar-mass black hole ~60 nK; mass loss ~1e-45 kg/s",
        anchor=r"the Hawking temperature is about $60$~nK")
@@ -764,6 +765,28 @@ def _ocean_histories():
             out.append(E)
     return out
 
+def _peaks():
+    """The expansion rate today from the Ocean's own light, neutrinos, matter and departures (peaks/expansion_rate.py), recomputed live."""
+    import sys as _sys
+    pk = Path(__file__).resolve().parent.parent / "peaks"
+    if str(pk) not in _sys.path: _sys.path.insert(0, str(pk))
+    import expansion_rate as _er
+    return _er.run()
+
+_PK = None
+def _peaks_cached():
+    global _PK
+    if _PK is None: _PK = _peaks()
+    return _PK
+
+class _H0O:
+    """(lowest, highest) of the two routes over the six fits, rounded to 0.1 as the paper's numbers use."""
+    def __getitem__(self, i):
+        rows = _peaks_cached()["rows"]; v = [r["H0_spacing"] for r in rows] + [r["H0_desi"] for r in rows]
+        return round((min(v), max(v))[i], 1)
+    def __iter__(self): return iter((self[0], self[1]))
+H0_OCEAN = _H0O()
+
 def _settled_default():
     """The settled Ocean's default energy per volume as a share of today's critical
     density, from the six shortfall fits of Section 5.1: (smallest, largest)."""
@@ -776,25 +799,25 @@ def _settled_default():
             sh.append(1/(Om*e0/(1 - Om) + e0))
     return min(sh), max(sh)
 
-@check("§6", "NUMBER", "The limit against the flow's energy per volume: c H_inf = 5.8-6.2e-10 for the measured H0, 70-73, with the settled Ocean's default share from Section 5.1; g_dag/(c H_inf) = 0.19-0.21 (0.15-0.25 with the 20% systematic); the Ocean that can be lent, (3/2) g_dag^2/8piG = 1.3e-11 J/m^3, one part in 47-53 of the flow's energy; a limit set through the horizon reached by then about 5x at z = 2.2 (the history of Section 5.1)",
+@check("§6", "NUMBER", "The limit against the flow's energy per volume: c H_inf = 5.5-5.7e-10 for the Ocean's own expansion rate today, 66.4-67.7 (peaks/), with the settled Ocean's share from Section 5.1; g_dag/(c H_inf) = 0.21-0.22 (0.17-0.26 with the 20% systematic); the Ocean that can be lent, (3/2) g_dag^2/8piG = 1.3e-11 J/m^3, one part in 42-46 of the flow's energy; a limit set through the horizon reached by then about 5x at z = 2.2 (the history of Section 5.1)",
        anchor=r"The limit is about $0.2$ of that acceleration (between")
 def _():
     from scipy.integrate import quad
     out = []
     pool = 1.5*gdag**2/(8*math.pi*G)
     lo, hi = _settled_default()
-    for H0, OL in ((70.0, lo), (73.0, hi)):
+    for H0, OL in ((H0_OCEAN[0], lo), (H0_OCEAN[1], hi)):
         H = H0*1e3/3.0857e22; Hinf = H*math.sqrt(OL); eps = OL*3*H*H/(8*math.pi*G)*c*c
         out.append((c*Hinf, gdag/(c*Hinf), eps/pool))
     def ph(E, z):
         I, _ = quad(lambda u: math.exp(u)/E(math.exp(u) - 1), math.log(1 + z), math.log(1e9), limit=400); return I/(1 + z)
     hz = [ph(E, 0)/ph(E, 2.2) for E in _ocean_histories()]
-    st = (PAPER.has(r"$(3/2)\,g_{\dagger}^{2}/8\pi G \approx 1.3 \times") and PAPER.has(r"part in $47$ to $53$ of that energy per volume")
-          and PAPER.has(r"$5.8$ to $6.2 \times 10^{-10}\,\mathrm{m\,s^{-2}}$. That takes the") and PAPER.has(r"between $0.15$ and $0.25$")
-          and PAPER.has(r"$H_{0} = 70$ to $73\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$")
+    st = (PAPER.has(r"$(3/2)\,g_{\dagger}^{2}/8\pi G \approx 1.3 \times") and PAPER.has(r"part in $42$ to $46$ of that energy per volume")
+          and PAPER.has(r"$5.5$ to $5.7 \times 10^{-10}\,\mathrm{m\,s^{-2}}$. That takes the") and PAPER.has(r"between $0.17$ and $0.26$")
+          and PAPER.has(r"expansion rate today from the distance sound traveled before the light was set free, about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$")
           and PAPER.has(r"would have been about $5$ times today's"))
-    ok = (st and round(out[0][0]/1e-10, 1) == 5.8 and round(out[1][0]/1e-10, 1) == 6.2 and 0.19 < min(o[1] for o in out) and max(o[1] for o in out) < 0.21
-          and round(0.8*out[1][1], 2) == 0.15 and round(1.2*out[0][1], 2) == 0.25 and close(pool, 1.3e-11, 0.03) and round(out[0][2]) == 47 and round(out[1][2]) == 53
+    ok = (st and round(out[0][0]/1e-10, 1) == 5.5 and round(out[1][0]/1e-10, 1) == 5.7 and 0.20 < min(o[1] for o in out) and max(o[1] for o in out) < 0.22
+          and round(0.8*out[1][1], 2) == 0.17 and round(1.2*out[0][1], 2) == 0.26 and close(pool, 1.3e-11, 0.03) and round(out[0][2]) == 42 and round(out[1][2]) == 46
           and 4.5 < min(hz) and max(hz) < 5.5)
     return verdict(ok, f"c H_inf = {out[0][0]:.2e}, {out[1][0]:.2e}; g/(cH) = {out[0][1]:.3f}, {out[1][1]:.3f}; lendable {pool:.2e} J/m^3 = 1/{out[0][2]:.0f} and 1/{out[1][2]:.0f} of the flow's energy; horizon-set at z=2.2: x{min(hz):.2f}-{max(hz):.2f}")
 
@@ -850,8 +873,8 @@ def _():
           and abs(vert[0] - 0.103) < 0.0015 and abs(vert[1] - 0.175) < 0.0015)
     return verdict(ok, f"{vb:.0f} -> {vt:.0f} km/s (RAR {vr:.0f}); radial x{1+ge/gb:.3f}; vertical +{vert[0]*100:.1f}%, +{vert[1]*100:.1f}%")
 
-@check("§6, SPARC", "SIMULATION", "153 SPARC galaxies fitted as Li et al. fit: the eddy with one limit chi2 14358 against the RAR's 13729 (2678 dof), rms 0.061 against 0.057, both limits 1.12; own limits gain 16% and 11% and do not follow mass; DDO 154 3.2 against 3.5; the eddy set by total mass alone 187 in DDO 154, best limit 0.50, own limits follow mass. Read from sparc/results (sparc_fit.py, sparc_report.py), five galaxies refitted",
-       anchor=r"$\chi^{2}$ of $14\,358$ against $13\,729$ on $2678$ degrees of freedom")
+@check("§6, SPARC", "SIMULATION", "153 SPARC galaxies fitted as Li et al. fit: the eddy with one limit chi2 14358 against the RAR's 13729 (2677 dof: the fit's 2678 less the one limit), rms 0.061 against 0.057, both limits 1.12; own limits gain 16% and 11% and do not follow mass; DDO 154 3.2 against 3.5; the eddy set by total mass alone 187 in DDO 154, best limit 0.50, own limits follow mass. Read from sparc/results (sparc_fit.py, sparc_report.py), five galaxies refitted",
+       anchor=r"$\chi^{2}$ of $14\,358$ against $13\,729$ on $2677$ degrees of freedom")
 def _():
     import json as _json, sys as _sys
     if str(SPARC) not in _sys.path: _sys.path.insert(0, str(SPARC))
@@ -876,12 +899,12 @@ def _():
                        f"own-limit gain {gain(e)*100:.0f}%, {gain(r)*100:.0f}%; trend with mass p {e['trends']['log_Mb']['p']:.2f}; DDO 154 {e['per_galaxy']['DDO154']['chi2nu_120']:.1f} / {r['per_galaxy']['DDO154']['chi2nu_120']:.2f}; "
                        f"total-mass eddy: DDO 154 {c_['eddy']['per_galaxy']['DDO154']['chi2nu_120']:.0f}, limit {c_['eddy']['shared_gdag']:.2f}, trend p {c_['eddy']['trends']['log_Mb']['p']:.0e}; five galaxies refitted to {worst:.0e}")
 
-@check("§6", "NUMBER", "c H0/2pi = 1.08-1.13e-10 (H0 70, 73, measured); late-time c H0 sqrt(Om_settled)/2pi = 0.92-0.99e-10; H(2.3)/H0 = 3.4-3.5 (the history of Section 5.1)",
-       anchor=r"$1.08$ to $1.13 \times 10^{-10}\,\mathrm{m\,s^{-2}}$")
+@check("§6", "NUMBER", "c H0/2pi = 1.03-1.05e-10 (the Ocean's own H0, 66.4-67.7, peaks/); late-time c H0 sqrt(Om_settled)/2pi = 0.88-0.91e-10; H(2.3)/H0 = 3.4-3.5 (the history of Section 5.1)",
+       anchor=r"$1.03$ to $1.05 \times 10^{-10}\,\mathrm{m\,s^{-2}}$")
 def _():
-    Mpc = 3.0857e22; a = [c*h*1e3/Mpc/(2*math.pi) for h in (70.0, 73.0)]; lo, hi = _settled_default(); b = [a[0]*math.sqrt(lo), a[1]*math.sqrt(hi)]
+    Mpc = 3.0857e22; a = [c*h*1e3/Mpc/(2*math.pi) for h in H0_OCEAN]; lo, hi = _settled_default(); b = [a[0]*math.sqrt(lo), a[1]*math.sqrt(hi)]
     Es = [E(2.3) for E in _ocean_histories()]
-    ok = (close(a[0], 1.08e-10, 0.01) and close(a[1], 1.13e-10, 0.01) and close(b[0], 0.92e-10, 0.01) and close(b[1], 0.99e-10, 0.01)
+    ok = (round(a[0]/1e-10, 2) == 1.03 and round(a[1]/1e-10, 2) == 1.05 and round(b[0]/1e-10, 2) == 0.88 and round(b[1]/1e-10, 2) == 0.91
           and round(min(Es), 1) == 3.4 and round(max(Es), 1) == 3.5 and PAPER.has(r"would have a limit $3.4$ to $3.5$ times today's"))
     return verdict(ok, f"{a[0]:.3e}, {a[1]:.3e}; late-time {b[0]:.3e}, {b[1]:.3e}; H(2.3)/H0 = {min(Es):.2f}-{max(Es):.2f}")
 
@@ -1170,8 +1193,8 @@ def _():
     return verdict(s15 == F(-1, 2) and s16 == 0 and close(ratio, 3.5, 0.02) and 3.5e28 < ratio*EP < 4.8e28,
                    f"str = {s15} (15/family), {s16} (16/family); cutoff {ratio:.2f} E_P = {ratio*EP:.2e} eV")
 
-@check("§12.4", "NUMBER", "Baryon-to-photon ratio from the microwave background and from the light elements agree (Fields et al. 2020)",
-       anchor=r"$(6.148 \pm 0.191) \times 10^{-10}$ from the light elements")
+@check("§12.4", "NUMBER", "Baryon-to-photon ratio from the microwave background and from deuterium agree (Fields et al. 2020)",
+       anchor=r"$(6.148 \pm 0.191) \times 10^{-10}$ from deuterium")
 def _():
     z = abs(6.148 - 6.104)/math.hypot(0.058, 0.191)
     return verdict(z < 1, f"difference {z:.2f} standard deviations")
@@ -1203,19 +1226,19 @@ def _():
     v2, mu0 = 1.3, 0.7; V0 = 2*v2*mu0*mu0
     return verdict(worst < 1e-12 and close(V0 - v2*mu0*mu0, v2*mu0*mu0, 1e-12), f"largest difference between the two laws {worst:.1e}; settled energy V0 - v^2 mu0^2 = v^2 mu0^2")
 
-@check("§12.7, §6", "NUMBER", "The Earth's loan (binding energy) per volume ~2e11 J/m^3: ~1e20 times the flow's energy per volume (6.0-6.9e-10 J/m^3, Section 5.1), ~1e22 times the Ocean that can be lent at a place ((3/2) g^2/8 pi G, Section 6); an eddy's central load 1e5-1e7 times the flow's energy",
+@check("§12.7, §6", "NUMBER", "The Earth's loan (binding energy) per volume ~2e11 J/m^3: ~1e20 times the flow's energy per volume (5.4-5.9e-10 J/m^3, Section 5.1, at the Ocean's own H0), ~1e22 times the Ocean that can be lent at a place ((3/2) g^2/8 pi G, Section 6); an eddy's central load 1e5-1e7 times the flow's energy",
        anchor=r"$2 \times 10^{11}\,\mathrm{J\,m^{-3}}$ at the Earth's own place, some $10^{20}$ times the")
 def _():
     ME, RE = 5.9722e24, 6.371e6; W = 0.6*G*ME**2/RE; per = W/(4/3*math.pi*RE**3)
     lo, hi = _settled_default()
-    eps = [lo*3*(70.0e3/3.0857e22)**2/(8*math.pi*G)*c*c, hi*3*(73.0e3/3.0857e22)**2/(8*math.pi*G)*c*c]
+    eps = [lo*3*(H0_OCEAN[0]*1e3/3.0857e22)**2/(8*math.pi*G)*c*c, hi*3*(H0_OCEAN[1]*1e3/3.0857e22)**2/(8*math.pi*G)*c*c]
     cap = 1.5*gdag**2/(8*math.pi*G)
-    Hinf = 70.0e3/3.0857e22*math.sqrt(lo)
+    Hinf = H0_OCEAN[0]*1e3/3.0857e22*math.sqrt(lo)
     cores = []
     for Mb in (1e8, 6e10, 1e12):
         m = Mb*Msun; V2 = math.sqrt(G*m*gdag); Rt2 = G*m/gdag
         cores.append(3*V2/(4*math.pi*G*Rt2)*c*c/eps[0])
-    ok = (close(per, 2e11, 0.1) and close(W/(ME*c*c), 4e-10, 0.1) and round(eps[0]*1e10, 1) == 6.0 and round(eps[1]*1e10, 1) == 6.9 and PAPER.has(r"about $6.0$ to $6.9 \times")
+    ok = (close(per, 2e11, 0.1) and close(W/(ME*c*c), 4e-10, 0.1) and round(eps[0]*1e10, 1) == 5.4 and round(eps[1]*1e10, 1) == 5.9 and PAPER.has(r"about $5.4$ to $5.9 \times")
           and 2e20 < per/max(eps) and per/min(eps) < 6e20 and 1e22 < per/cap < 2e22 and PAPER.has(r"some $10^{22}$ times that")
           and close(cap/eps[0], 0.5*(gdag/(c*Hinf))**2, 1e-9) and 0.018 < cap/eps[0] < 0.026 and 5e4 < min(cores) and max(cores) < 1e7)
     return verdict(ok, f"loan {W:.2e} J = {W/(ME*c*c):.1e} of the Earth's mass, {per:.2e} J/m^3; flow's energy {eps[0]:.2e}-{eps[1]:.2e} J/m^3; ratio {per/eps[0]:.1e}; "
@@ -1299,7 +1322,7 @@ def _():
     blk = b[j0:j1]; items = re.split(r"\\item ", blk)[1:]
     names = [re.match(r"\\textbf\{([^}]+?)\.\}", it).group(1) for it in items]
     fields_ok = all(all(f in it for f in (r"\emph{Open:}", r"\emph{To do:}", r"\emph{Settled", r"\emph{Fails if}")) for it in items)
-    k0 = b.index(r"\label{sec:predictions}"); k1 = b.index(r"\section{Summary of the Revised Formalism}")
+    k0 = b.index(r"\label{sec:predictions}"); k1 = b.index(r"\section{Summary of the Formalism}")
     preds = re.split(r"\\item ", b[k0:k1])[1:]
     pred_ok = all(all(f in it for f in (r"\emph{Test:}", r"\emph{Settled", r"\emph{Wrong")) for it in preds)
     l0 = b.index(r"\label{sec:program}"); dec = b[l0:k0].count(r"\emph{(decisive)}") - 1   # minus the definition sentence
@@ -1381,6 +1404,8 @@ def _():
         ("not from General Relativity", "§11.5: the first-order law is the known massless Fierz-Pauli form (Fable, 22 Nov)"),
         ("each checked numerically:", "§11.7: the consequences are General Relativity's own (Fable, 22 Nov)"),
         ("negligible today or is the eddy", "§6: the eddy is a departure from the settled Ocean (Keith, 22 Nov 10:37)"),
+        ("Ocean's own content", "Keith, 1-2 Dec: the Ocean has no content; name the light, neutrinos, matter and departures"),
+        ("background state of the Ocean", "Keith, 2 Dec (K65): no second substance; the Ocean's own state"),
         ("each of its builds reads the galaxy only through", "§6: Eq. 15 averages over the sphere; how a round eddy does so is open (Neon, 22 Nov)"),
     ]
     found = [ph for ph, _why in ruled_out if ph in PAPER.n]
@@ -1518,7 +1543,7 @@ def _():
 
 
 @check("§5.1, the measured distances", "SIMULATION",
-       "The settled Ocean's shortfall (w = -1, then above it) fitted to DESI DR2 distances with Pantheon+, DES-SN5YR 2024 and DES-Dovekie 2026: better than w = -1 held fixed by 3.4, 14.0 and 7.8 against the two-number form's 4.9, 13.7 and 7.2; the form dips to -1.02 to -1.22 at z = 1.5; onset z 0.10-0.23, 1.3-2.7 Gyr ago; settled Ocean 5-10% below its default; 1.8-3.7 sigma; drive every 1.2-3.1 Gyr; net output 4-5e-27 W/m^3; the default share 0.727-0.764 of the critical density stated. DESI-alone fit recomputed live (Omega_m 0.2975, h r_d 101.54 Mpc, form -4.7, as DESI quote); the rest read from expansion/results.json",
+       "The settled Ocean's shortfall (w = -1, then above it) fitted to DESI DR2 distances with Pantheon+, DES-SN5YR 2024 and DES-Dovekie 2026: better than w = -1 held fixed by 3.4, 14.0 and 7.8 against the two-number form's 4.9, 13.7 and 7.2; the form dips to -1.02 to -1.22 at z = 1.5; onset z 0.10-0.23, 1.3-2.9 Gyr ago over the Ocean's own H0, 66.4-67.7 (results.json holds years at expansion/fit.py's H0_KMS); settled Ocean 5-10% below what the builds keep while the supply holds; 1.8-3.7 sigma; drive every 1.3-3.2 Gyr and net output 3.5-3.9e-27 W/m^3 at the Ocean's own H0, 66.4-67.7; that level 0.727-0.764 of the total energy per volume that sets the expansion rate today, stated. DESI-alone fit recomputed live (Omega_m 0.2975, h r_d 101.54 Mpc, form -4.7, as DESI quote); the rest read from expansion/results.json",
        anchor=r"by $\Delta\chi^{2}$ of $3.4$, $14.0$ and")
 def _():
     import sys as _sys, json as _json
@@ -1534,24 +1559,83 @@ def _():
     fm = [-R[n]["form"]["dchi2"] for n in S]
     w15 = [R[n]["form"]["w_z15"] for n in S]
     ons = [R[n][f"shortfall_wu{u}"]["onset_z"] for n in S for u in (0, 1)]
-    gy = [R[n][f"shortfall_wu{u}"]["onset_gyr"] for n in S for u in (0, 1)]
+    import re as _re; _hk = float(_re.search(r"^H0_KMS = ([0-9.]+)", (ex / "fit.py").read_text(), _re.M).group(1))
+    gy = [R[n][f"shortfall_wu{u}"]["onset_gyr"]*_hk/H for n in S for u in (0, 1) for H in H0_OCEAN]
     eps = [R[n][f"shortfall_wu{u}"]["settled_today"] for n in S for u in (0, 1)]
     sig = [R[n][f"shortfall_wu{u}"]["sigma"] for n in S for u in (0, 1)]
-    per = [977.8/70/R[n][f"shortfall_wu{u}"]["K_over_H0"] for n in S for u in (0, 1)]
-    _lo, _hi = _settled_default(); _rc = 3*(70e3/3.0857e22)**2/(8*math.pi*G)*c*c
-    net = 3*(70e3/3.0857e22)*np.array([_lo*_rc, _hi*_rc*(73/70)**2])
+    per = [977.8/H/R[n][f"shortfall_wu{u}"]["K_over_H0"] for n in S for u in (0, 1) for H in H0_OCEAN]
+    _lo, _hi = _settled_default(); _H = [x*1e3/3.0857e22 for x in H0_OCEAN]
+    net = np.array([3*_H[0]*_lo*3*_H[0]**2/(8*math.pi*G)*c*c, 3*_H[1]*_hi*3*_H[1]**2/(8*math.pi*G)*c*c])
     ok = (round(Om, 3) == 0.297 and abs(hrd - 101.54) < 0.05 and round(-R["DESI DR2 alone"]["form"]["dchi2"], 1) == 4.7
           and [round(x, 1) for x in sf] == [3.4, 14.0, 7.8] and [round(x, 1) for x in fm] == [4.9, 13.7, 7.2]
           and round(max(w15), 2) == -1.02 and round(min(w15), 2) == -1.22 and min(ons) == 0.10 and max(ons) == 0.23
-          and round(min(gy), 1) == 1.3 and round(max(gy), 1) == 2.7 and round(100*(1 - max(eps))) == 5 and round(100*(1 - min(eps))) == 10
-          and round(min(sig), 1) == 1.8 and round(max(sig), 1) == 3.7 and round(min(per), 1) == 1.2 and round(max(per), 1) == 3.1
-          and 3.5 < net[0]*1e27 and net[1]*1e27 < 5
-          and PAPER.has(r"dips to $w \approx -1.02$ to $-1.22$ at redshift $1.5$") and PAPER.has(r"today $5$ to $10$ percent below its default")
-          and PAPER.has(r"every $1.2$ to $3.1$ billion years") and PAPER.has(r"about $4$ to $5 \times 10^{-27}\,\mathrm{W\,m^{-3}}$ today")
-          and all(f"${x:.3f}$" in PAPER.n for x in _settled_default()) and PAPER.has(r"of the critical density"))
+          and round(min(gy), 1) == 1.3 and round(max(gy), 1) == 2.9 and round(100*(1 - max(eps))) == 5 and round(100*(1 - min(eps))) == 10
+          and round(min(sig), 1) == 1.8 and round(max(sig), 1) == 3.7 and round(min(per), 1) == 1.3 and round(max(per), 1) == 3.2
+          and round(net[0]*1e27, 1) == 3.5 and round(net[1]*1e27, 1) == 3.9 and PAPER.has(r"about $1.3$ to $2.9$ billion years ago")
+          and PAPER.has(r"dips to $w \approx -1.02$ to $-1.22$ at redshift $1.5$") and PAPER.has(r"today $5$ to $10$ percent below what the builds keep while the supply holds")
+          and PAPER.has(r"every $1.3$ to $3.2$ billion years") and PAPER.has(r"about $3.5$ to $3.9 \times 10^{-27}\,\mathrm{W\,m^{-3}}$ to hold it there at today's expansion rate")
+          and all(f"${x:.3f}$" in PAPER.n for x in _settled_default()) and PAPER.has(r"of the total energy per volume that sets the expansion rate today"))
     return verdict(ok, f"DESI alone: Omega_m {Om:.4f}, h r_d {hrd:.2f} Mpc; shortfall {sf[0]:.2f}/{sf[1]:.2f}/{sf[2]:.2f} against the form {fm[0]:.2f}/{fm[1]:.2f}/{fm[2]:.2f}; "
                        f"form at z = 1.5 {max(w15):.3f} to {min(w15):.3f}; onset {min(ons):.2f}-{max(ons):.2f} ({min(gy):.2f}-{max(gy):.2f} Gyr); settled today {min(eps):.3f}-{max(eps):.3f} of default; "
                        f"{min(sig):.2f}-{max(sig):.2f} sigma; drive every {min(per):.2f}-{max(per):.2f} Gyr; net output {net[0]:.1e}-{net[1]:.1e} W/m^3")
+
+@check("§5.1, the expansion rate today", "SIMULATION",
+       "The expansion rate today from the Ocean's own light, neutrinos, matter and departures (peaks/expansion_rate.py, live): the peaks' measured spacing, 100 theta* = 1.0411, gives 66.4-67.4 over the six shortfall fits; DESI's distances with the Ocean's sound distance (r_d = 1.0184 r_s) give 66.5-67.7; stated as 66 to 68; departures there 5.2 times ordinary matter (omega_b 0.0224 from the light elements); r_s at Planck's own h, Omega_m reproduces 144.4 Mpc; at 70 and 73 the spacing misses the measurement by more than 60 of its standard errors",
+       anchor=r"rate today as $66$ to $68\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$")
+def _():
+    P = _peaks_cached(); rows = P["rows"]
+    sp = [r["H0_spacing"] for r in rows]; de = [r["H0_desi"] for r in rows]; dm = [r["departures_over_matter"] for r in rows]
+    miss = min(min(r["theta_at_70"], r["theta_at_73"]) for r in rows) - 1.0411
+    ok = (len(rows) == 6 and round(P["planck_check_rs"], 1) == 144.4
+          and round(min(sp), 1) == 66.4 and round(max(sp), 1) == 67.4 and round(min(de), 1) == 66.5 and round(max(de), 1) == 67.7
+          and 66 <= round(min(sp + de)) and round(max(sp + de)) <= 68 and all(abs(x - 5.2) < 0.06 for x in dm)
+          and miss/0.0003 > 60
+          and PAPER.has(r"carry about $5.2$ times the energy of ordinary matter") and PAPER.has(r"about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ (Section~\ref{sec:withinbeat})")
+          and PAPER.has(r"\item[The expansion rate] How fast the Ocean flows apart") and PAPER.has(r"Open: what in the Ocean makes the nearby reading higher")
+          and not PAPER.has(r"Hubble radius"))
+    return verdict(ok, f"spacing {min(sp):.1f}-{max(sp):.1f}; DESI {min(de):.1f}-{max(de):.1f}; departures {min(dm):.2f}-{max(dm):.2f} x matter; "
+                       f"r_s check {P['planck_check_rs']:.1f} Mpc; at 70-73 the spacing is off by at least {miss/0.0003:.0f} standard errors")
+
+@check("§5.1, §13.2, the peaks' heights", "SIMULATION",
+       "The background's spectrum with the Ocean's own light, neutrinos, matter and departures (peaks/spectrum/, CAMB, stored runs): the six fits put the TT peaks at l 221, 536, 813; the heights alone read the departures at 5.36 +- 0.05 x matter (parabola through the seven stored points, recomputed); the measured distances, profiled with supernovae (peaks/departures_two_readings.json), read 5.22-5.25; the two within 1.6 standard deviations; together about 5.3; the code check (the standard account's own fit) gives chi2 near the number of binned points",
+       anchor=r"$5.36 \pm 0.05$ times")
+def _():
+    import json as _json, numpy as _np
+    pk = Path(__file__).resolve().parent.parent / "peaks"
+    S = _json.load(open(pk / "spectrum" / "spectrum_results.json")); D = _json.load(open(pk / "departures_two_readings.json"))
+    w, c = _np.array(D["heights"]["points"]).T; c2, c1, _c0 = _np.polyfit(w, c, 2); hw = -c1/(2*c2); hs = 1/_np.sqrt(c2)
+    ex = [f["expansion_omega_d"]/0.0224 for f in D["fits"]]; gap = [f["gap_over_combined_sigma"] for f in D["fits"]]
+    joint = [f["joint_departures_over_matter"] for f in D["fits"]]
+    peaks_ok = all([p[0] for p in r["tt_peaks"]] == [221, 536, 813] for r in S["rows"]) and len(S["rows"]) == 6
+    ok = (peaks_ok and round(hw/0.0224, 2) == 5.36 and round(hs/0.0224, 2) == 0.05 and 5.2 < min(ex) and max(ex) < 5.26
+          and max(gap) < 1.6 + 0.05 and all(abs(j - 5.32) < 0.02 for j in joint) and 500 < S["reference"]["chi2"] < 700
+          and PAPER.has(r"within $1.6$") and PAPER.has(r"in place and in height")
+          and not PAPER.has(r"whether the first builds give what the peaks need"))
+    return verdict(ok, f"peaks at 221/536/813 in all six fits: {peaks_ok}; heights read {hw/0.0224:.3f} +- {hs/0.0224:.3f} x matter; distances {min(ex):.3f}-{max(ex):.3f}; "
+                       f"gap {min(gap):.2f}-{max(gap):.2f} sigma; together {min(joint):.3f}-{max(joint):.3f}; code check chi2 {S['reference']['chi2']:.1f}")
+
+@check("§5.3, the fast expansion", "SIMULATION",
+       "The new beat (peaks/beginning/fast_expansion.py, recomputed): held near the limit with a press Gamma H^2, the share reaches one after a finite growth and the slope is 1 - 2/(factors of e left) to five places; the reference size (0.05/Mpc) one dent wide 62.8 factors of e before the end (light at the limit's temperature, 5.5e27 eV, g = 106.75); the amount's return to v with light built at one rebuild per rhythm moves it to 60.8, slope 0.967, change -5e-4 per factor of e; within about one standard deviation of the six Ocean readings (0.9685-0.9702 +- 0.0030) and about half of Planck's 0.9649 +- 0.0042 and -0.0045 +- 0.0067; 0.963 at three times the limit's rate; v^2 = 3/(2 pi G), 0.69 E_P; the size 2.1e-9 needs Gamma about 3e-8; 61 factors of e need Gamma below about 0.025",
+       anchor=r"n_{s} = 1 - \frac{2}{60.8} = 0.967")
+def _():
+    import importlib.util as _iu, io as _io, contextlib as _cl
+    f = Path(__file__).resolve().parent.parent / "peaks" / "beginning" / "fast_expansion.py"
+    spec = _iu.spec_from_file_location("fast_expansion", f); m = _iu.module_from_spec(spec)
+    with _cl.redirect_stdout(_io.StringIO()): spec.loader.exec_module(m)
+    form = all(abs((1 - 2/left) - (1 + (math.log(m.sol.sol(m.Nend-left+1e-3)[0]*(1-m.sol.sol(m.Nend-left+1e-3)[0]))
+                                          - math.log(m.sol.sol(m.Nend-left-1e-3)[0]*(1-m.sol.sol(m.Nend-left-1e-3)[0])))/2e-3)) < 1e-5 for left in (40, 55, 63, 70))
+    ns, run = 1 - 2/m.Nstar, -2/m.Nstar**2
+    fast = 1 - 2/(m.N0 + m.release(3.0))
+    sig_o = [abs(ns - w)/0.003 for w in m.want]; sig_p = abs(ns - 0.9649)/0.0042; sig_r = abs(run + 0.0045)/0.0067
+    c_need = 2*m.sqrtx/m.Nstar; c_max = math.pi/(2*61)
+    ok = (form and round(m.N0, 1) == 62.8 and round(m.Nstar, 1) == 60.8 and round(ns, 3) == 0.967 and round(run*1e4) == -5
+          and max(sig_o) < 1.1 and sig_p < 0.6 and sig_r < 0.6 and round(fast, 3) == 0.963
+          and round(m.v/m.EP, 2) == 0.69 and 2.5e-8 < c_need < 3.5e-8 and round(c_max, 3) == 0.026
+          and PAPER.has(r"v^{2} = \frac{3}{2\pi G}") and PAPER.has(r"$r$ of about $2 \times 10^{-9}$, far below anything measurable")
+          and not PAPER.has(r"$0.016$ to $0.026$"))
+    return verdict(ok, f"form 1 - 2/N: {form}; reference size {m.N0:.2f} -> {m.Nstar:.2f} with the release; slope {ns:.4f}, change {run:.1e}; "
+                       f"{min(sig_o):.2f}-{max(sig_o):.2f} sigma from the Ocean readings, {sig_p:.2f} (slope) and {sig_r:.2f} (change) from Planck's; "
+                       f"at three times the limit's rate {fast:.4f}; v {m.v/m.EP:.3f} E_P; Gamma needed {c_need:.1e}; Gamma for 61 factors of e below {c_max:.3f}")
 
 # ================================================================ run
 def main():

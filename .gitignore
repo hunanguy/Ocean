@@ -58,3 +58,7 @@ expansion/data/
 sparc/results/sparc_test.png
 sparc/results/*.log
 expansion/results_partial.json
+
+# the binned Planck likelihood, cloned per peaks/spectrum/README.md
+peaks/spectrum/planck-lite-py/
+peaks/spectrum/COM_PowerSpect_*.txt
