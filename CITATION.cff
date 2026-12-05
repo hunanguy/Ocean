@@ -11,9 +11,9 @@ type: software
 authors:
   - family-names: Hays
     given-names: Keith
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    orcid: "https://orcid.org/0009-0008-0928-275X"
 version: "3.17"
-date-released: "2026-12-01"
+date-released: "2026-12-04"
 license: CC-BY-4.0
 repository-code: "https://github.com/hunanguy/Ocean"
 keywords:
@@ -35,8 +35,8 @@ preferred-citation:
   authors:
     - family-names: Hays
       given-names: Keith
-      # orcid: "https://orcid.org/0000-0000-0000-0000"
+      orcid: "https://orcid.org/0009-0008-0928-275X"
   year: 2026
-  month: 11
+  month: 12
   doi: "10.5281/zenodo.23142440"
-  notes: "Concept DOI; always resolves to the latest version. Version 3.17: the expansion rate today and the microwave background's peaks, in place and in height, from the Ocean's own content; the acoustic peaks leave the list of what would kill the framework; a candidate for what makes the phase's departures. Preprint."
+  notes: "Concept DOI; always resolves to the latest version. Version 3.17: the new beat, from the first builds through a fast expansion that ends by itself, and the slope of the density differences, 0.967; with the Ocean's own expansion, the microwave background's peaks in place and in height and the expansion rate today; the acoustic peaks move to the open items. Preprint."

@@ -1,4 +1,4 @@
-# peaks — the expansion rate today from the Ocean's own content
+# peaks — the expansion rate today from the Ocean's own light, neutrinos, matter and departures
 
 Backs Section 5.1, "The expansion rate today", and the acoustic-peaks item of Section 13.1 (v3.17).
 
@@ -38,7 +38,9 @@ Usage: `python3 expansion_rate.py` (needs numpy, scipy; under a second).
 
 `departures_two_readings.py`: the amount of departures read by the expansion fits (profiled, with its own uncertainty) against the amount the peaks' heights want; needs the supernova data.
 
-`spectrum/`: the full spectrum (the peaks' heights) with CAMB or CLASS; see its README. Not yet run.
+`spectrum/`: the full spectrum (the peaks' heights) with CAMB or CLASS; see its README.
+
+`beginning/`: the new beat (Section 5.3): the fast expansion, its end, and the slope of the density differences, 0.967; see its README.
 
 ## working/ — not in the paper
 

@@ -1,6 +1,6 @@
-# peaks/spectrum — the background's full spectrum with the Ocean's own content
+# peaks/spectrum — the background's full spectrum with the Ocean's own light, neutrinos, matter and departures
 
-Computes the peaks' **heights**, which `../expansion_rate.py` (spacing only) cannot. This is the open part of the acoustic-peaks item (§13.1): the Ocean's content, with departures at about 5.2 times the ordinary matter, against the measured temperature and polarization spectra.
+Computes the peaks' **heights**, which `../expansion_rate.py` (spacing only) cannot. This is the open part of the acoustic-peaks item (§13.2): the Ocean's own light, neutrinos, matter and departures, with departures at about 5.2 times the ordinary matter, against the measured temperature and polarization spectra.
 
 Status: written 30 Nov 2026; first run with CAMB on Windows by Keith, 30 Nov 16:01. It runs with either standard spectrum code: **CAMB**, which installs on Windows with pip, or **CLASS** (Linux and Mac). The plumbing of both paths was tested with stand-ins; the CAMB path has since run (see the working list).
 
@@ -87,7 +87,7 @@ The standard account's own best fit (Planck 2018 VI, TT,TE,EE+lowE+lensing: ω_b
 ## What the result means
 
 The Ocean's spectrum χ² is compared with the reference χ² on the same data and code.
-- **Close (within a few):** the Ocean's content gives the measured heights as well as the standard account does, with its departures derived from its own expansion fits rather than fitted to the spectrum.
+- **Close (within a few):** the Ocean's own light, neutrinos, matter and departures give the measured heights as well as the standard account does, with its departures derived from its own expansion fits rather than fitted to the spectrum.
 - **Markedly worse:** the heights rule against departures at 5.2 × matter made everywhere alike before the light's release. Where in ℓ the misfit lies says why: the first-to-second peak ratio follows ordinary matter, the third peak follows the departures.
 
 With `--heights` the script also holds ordinary matter at the light elements' 0.0224 and the spacing at the measured value, steps the departures across a range (A_s and n_s refitted at each), and reads the amount the heights want, with its uncertainty, beside the amount the Ocean's expansion fits give. This is the heights' own reading in the Ocean's terms; nothing of the standard account's fit enters it.
