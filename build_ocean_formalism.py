@@ -878,10 +878,22 @@ from pathlib import Path
 #        joining field defined; the default share stated. References added:
 #        Famaey & McGaugh 2012, Hu & Dodelson 2002, PDG 2024.
 #        "(draft)" taken off the title page at release (25 Nov).
+#   3.18 Galaxy clusters settled (Keith, 6 Dec 2026): what astronomers call a
+#        cluster of galaxies is neither a pattern the Ocean makes nor a pattern
+#        of its patterns. Section 6 gains "Where galaxies crowd" and the sentence
+#        that a river bends its builds only round bound matter not already in an
+#        eddy; the item leaves the preface's list, Section 13.1 and Section 14's
+#        decisive items; Section 14 gains "Where galaxies crowd"; Section 13.2's
+#        eddy's limit and beginning gain clauses; Appendix B step 8 (same load,
+#        less room); abstract sentence. References: Okabe et al. 2014, Jee et
+#        al. 2014, Clowe et al. 2012 added; Sanders 2003 removed. Working
+#        records: claude/v3.18-clusters-item-draft.md and
+#        claude/v3.18-clusters-wrapup-draft.md; analyses in clusters/ and
+#        flows/laniakea/.
 
-DOCNAME = "Ocean_Scalar_Tensor_Hydrodynamics_v3_17"
-VERSION = "3.17"
-APPDOC = "Ocean_Appendix_A_Spinning_Black_Hole_v3_17"
+DOCNAME = "Ocean_Scalar_Tensor_Hydrodynamics_v3_18"
+VERSION = "3.18"
+APPDOC = "Ocean_Appendix_A_Spinning_Black_Hole_v3_18"
 
 PREAMBLE = r"""
 \documentclass[11pt,a4paper]{article}
@@ -1009,7 +1021,7 @@ PREAMBLE = r"""
 \title{\Large Scalar--Tensor Hydrodynamics\\[4pt]
 \normalsize Gravity as the Response of a Vacuum Medium:\\
 A Modified Gravity Framework for Vacuum Viscosity and Cyclic Vacuum Cosmology}
-\date{Revised Formalism --- Version 3.17}
+\date{Revised Formalism --- Version 3.18}
 \author{Keith Hays}
 """
 
@@ -1045,7 +1057,13 @@ matter. A galaxy and the eddy of the medium around it are one region, and the
 energy rebuilt in the eddy, built from the Ocean left free by the loans the galaxy's builds hold,
 with one limit, gives the baryonic Tully--Fisher and radial acceleration relations
 galaxy by galaxy; the limit has not followed the slowing of the expansion over
-eleven billion years. With the Ocean's own expansion, and departures
+eleven billion years. Where galaxies crowd, each keeps its own eddy, which among
+neighbors carries the same load in less room: what astronomers call a cluster of
+galaxies is neither a pattern the Ocean makes nor a pattern of its patterns, and
+the bending of light measured in Coma follows the galaxies' own eddies, not one
+eddy round the whole crowd, and in the Bullet Cluster, where two crowds have
+passed through each other, it follows the galaxies rather than the hot gas between
+them; in Abell~520 the measurements disagree. With the Ocean's own expansion, and departures
 in the amount the measured distances and peaks read, the microwave
 background's peaks fall where they are measured, in place and in height. A beat's first builds are followed by a fast expansion held at the Ocean's capacity, which ends by itself; the density differences from which the acoustic peaks grow come out with their measured slope.
 Neutrinoless double-beta
@@ -1237,8 +1255,8 @@ being stirred --- and if so, what would we expect to see?
 General Relativity, read as it is usually taught, treats the vacuum as the
 absence of things: a stage that can be curved by what sits on it but has no
 density, pressure or flow of its own. A medium does things a stage cannot.
-It flows. It carries waves. It turns what travels through it. It can be stirred, and it pushes back when you stir it. Each of those behaviors is a candidate for a phenomenon currently
-attributed to something unknown:
+It flows. It carries waves. It turns what travels through it. It can be stirred, and it pushes back when you stir it. Four of the things it can do matter most here, and two of them are candidates for
+phenomena currently attributed to something unknown:
 
 \begin{itemize}
 \item A galaxy sits in an eddy of the medium's current, far bigger than the
@@ -1248,7 +1266,14 @@ instead be the eddy in which the galaxy sits.
 \item A medium with internal pressure that can change character over time can
 drive expansion without a constant pasted into the equations by hand. What other work calls dark energy would be the Ocean in a particular state rather than a
 number in a table.
-\item And --- this is the part developed furthest here --- the waves a medium carries come in kinds, and each kind either has a lowest energy or has none. A kind with one can be held in place; a kind without one cannot. That gives a principled distinction between what counts as
+\item A medium has a shortest distance over which it can bend before it springs
+back. In the Ocean it is the width of a dent, near the Planck length, and the dent
+is at the center of what follows: no wave is squeezed below it, a cascade of ever
+smaller waves ends there, its cost together with the kinds of wave the plexus
+carries sets the strength of gravity, it tunes the dynamo that sets each kind of
+matter's lowest energy, and the Ocean's grip, read at its width, turns a collapse
+around.
+\item And the waves a medium carries come in kinds, and each kind either has a lowest energy or has none. A kind with one can be held in place; a kind without one cannot. That gives a principled distinction between what counts as
 a localized pattern and what counts as a ripple.
 \end{itemize}
 
@@ -1315,7 +1340,7 @@ than the one it has since been held to, and the gap between the two turned out
 to be where the interesting work was.
 
 \newpage
-Fourteen revisions have followed, and they share a shape.
+Fifteen revisions have followed, and they share a shape.
 
 \noindent
 \textbf{The first} corrected a structural error. In the original formulation the
@@ -1559,7 +1584,7 @@ pattern's one speed is shared between its travel and its own rhythm
 
 \medskip
 \noindent
-\textbf{The fourteenth} is the one this version records. It found how a beat
+\textbf{The fourteenth} found how a beat
 begins. The first build puts the beat's energy into the plexus, and the builds that follow use it to build more Ocean, its amount held at the top of its potential, the most energy each part of the Ocean can hold before its grip lets go,
 making each new part of the Ocean the same as the part it comes from. Held
 there, the Ocean expands fast until its capacity is fully drawn; the expansion
@@ -1575,6 +1600,24 @@ The relation that gives the strength of gravity from the electron mass is read
 with the settled Ocean's own steady rate in place of the standard account's
 cosmological constant. The calculations are
 published with this version, in the repository's peaks folder.
+
+\medskip
+\noindent
+\textbf{The fifteenth} is the one this version records. It asked whether a
+cluster of galaxies is something the Ocean makes. Where galaxies crowd, each
+keeps its own eddy, which among neighbors carries the same load in less room. A
+river bends its builds only round bound matter not already in an eddy, and the
+hot gas between the galaxies does not act as bound matter for it, so a passing
+river sets no eddy going round the crowd as a whole. Measured against the bending
+of light in Coma, read from the measurements themselves rather than from a
+profile fitted to them, the galaxies' own eddies give what is seen, and one eddy
+round the whole crowd does not. In the Bullet Cluster, where two crowds of
+galaxies have passed through each other, the load goes with the galaxies, not
+with the hot gas between them; in Abell~520 the measurements disagree.
+What astronomers call a cluster of galaxies is therefore neither a pattern the
+Ocean makes nor a pattern of its patterns, and galaxy clusters leave the list of
+what would kill the framework (Section~\ref{sec:galactic}). The calculations are
+published with this version, in the repository's clusters folder.
 
 \medskip
 \noindent
@@ -1598,11 +1641,6 @@ What would end the framework as written, named so that a reader does not have
 to hunt for them; each is open, and leaves this list once settled
 (Section~\ref{sec:killopen}). They are in the order they are being worked, the
 likeliest to end the framework first.
-
-\noindent
-\textbf{Galaxy clusters.} Whether the Ocean gives clusters of galaxies the
-turning their hot gas and the bending of light show, including when clusters
-collide, is open (Section~\ref{sec:killopen}).
 
 \noindent
 \textbf{The scale gap.} For the Ocean to explain galactic rotation it must be
@@ -1802,20 +1840,23 @@ some scale, such as the shape of a whirlpool or the profile of a wave. Patterns
 can be scrambled; the state is not destroyed.
 \item[Carried quantities] What a pattern carries: energy, momentum, circulation
 and charge. Two patterns of the same form can carry very different amounts.
-The conserved carried quantities are what survives annihilation, Hawking
-radiation and a beat transition.
+The conserved carried quantities are what survives annihilation and Hawking
+radiation; across a beat transition only the energy survives, as heat.
 \item[Excitation] A change of the Ocean from its settled state at some
 location: a pattern together with what it carries. Matter and light are
 excitations; so is a galaxy.
 \item[Light] A free wave of the plexus, all of its carrying speed spent in
-travel, with no lowest energy. Matter is a confined pattern, its carrying speed
+travel, with no lowest energy. Between beats, with no plexus, the gas of light is
+the Ocean's own free waves. Matter is a confined pattern, its carrying speed
 spent circulating in place: same Ocean, same speed, different shape.
 \item[The gas of light] The Ocean at the bottom of a beat, between beats: all of
 the beat's energy as heat, its free waves a gas traveling every
 way at once; nothing built, no time. After the turn it loosens, which is not flow,
 since none is made between beats, and as it loosens it cools into the normal fluid (Appendix~\ref{sec:beatrebuild}). \item[The turn] The end of the drawing-in at the bottom of a beat. At every place together a dent-width region holds the capacity of its width, the grip lets go, and the drawing-in stops and turns: the rule that turns a black hole's collapse at its core, met everywhere at once (Section~\ref{sec:edge}, Appendix~\ref{sec:beatrebuild}). \item[The normal fluid] The Ocean between beats once the gas of light has
 loosened and cooled enough to be a gas no longer. ``Normal'' means only that:
-an ordinary fluid, not a gas, and not yet built. It is the same at every place.
+an ordinary fluid, not a gas, and not yet built. It is not the normal part of a
+superfluid, flowing beside it: it exists only between beats, and the build builds
+the Ocean out of it. It is the same at every place.
 The build builds the Ocean out of it all at once, and with the first
 build, time and the new beat begin. The first build makes pairs from it and puts the beat's energy into the plexus (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[The first builds] The builds out of the normal fluid, all at once, with which a beat and its time begin. The first build at each place is supplied by the fluid alone; it makes pairs in enormous numbers and puts the beat's energy into the plexus (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[The first flow] The turning of the phase by the first builds at each place. It drives the dynamo, the dynamo keeps the plexus running, and from then on the plexus supplies every build (Appendix~\ref{sec:beatrebuild}). \item[The hot early beat] The stage after the fast expansion ends, when the light built then and the first matter, the transition plasma, carry sound together. It ends when the expansion has cooled the light to about $3000$~K and the light is set free; that light is the microwave background (Section~\ref{sec:withinbeat}). \item[The first stages of a beat] Between beats: the gas of light at the bottom, the turn, and the normal fluid. Then, in order: the first builds, with which the beat and its time begin; the first flow; the fast expansion; its end, when the light we measure and the matter beside it are built and settled Ocean becomes the build's default; and the hot early beat, when that light and the first matter carry sound together until the light is set free (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[Healing length] The shortest distance over which the Ocean's own amount
 can bend before it springs back: the width of a dent, near the Planck length,
@@ -1935,6 +1976,9 @@ toward it (Section~\ref{sec:lawrules}). Near the limit the energy the build
 keeps counts in the share as well: the flow's energy, and through the fast
 expansion the Ocean's amount held at the top (Sections~\ref{sec:edge}
 and~\ref{sec:beatbegins}).
+\item[Wide current] The broadest layer of the Ocean's current, within which
+rivers run. Bound matter that no river has passed sits in it directly, with no
+eddy around it (Section~\ref{sec:galactic}).
 \item[The Ocean's rivers] A current running through the Ocean in time as well
 as in space, beside the Ocean around it at a different rate: two currents through
 time running side by side, meeting along the river's edge
@@ -1946,14 +1990,30 @@ an eddy, each build in it holds a loan, and holding it pushes back. A river is n
 pattern that enters it is carried along it, to the side of the way it came, and
 can leave it again; its share of the Ocean's capacity stays far below one. Nothing carried in a river feels the current, only the difference where the
 two meet (Section~\ref{sec:fixedrules}). Rivers run within the wide current, and
-an eddy is set going where a river's builds are bent round bound matter
-(Section~\ref{sec:galactic}). Not the river model of black holes
+an eddy is set going where a river's builds are bent round bound matter in no
+eddy (Section~\ref{sec:galactic}). Not the river model of black holes
 (Section~\ref{sec:blackholes}), which is another framework's picture of the
 settled Ocean's fall.
 \item[Eddy] A region of the Ocean's current, set going by a larger current and
-then holding itself, in which a galaxy sits; far bigger than the galaxy. It acts
+then holding itself, in which a galaxy sits; far bigger than the galaxy, though
+among neighbors it has less room. It acts
 through the energy of the build in it, which adds to the load, and it is built
 only from the Ocean left free by the loans the galaxy's builds hold (Section~\ref{sec:galactic}).
+\item[Bound matter] Bodies held in orbit about one another, with the gas held
+among them in a galaxy. A river's builds are bent into an eddy only round bound
+matter in no eddy, such as stars held in orbit about one another in open space;
+the hot gas between crowded galaxies is not bound matter for a river
+(Section~\ref{sec:galactic}).
+\item[Handing back] Where an eddy's swirl gives way to the river it was bent
+from: where the eddy's turning has fallen to the river's lean, which sets how far
+the eddy reaches. Read from the bending of light measured in Coma; not yet
+derived (Sections~\ref{sec:galactic} and~\ref{sec:lawopen}).
+\item[Where galaxies crowd] Where galaxies sit close enough that their eddies,
+each as large as it would be alone, would overlap. Each eddy then has less room,
+and carries the same load in it: an eddy's room is the part of the place nearer
+to its galaxy than to any other. What astronomers call a cluster of galaxies is a
+pattern people lay on the Ocean there, not one the Ocean makes
+(Section~\ref{sec:galactic}).
 \item[Swirl in time] The eddy's uneven making of time: each build within it
 leans and slows toward where there is more to rebuild, more so toward its
 center. Rotation in one plane is a swirl in space.
@@ -2231,7 +2291,7 @@ and extending it to do so is the test this reading must pass
 must respond to the medium's state in exactly the same proportion, since all
 bodies and light are observed to fall alike to extraordinary precision; here
 that equality must follow from everything being made of the same medium. The
-response must slow time and stretch space in equal measure: the measured
+response must shrink rulers exactly as much as it slows clocks: the measured
 deflection of starlight by the Sun is twice what slowing alone would give, and
 the second half comes from the spatial part. And disturbances of the response
 itself, gravitational waves, must travel at the speed of light, as observed when
@@ -2500,7 +2560,7 @@ not the first-order form of Section~\ref{sec:viscosity}
 cooled it to about $3000$~K, its wavelength lengthened about $1100$-fold, when matter turned
 neutral and stopped holding it.
 Since then it has cooled as the Ocean expanded. Its blackbody spectrum, its
-polarization, its scattering by hot gas in clusters and a temperature that rises
+polarization, its scattering by the hot gas where galaxies crowd and a temperature that rises
 as $1 + z$ into the past all follow because it is light.
 
 The microwave background's light drags. A pattern moving through it meets more light
@@ -2545,7 +2605,9 @@ carries the Ocean, everywhere together, because the spent Ocean reads the same
 everywhere. It is ordinary reclaiming with no building beside it, at every place
 at once; it does not start in one place and spread. The build remains, attached to its reclaiming, with nothing it can build. Nothing new forms. Everything built is taken away, black holes
 included, and with it the disorder that was the arrangement of what was built.
-The energy is not destroyed; it stays in the plexus, as heat. Disorder
+The energy is not destroyed: it is held as heat, in the plexus while the
+reclaiming runs and, once the reclaiming has taken the plexus down too, as the
+gas of light. Disorder
 therefore does not accumulate from beat to beat, and each beat begins low in
 disorder. Since the state is never destroyed (Section~\ref{sec:preservation}),
 this reset acts on what was built, not on the Ocean's state. Stiffness keeps the
@@ -2677,12 +2739,12 @@ is the kind of difference the peaks need. Each size's difference is laid down by
 forward by the rule as the build makes new Ocean. It is a difference in how much
 there is to rebuild, read as time, not a wave built into the load, so the
 grip's bar on dent-wide waves does not reach it (Section~\ref{sec:lawrules}).
-\textbf{[Candidate]} A place that holds a little more to rebuild has its clock set behind by one turn of the light's rhythm at the limit's temperature (below), about $49$ of the limit's own turns, and its density difference is the expansion rate at the time times that shift. The strength laid down is the square of it, about $2400\,(H/H_{c})^{2}$, so it follows the expansion rate at the time, and the slope is
+\textbf{[Candidate]} A place that holds a little more to rebuild has its clock set behind by one turn of the light's rhythm at the limit's temperature (below), about $49$ of the limit's own turns, and its density difference is the expansion rate at the time times that shift, by the standard account's relation between a shift of clock and a density difference. The strength laid down is the square of it, about $2400\,(H/H_{c})^{2}$, so it follows the expansion rate at the time, and the slope is
 \begin{equation*}
 n_{s} - 1 = \frac{d\ln H^{2}}{dN} = -\frac{2}{N_{\mathrm{end}} - N} ,
 \end{equation*}
 set only by how many factors of $e$ are left before the end. The size at which
-the measured spectrum is read, $0.05$ per megaparsec, was one dent wide $62.8$ factors of $e$ before the light, with the light starting at the limit's temperature, about $5.5 \times 10^{27}$~eV, shared among the kinds of wave of Section~\ref{sec:family}, and its heat kept since. About two of those factors of $e$ pass after the fast expansion ends, while the amount returns to $v$ (below), so that size was laid down $60.8$ factors of $e$ before the end, and
+the measured spectrum is read, $0.05$ per megaparsec, was one dent wide $62.8$ factors of $e$ before the light, with the light starting at the limit's temperature, about $5.5 \times 10^{27}$~eV, shared among the kinds of wave of Section~\ref{sec:family}, and its heat kept since, as in the standard account's thermal history. About two of those factors of $e$ pass after the fast expansion ends, while the amount returns to $v$ (below), so that size was laid down $60.8$ factors of $e$ before the end, and
 \begin{equation*}
 n_{s} = 1 - \frac{2}{60.8} = 0.967 ,
 \end{equation*}
@@ -2692,7 +2754,10 @@ spectrum reads the slope at $0.9685$ to $0.9702$, each $\pm 0.0030$, over the si
 each. The standard account reads $0.9649 \pm 0.0042$, and a change with size of
 $-0.0045 \pm 0.0067$ \cite{planck2018inflation}; $0.967$ and $-5 \times 10^{-4}$
 lie within about half a standard deviation of both. No number in the
-calculation is chosen for the slope.
+calculation is chosen for the slope. Three readings enter it, and none moves the
+slope by more than $0.001$: the size taken as one over its wavenumber (taken as a
+whole wavelength, the slope is $0.968$), the light's heat shared among the kinds
+of wave of Section~\ref{sec:family}, and about two factors of $e$ after the end.
 
 The size takes one number, the press's strength. The strength the spectrum reads, $2.1 \times 10^{-9}$, needs $\Gamma$ of about $3 \times 10^{-8}$, and nothing in the
 framework yet gives a number near it (Section~\ref{sec:lawopen}). The slope itself needs $\Gamma$ far below one: from a share of one half the fast expansion lasts $\pi/2\Gamma$ factors of $e$, and the sixty the slope needs require $\Gamma$ below about $0.025$.
@@ -2783,7 +2848,7 @@ Two consequences follow. First, the kiloparsec scale is a property of the
 individual solution, the galaxy and its eddy, and need not be a parameter of the
 medium; this is the basis of the candidate route of
 Section~\ref{sec:sec7open}, item~\ref{open:hierarchy}. Second, if the solution is fixed by its
-baryonic content, the baryonic distribution determines
+stars and gas, the baryonic distribution determines
 $v_{\phi,\mathrm{eff}}(r)$ with no freedom adjusted galaxy by galaxy. The
 observed radial acceleration relation has that form: across rotationally
 supported galaxies the total acceleration is fixed by the baryonic acceleration
@@ -2821,8 +2886,8 @@ disks show \cite{lelli2017}.
 \paragraph{What the eddy is.} \textbf{[Candidate]} An eddy is set going by a
 larger current of the Ocean, and how much energy the build carries in it comes
 from that first setting and from its size. The Ocean's current runs in layers: a wide current, rivers of
-current within it, and eddies within those, though a galaxy may also sit in a
-river or in the wide current directly. After it is set going, the eddy keeps
+current within it, and eddies within those, though bound matter that no river has
+passed sits in the wide current directly, with no eddy around it (below). After it is set going, the eddy keeps
 itself going for the same reason as everything else: the build in it carries
 more energy toward its center, so time is made unevenly there, and each rebuild
 within it leans inward, more so toward its center. It
@@ -2848,9 +2913,9 @@ matter is: it is round, and at each distance it answers to how much of the
 galaxy lies inside, not to where, with a limited capacity. The eddy does not depend on the galaxy's travel
 through its surroundings. That independence is required: the radial
 acceleration relation shows almost no intrinsic scatter across galaxies
-traveling at very different speeds relative to the cosmic rest frame, and in
-colliding clusters the inferred extra mass follows the galaxies rather than the
-slowed gas \cite{clowe2006}. A galaxy's travel leaves no wake below the one speed
+traveling at very different speeds relative to the cosmic rest frame, and where
+two crowds of galaxies have passed through each other the inferred extra mass
+follows the galaxies rather than the slowed gas \cite{clowe2006}. A galaxy's travel leaves no wake below the one speed
 (Section~\ref{sec:framedrag}).
 
 \paragraph{How an eddy is set going.} \textbf{[Candidate]} Bound matter, bodies
@@ -2873,7 +2938,14 @@ eddy's middle grow, and with them the eddy's strength
 (Equation~\eqref{eq:eddyload}), while its limit does not change. Nothing carried
 in a river feels its current (Section~\ref{sec:fixedrules}), so the strength
 follows the galaxy's own stars and gas, not the speed of the river the eddy was
-bent from. Bound matter that no river
+bent from. A river bends its builds only round bound matter in no eddy, such as
+stars held in orbit about one another in open space, and the hot gas between crowded galaxies does not act as bound matter for
+it until it gathers into bodies; so where galaxies crowd, each already in its own
+eddy, a passing river sets no eddy going round them as a whole. Wide pairs of
+stars within a galaxy's eddy are bound matter already in an eddy and have no eddy
+of their own. Whether a star cluster, many stars held in orbit about one another,
+has an eddy of its own, set going in its river before it came into a galaxy's
+eddy, is open (Section~\ref{sec:lawopen}). Bound matter that no river
 passes sits in the current directly, with no eddy around it. Such galaxies are
 seen. In NGC~1052-DF4, of about $1.5 \times 10^{8}$ suns in stars, the star
 clusters move about it at roughly $4\,\mathrm{km\,s^{-1}}$. That is consistent with
@@ -2885,8 +2957,8 @@ small galaxies about $8$ billion years ago, in which the gas was stopped and for
 new galaxies while what they read as dark matter went on ahead with the older
 stars \cite{vandokkum2022}. In the Ocean's terms the eddies went on with their
 bound matter, since nothing feels drag and an eddy does not depend on its
-galaxy's travel. The stopped gas built new bound matter that no river has since
-bent into an eddy.
+galaxy's travel. Builds made new bound matter from the stopped gas, and no river
+has since bent it into an eddy.
 
 \paragraph{The eddy's strength.} \textbf{[Candidate]} The eddy is round, and at
 each distance $r$ from the middle it is taken to answer to the galaxy's own turning averaged
@@ -2946,9 +3018,9 @@ Equation~\eqref{eq:eddyload}, each with the limit $1.20 \times
 10^{-10}\,\mathrm{m\,s^{-2}}$ and the stars' mass for their light, distance
 and tilt fitted within their measured ranges. (b) The limit each of the $153$
 galaxies takes when it is left free, against its mass of stars and gas; lines are
-running medians. The eddy set by the total mass needs a lower limit the lighter
-the galaxy; the eddy of Equation~\eqref{eq:eddyload}, like the relation, does
-not.}
+running medians. The eddy set by the total mass needs a lower limit for
+lighter galaxies. The eddy of Equation~\eqref{eq:eddyload} needs the same limit
+at every mass, as the relation does.}
 \label{fig:sparc}
 \end{figure}
 
@@ -3035,7 +3107,7 @@ dark-matter halos, so the test is
 strong in direction and loose in size. Over the last eleven billion years the
 expansion rate has fallen more than threefold and the limit has not followed.
 That fits the eddy keeping itself going once set; a limit could change only
-while an outside current is still building the eddy larger. Its closeness to
+while an outside current is still bending more builds into the eddy. Its closeness to
 $c_{0}H_{0}/2\pi$ is then not a coincidence of the present but a shared cause:
 the energy of the Ocean's flow, through the plexus it powers, sets both the limit
 and the expansion's steady rate; the expansion
@@ -3100,7 +3172,7 @@ about as well as a halo of cold dark matter ($\chi^{2}$ of $85$ against $83$, wi
 two fewer free parameters), while a contribution parallel to the baryons' own
 turning, as superfluid dark matter's is, does not ($124$;
 Figure~\ref{fig:mw}). Its stars and gas come out within their measured ranges, $6.7 \times 10^{10}$ solar
-masses with a central bulge of $1.3 \times 10^{10}$, and $g_{\dagger}$ at $1.22
+masses, of which $1.3 \times 10^{10}$ is a central bulge, and $g_{\dagger}$ at $1.22
 \times 10^{-10}\,\mathrm{m\,s^{-2}}$, the value measured across galaxies; the eddy
 carries the measured rotation out to $18$~kpc, $213\,\mathrm{km\,s^{-1}}$ there
 against the measured $214$, still above its own far-out level of about $180$. At
@@ -3123,13 +3195,91 @@ and gas. The eddy and the halo nearly coincide.}
 \label{fig:mw}
 \end{figure} Appendix~\ref{sec:eddyrebuild} follows the Milky Way's eddy through the same steps as the Earth's rebuild (Section~\ref{sec:earthrebuild}); the eddy carries the Earth, and the black hole Sagittarius~A* sits at its center.
 
-\paragraph{The eddy's edge.} Beyond its edge the Ocean is settled and the eddy
-adds nothing. Bound halo stars near the Sun reach $528^{+24}_{-25}\,\mathrm{km\,s^{-1}}$,
-the local escape speed \cite{deason2019}. In the model Milky Way, with the
-turning of the stars and gas and of the eddy counted out to the edge, and beyond
-it everything inside the edge acting as one mass, that places the edge at about
-$100$ to $230$~kpc, some five to fifteen times the visible disk's
-radius. Near the disk the eddy is round.
+\paragraph{The eddy's edge.} An eddy reaches to where its swirl hands back to its
+river, where its turning has fallen to the river's lean (below); beyond that the
+river's builds carry on. Bound halo stars near the Sun reach
+$528^{+24}_{-25}\,\mathrm{km\,s^{-1}}$, the local escape speed \cite{deason2019}:
+the speed to reach a boundary about $400$ to $500$~kpc out, about halfway to
+Andromeda, in a reading that takes that boundary and the shape of the fastest
+stars' speeds from the standard account's simulations. In the model Milky Way,
+with the eddy reaching to where its turning falls to the lean read in Coma
+(below), the speed to reach that boundary is $524$ to $538\,\mathrm{km\,s^{-1}}$;
+an edge inside it would have to lie at least $150$ to $270$~kpc out. Andromeda's
+eddy reaches as far, so the two crowd, and the Milky Way's room ends about halfway
+to Andromeda, where the measurement's boundary lies. Near the disk the eddy is
+round. \textbf{[Candidate]} A small galaxy
+that comes inside the eddy keeps its own eddy for a time. The larger galaxy's
+tides tear it apart, the sooner the smaller it is and the nearer it comes, and its
+stars end in the larger galaxy. Two large eddies that meet may pass through each
+other or collide, and most likely merge.
+
+\paragraph{Where galaxies crowd.} \textbf{[Candidate]} What astronomers call a
+cluster of galaxies is not a pattern the Ocean makes, as it makes a planet, a
+black hole or an eddy, nor a pattern of its patterns. It is a pattern people lay on
+the Ocean where galaxies crowd. What is there is what the patterns and flows at
+that place do: each galaxy with its own eddy, which among neighbors carries the
+same load in less room, the stars, the hot gas, and the river or wide current
+running through. Inside its room an eddy's load takes the form of
+Equation~\eqref{eq:eddyload}; the rest of what it would carry alone sits at the
+room's edge. Gas held in a galaxy counts in its eddy, as its stars do. The hot gas
+between crowded galaxies passes between eddies and is left behind when galaxies
+collide; it is load in its own right and sets no eddy's strength. Each galaxy's
+bound matter is already in its own eddy, and the hot gas does not act as bound
+matter for a river, so a passing river sets no eddy going round the crowd as a
+whole.
+
+The difference follows from Equation~\eqref{eq:eddyload}. Far out an eddy turns
+travel by $V^{2}/r$, with $V^{4} = G M_{b} g_{\dagger}$. It hands back to its river
+where that turning has fallen to the river's lean $a$, at $R = V^{2}/a$, and the
+eddy's load inside that reach is
+\begin{equation}
+M(<R) = \frac{V^{2} R}{G} = \frac{g_{\dagger}}{a}\, M_{b} ,
+\label{eq:crowdload}
+\end{equation}
+a fixed multiple of the galaxy's own stars and gas. Among neighbors each eddy
+keeps that load in less room, so the galaxies' own eddies together carry
+$g_{\dagger}/a$ times all their stars and gas. One eddy round the whole crowd, with
+$V_{c}^{4} = G M g_{\dagger}$ for all their stars and gas $M$, would hold only
+$V_{c}^{2} r/G$ within a distance $r$: that grows as the square root of $M$, and
+is $r a/V_{c}^{2}$ of what the galaxies' own eddies carry.
+
+Where this has been tested it is what the measurements show. In Coma the stars of
+$808$ member galaxies of the Sloan survey \cite{york2000} hold about
+$1.2 \times 10^{13}$ solar masses, read from their colors by a rule from other
+work \cite{taylor2011} and raised by $1.4$ for early types, as the bending of
+light round isolated galaxies is read \cite{mistele2024}; another such rule gives
+masses about $40$ percent higher. The bending of light measured from the middle
+out to about $2\,\mathrm{Mpc}$ \cite{okabe2014}, with the source's correction for
+structure behind the crowd, sets the lean there. Counting the stars, the hot gas
+and each galaxy's own eddy in its room, the part of the place nearer to its galaxy
+than to any other member, the galaxies' own eddies give the measured bending of
+light across its $14$ measured radii with $a$ of $1.5$ to
+$1.8 \times 10^{-12}\,\mathrm{m\,s^{-2}}$. Then $g_{\dagger}/a$ is about $70$ to
+$80$, and their own eddies carry about $9 \times 10^{14}$ solar masses. One eddy
+round them all would turn at about $660\,\mathrm{km\,s^{-1}}$ and hold about
+$2 \times 10^{14}$ within $2\,\mathrm{Mpc}$: a fifth to a third of what is
+measured, whatever the lean. The same lean meets three other measurements. Round
+isolated galaxies the bending of light shows no end to their eddies out to about
+$1\,\mathrm{Mpc}$, and excludes an end where the turning has fallen to more than
+about $2 \times 10^{-12}\,\mathrm{m\,s^{-2}}$ \cite{mistele2024}, in the source's
+reading, which chooses lenses with no large neighbor and takes distances from an
+expansion rate of $73\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. It places the Milky Way's
+eddy as the escape speed asks (above). And summed over all galaxies, eddies that
+each carry $70$ to $80$ times their galaxy's stars and gas carry $5.1$ to $6.1$
+times all ordinary matter, since the stars, their remnants and the cold gas in
+galaxies are about $7.7$ percent of it \cite{fukugita2004}, against the $5.3$ the
+measured distances and peaks read for all departures (Section~\ref{sec:withinbeat});
+that agrees within the star masses' uncertainty and leaves little for rivers and
+other departures. In the Bullet Cluster,
+where two crowds of galaxies have passed through each other, the bending of light
+goes with the galaxies and their eddies, not with the hot gas slowed between them
+\cite{clowe2006}. Open (Sections~\ref{sec:lawopen}
+and~\ref{sec:program}): the lean of the river an eddy hands back to where galaxies
+crowd most densely, which sets how much load their eddies carry there; and whether
+Abell~520 holds a concentration of mass at its hot gas with few galaxies, which one
+analysis of its Hubble images finds \cite{jee2014} and another of the same images
+does not \cite{clowe2012}. Neither would need a crowd to be rebuilt as one. The
+calculation is in the repository's clusters folder.
 
 \paragraph{The center.} \textbf{[Candidate]} A swirl in time has a center. Its
 speed in time sets how tight the center gets, and so whether time stops there:
@@ -3654,9 +3804,7 @@ not.
 
 This subsection follows a single pattern, a human traveler in an ideal
 protective suit, into a black hole, and marks at each stage what is
-established, what is the framework's reading, and what is open. It is a living
-section, reviewed at each release, and its standings change as the items they
-depend on change. \textbf{[Established]} means General Relativity and
+established, what is the framework's reading, and what is open. \textbf{[Established]} means General Relativity and
 observation; \textbf{[Framework]} means the Ocean's reading, consistent with
 what is established; \textbf{[Open]} means it depends on unresolved items.
 
@@ -4774,7 +4922,7 @@ hole the rebuild is followed step by step in Appendix~\ref{sec:holerebuild}.
 
 \paragraph{What it does.} In Equation~\eqref{eq:readflow} a pattern traveling
 through turning Ocean is turned sideways by $-\dot{\mathbf{x}} \times (\nabla \times
-\mathbf{s})$; the part $\tfrac{1}{2}s^{2}$ is here about $10^{-21}\,\mathrm{m\,s^{-2}}$
+\mathbf{s})$; the part $\tfrac{1}{2}s^{2}$ is here below $10^{-20}\,\mathrm{m\,s^{-2}}$
 and plays no role. Applied to every part of a spinning rotor, that term turns the
 rotor's axis at half the local turning, $\tfrac{1}{2}\nabla \times \mathbf{s}$,
 whatever the rotor's own spin: Larmor's theorem, checked numerically. That is the turning of a gyroscope. Applied to an orbit, the same term
@@ -5268,7 +5416,8 @@ at the ending beat's $\varepsilon_{c}$; the grip lets go, and the contraction tu
 (Equation~\eqref{eq:grip}).
 \item The energy is not destroyed. It stays in the plexus, as heat. The flow's
 energy came from the builds and went to the plexus through the dynamo; with
-building stopped there is no flow, and the plexus, not kept running, holds what it carries as heat. At the bottom the Ocean is a gas of light. After the turn it cools into the
+building stopped there is no flow, and the plexus, not kept running, holds what it carries as heat. The reclaiming, running everywhere at once,
+takes the plexus down too, and at the bottom the Ocean is a gas of light. After the turn it cools into the
 normal fluid, and the build, left-handed as it always was, builds the Ocean out
 of it (Section~\ref{sec:acrossbeats}, Appendix~\ref{sec:beatrebuild}).
 \end{enumerate}
@@ -5340,8 +5489,8 @@ The Ocean is best described as a new superfluid. Nothing moving through it
 feels friction. Its phase is connected across the whole Ocean, and it has a
 direction and a hand at every place. It has no container and no outside, and it
 has a grain that nothing moving through it can feel. Its flow conducts: currents
-in the flow make and read the plexus. A dynamo needs some leakage in order to
-run, and here the leakage is not friction. It is the plexus's own reclaiming,
+in the flow make and read the plexus. As in the fluid theory of dynamos, a
+dynamo needs some leakage in order to run, and here the leakage is not friction. It is the plexus's own reclaiming,
 which the flow must keep supplying. Nothing is dissipated, so nothing moving
 through the Ocean feels drag. The exception is the light of the microwave
 background. It has a rest frame of its own and presses on what moves through
@@ -5457,7 +5606,7 @@ near the Planck energy (below). Together with the re-made state's two
 stretch-and-squeeze waves, that is all the Ocean's own part carries. \emph{Light
 is not among them.} Light is a wave of the plexus. One requirement follows: the
 settled Ocean must carry no charge under the plexus, since a medium that did would
-act as a superconductor for it and give light a mass.
+give light a mass, as a superconductor does.
 
 \paragraph{The strength of gravity.} If the plexus is a sea of waves, its
 resistance to being bent has Einstein's form, and its strength is set by how
@@ -5685,23 +5834,6 @@ settled it leaves this list, and anything found that could end the framework
 joins it. They are in the order they are being worked, the likeliest to end the
 framework first. The work is set out in Section~\ref{sec:program}.
 \begin{itemize}
-\item \textbf{Galaxy clusters.} \emph{Open:} whether the Ocean gives clusters of
-galaxies the turning they show, measured from how hot their gas is and how much
-they bend light, which their stars and gas alone fall far short of. A cluster is
-hundreds of galaxies held in orbit about one another, with hot gas holding most
-of its ordinary matter. Whether it has an eddy for each galaxy, one eddy of its
-own as bound matter, or both, has not been worked out, and the answer decides
-the outcome. Far out, an eddy's turning grows as the square root of the matter it
-answers to. So one cluster-wide eddy would turn travel as the modified-dynamics
-account does, which falls short in clusters by a factor of two to three
-\cite{sanders2003}, while separate eddies add up to more. Colliding clusters
-constrain it further: there the bending of light follows the galaxies, not the
-hot gas slowed between them \cite{clowe2006}, so whatever turns travel must go
-with the galaxies. \emph{To do:} work out what eddies a cluster has, then compute
-its turning against its hot gas and its lensing, colliding clusters included.
-\emph{Settled by:} calculation, then comparison with measured clusters.
-\emph{Fails if} the eddies cannot give the measured turning, or cannot follow the
-galaxies when clusters collide.
 \item \textbf{The scale gap.} \emph{Open:} how much Ocean can be lent at a place,
 set by the flow's energy through the plexus, about one part in forty-four of that
 energy, which sets the limit $g_{\dagger}$ and its closeness to
@@ -5784,8 +5916,9 @@ two readings tried, its energy spread over the growing volume or its current thi
 (Section~\ref{sec:killopen}). Open here: how the tie-up compounds inward
 (Equation~\eqref{eq:eddyload}); how a round eddy comes to answer to the turning
 averaged over the sphere at each distance, when each build reads only its own
-place; how an eddy answers to the turning of its galaxy's neighbors, if at
-all; how much each build borrows at a place and how
+place; why an eddy among neighbors carries the same load in less room, with the
+form of Equation~\eqref{eq:eddyload} inside the room it has and the rest at the
+room's edge; how much each build borrows at a place and how
 much it resists while holding what it has borrowed; why the eddy's core holds
 more per area the larger the galaxy; the eddy's shape far from the disk; the difference weak lensing reports between early- and late-type galaxies
 far out; and the black-hole threshold in the swirl's speed in time
@@ -5795,9 +5928,29 @@ flow's energy at its place, and so is slightly lower today than before the
 shortfall, or keeps the limit it was set with; and by how much.
 \item \emph{The eddy's beginning.} How much one of the Ocean's rivers carries
 above the settled Ocean; how far bound matter bends a river's builds round
-itself; where an eddy's swirl hands back to its river; and whether bound
-systems smaller than a galaxy, such as star clusters and wide pairs of stars,
-have eddies of their own (Section~\ref{sec:galactic}).
+itself; where an eddy's swirl hands back to its river, and so the lean of the
+river an eddy hands back to where galaxies crowd most densely; whether a star
+cluster, many stars held in orbit about one another, has an eddy of its own, set
+going in its river before it came into a galaxy's eddy, against how its stars are
+measured to move; how long a small galaxy inside a larger galaxy's eddy keeps its
+own; and what decides whether two large eddies that meet pass through each other,
+collide or merge, as eddies that crowd do not (Section~\ref{sec:galactic}).
+\item \emph{The eddy's reach in the bending of light.} The lean at which an eddy
+hands back to its river is read from the bending of light measured in Coma, and
+meets the bending of light round isolated galaxies, the Milky Way's escape speed
+and the sum over all galaxies (Section~\ref{sec:galactic}). Open: whether one
+lean, read at a place, gives the measured bending of light wherever galaxies
+crowd; and why the lean has the value it has.
+\item \emph{Where rivers run.} Read from the load of the nearby galaxies and
+their eddies, the lean gathers the flows round us into one basin, as Laniakea's flows do as
+its authors reconstruct them from measured motions in the standard account's
+terms \cite{tully2014}, with high ground toward the Local Void.
+\textbf{[Candidate]} A broad region nearer to settled Ocean makes time faster
+than the loaded regions round it, so the wide current runs off it into the
+slower-time basins, and rivers run along the drop. Open: whether that is how
+rivers form; where they run and how wide they are; and how much load a river's
+builds give where galaxies are few, as Abell~520 would need if its concentration of
+mass is confirmed (Section~\ref{sec:galactic}).
 \item \emph{What the eddy has not been tested on.} Galaxies held up by the random
 travel of their stars rather than by rotation, ellipticals and dwarf
 spheroidals; the early disks
@@ -5815,8 +5968,8 @@ rebuild's terms (Section~\ref{sec:family}).
 they have no pressure of their own and carry energy that thins as the Ocean
 grows. An eddy is set going where a river's builds are bent round bound matter
 and held (Section~\ref{sec:galactic}, a candidate); what holds it up, the builds
-in it holding their loans, is not yet in the law. Open: writing that into the
-law; what makes the Ocean's rivers; how much departures carry in the hot early beat, which the peaks read (Section~\ref{sec:withinbeat}); what keeps their energy positive (Section~\ref{sec:preservation}); whether a departure is the
+in it holding their loans, is not yet in the law, which the scale gap asks for
+(Section~\ref{sec:killopen}). Open: what keeps their energy positive (Section~\ref{sec:preservation}); whether a departure is the
 cheap, slow disturbance the scale-hierarchy route requires (Section~\ref{sec:sec7open},
 item~\ref{open:hierarchy}); and what departures do where the settled Ocean's
 fall lines meet (Section~\ref{sec:lawrules}).
@@ -6019,8 +6172,8 @@ Section~\ref{sec:plexuslaw} comes from the medium.
 Equation~\eqref{eq:field} from the dynamics of the medium. The refractive
 account of Section~\ref{sec:refractive} meets its three decisive requirements:
 every excitation responds in exactly the same proportion
-(Section~\ref{sec:fixedrules}); time is slowed and space stretched in equal
-measure, giving the observed deflection of starlight, and gravitational waves
+(Section~\ref{sec:fixedrules}); rulers shrink exactly as much as clocks slow,
+giving the observed deflection of starlight, and gravitational waves
 travel at the speed of light (Section~\ref{sec:weakfield}). Perihelion advance ($\beta = 1$, Section~\ref{sec:strongfield}), frame
 dragging (Section~\ref{sec:framedrag}) and the binary pulsar's radiation
 (Section~\ref{sec:lawrules}) are obtained to the order stated there; what remains
@@ -6154,8 +6307,8 @@ compounds inward, from the Ocean's law; derive the limit's value $g_{\dagger}
 place, set by the energy of the Ocean's flow through the plexus, the candidate
 for what sets it; fit the high-redshift
 disks galaxy by galaxy \cite{nestorshachar2023}; check pressure-supported
-galaxies and dwarf spheroidals directly; and determine whether star clusters and
-wide pairs of stars have eddies of their own, against how they are measured to travel.
+galaxies and dwarf spheroidals directly; and determine whether a star cluster has
+an eddy of its own, against how its stars are measured to move.
 \end{itemize}
 \item \textbf{Prograde and retrograde stars.} The eddy's net in-plane turning, at
 most $16$ to $20\,\mathrm{km\,s^{-1}}$ at the Sun, turns prograde and retrograde
@@ -6174,11 +6327,16 @@ full, solve for a galaxy-scale disturbance in its eddy: whether a river bent rou
 bound matter sets an eddy going as the candidate of Section~\ref{sec:galactic}
 says, how the eddy then holds itself as a swirl in time, its shape
 near the disk and far from it, and the galaxy's wake.
-\item \textbf{Galaxy clusters} \emph{(decisive)}. Work out what eddies a cluster
-of galaxies has: one for each galaxy, one for the cluster as bound matter, or
-both. Compute the turning they give against the cluster's hot gas and its
-lensing, colliding clusters included \cite{clowe2006}. Include how an eddy
-answers to its neighbors.
+\item \textbf{Where galaxies crowd.} Keep testing the galaxies' own eddies where
+galaxies crowd (Section~\ref{sec:galactic}): the bending of light at more such
+places; the lean of the river an eddy hands back to where galaxies crowd most
+densely, which sets how much load their eddies carry there; and, in Abell~520, the
+concentration of mass at the hot gas with few galaxies that one analysis of the
+Hubble images finds \cite{jee2014} and another of the same images does not
+\cite{clowe2012}, and that the galaxies' own eddies do not give. The account
+fails if, at a place where galaxies crowd, no one lean lets the galaxies' own
+eddies give the measured bending of light across the place, or if load is
+measured where there are no galaxies and no river's builds can give it.
 \item \textbf{Flow on the largest scales.} A smooth flow is invisible; only
 shear, gradients and eddies can be seen. Formulate source-free currents of the
 Ocean, driven by differences of chemical potential and shaped by their
@@ -6506,6 +6664,41 @@ A.~J. Deason, A.~Fattahi, V.~Belokurov, N.~W. Evans, R.~J.~J. Grand,
 F.~Marinacci and R.~Pakmor, \emph{The local high-velocity tail and the Galactic
 escape speed}, Mon. Not. R. Astron. Soc. \textbf{485}, 3514 (2019);
 arXiv:1901.02016.
+
+\bibitem{york2000}
+D.~G. York et al. (SDSS Collaboration), \emph{The Sloan Digital Sky Survey:
+technical summary}, Astron. J. \textbf{120}, 1579 (2000); arXiv:astro-ph/0006396.
+
+\bibitem{taylor2011}
+E.~N. Taylor, A.~M. Hopkins et al., \emph{Galaxy And Mass Assembly (GAMA):
+stellar mass estimates}, Mon. Not. R. Astron. Soc. \textbf{418}, 1587 (2011);
+arXiv:1108.0635.
+
+\bibitem{mistele2024}
+T.~Mistele, S.~McGaugh, F.~Lelli, J.~Schombert and P.~Li, \emph{Indefinitely flat
+circular velocities and the baryonic Tully--Fisher relation from weak lensing},
+Astrophys. J. Lett. \textbf{969}, L3 (2024); arXiv:2406.09685.
+
+\bibitem{okabe2014}
+N.~Okabe, T.~Futamase, M.~Kajisawa and R.~Kuroshima, \emph{Subaru weak-lensing
+survey of dark matter subhalos in the Coma cluster: subhalo mass function and
+statistical properties}, Astrophys. J. \textbf{784},
+90 (2014); arXiv:1304.2399.
+
+\bibitem{fukugita2004}
+M.~Fukugita and P.~J.~E. Peebles, \emph{The cosmic energy inventory}, Astrophys.
+J. \textbf{616}, 643 (2004); arXiv:astro-ph/0406095.
+
+\bibitem{jee2014}
+M.~J. Jee, H.~Hoekstra, A.~Mahdavi and A.~Babul, \emph{Hubble Space
+Telescope/Advanced Camera for Surveys confirmation of the dark substructure in
+A520}, Astrophys. J. \textbf{783}, 78 (2014); arXiv:1401.3356.
+
+\bibitem{clowe2012}
+D.~Clowe, M.~Markevitch, M.~Brada\v{c}, A.~H. Gonzalez, S.~M. Chung, R.~Massey
+and D.~Zaritsky, \emph{On dark peaks and missing mass: a weak-lensing mass
+reconstruction of the merging cluster system A520}, Astrophys. J. \textbf{758},
+128 (2012); arXiv:1209.2143.
 
 \bibitem{kormendy2013}
 J.~Kormendy and L.~C. Ho, \emph{Coevolution (or not) of supermassive black holes
@@ -6868,10 +7061,9 @@ S.~Abe \emph{et al.} (KamLAND-Zen Collaboration), \emph{Search for Majorana
 neutrinos with the complete KamLAND-Zen dataset}, Phys. Rev. Lett. \textbf{135},
 262501 (2025); doi:10.1103/jkf6-48j8; arXiv:2406.11438.
 
-\bibitem{sanders2003}
-R.~H. Sanders, \emph{Clusters of galaxies with modified Newtonian dynamics
-(MOND)}, Mon. Not. R. Astron. Soc. \textbf{342}, 901 (2003);
-arXiv:astro-ph/0212293.
+\bibitem{tully2014}
+R.~B. Tully, H.~Courtois, Y.~Hoffman and D.~Pomar\`ede, \emph{The Laniakea
+supercluster of galaxies}, Nature \textbf{513}, 71 (2014); arXiv:1409.0880.
 
 \bibitem{riess2024}
 A.~G. Riess, D.~Scolnic, G.~S. Anand, L.~Breuval \emph{et al.}, \emph{JWST
@@ -6893,20 +7085,6 @@ cosmological constraints from strong lensing time delays}, Astron. Astrophys.
 
 \end{thebibliography}
 
-\vfill
-\noindent\rule{\textwidth}{0.4pt}
-
-\noindent
-\footnotesize
-\textbf{Reference basis.} Revised from an earlier formalism supplied by the
-author, which defined the Ocean metric, the vacuum viscosity tensor, the scalar
-pressure term, the effective coupling $\kappa(\phi)$, a variable-speed-of-light
-reading of $c(\phi)$, and a $0.511\,\mathrm{MeV}$ matter threshold. Two of these
-are superseded: the threshold by Section~\ref{sec:threshold}, and the
-variable-speed-of-light reading by Section~\ref{sec:onespeed}, where $c(\phi)$
-is the Ocean's one carrying speed rather than a second causal speed. The
-viscosity tensor is kept but carries nothing in the settled Ocean
-(Section~\ref{sec:viscosity}).
 
 \end{document}
 """
@@ -6929,7 +7107,8 @@ total $6 \times 10^{10}$ solar masses.
 
 Seen from inside the Ocean, the Milky Way is not an object in empty space. Its
 stars and gas sit at the middle of an eddy of the Ocean's current far bigger
-than themselves, reaching some $100$ to $230$~kpc, and the eddy and the galaxy
+than themselves, reaching about halfway to Andromeda, where its room ends, and
+the eddy and the galaxy
 together travel at about $600\,\mathrm{km\,s^{-1}}$ relative to the frame in
 which the microwave background is uniform. The rebuild, described at one moment
 (the order below is an order of description, not of ticks), runs as follows.
@@ -7004,8 +7183,8 @@ sees the eddy as it sees the galaxy's matter, out to the eddy's edge.
 \item \textbf{The limit, held.} Over the last eleven billion years the expansion
 rate has fallen more than threefold, and the eddy's limit has not changed
 (Section~\ref{sec:galactic}): the eddy keeps itself going. Its neighbors in the
-Local Group sit in eddies of their own and compete for the Ocean around them;
-what a galaxy gathers depends on them as well as on itself.
+Local Group sit in eddies of their own. Where galaxies crowd, each eddy carries
+the same load in less room.
 
 \item \textbf{Return of state.} The eddy lasts as long as it is rebuilt, which
 is not to the end of the beat: by the time building stops, the galaxy has come
@@ -7045,8 +7224,10 @@ what sets its size, and how much of the Ocean can be lent at a place, which sets
 the eddy's limit (Section~\ref{sec:killopen}); how the tie-up compounds inward,
 the eddy's shape far from the disk, and the speed of the swirl in time at which a
 center tightens into a black hole; and how much a river carries above the settled
-Ocean, how far bound matter bends a river's builds round itself, and where the
-eddy's swirl hands back to its river (Section~\ref{sec:lawopen}).
+Ocean, how far bound matter bends a river's builds round itself, where the
+eddy's swirl hands back to its river, why an eddy among neighbors carries the same
+load in less room, and the lean of the river an eddy hands back to where galaxies
+crowd most densely (Section~\ref{sec:lawopen}).
 
 """
 
@@ -7102,7 +7283,8 @@ plexus's running did not (Section~\ref{sec:lawrules}). As the reclaiming draws
 the Ocean in, the heat is drawn in with it, alike everywhere.
 
 \item \textbf{The bottom.} Nothing is built and no time is made. The Ocean is a
-gas of light. The books are empty: with everything
+gas of light: the reclaiming has taken the plexus down with everything else, and
+it emerges again with the first build. The books are empty: with everything
 reclaimed, nothing is left to balance.
 
 \item \textbf{The turn.} Stiffness cannot stop the drawing-in
@@ -7184,7 +7366,7 @@ later. They are not a stretch or a squeeze, the plexus starts again as one conne
 Feature & A black hole's core & A change of beat \\
 \midrule
 What draws it in & The fall, inside one region & Reclaiming alone, at every place at once \\
-What is drawn in & Patterns falling in, scrambled & The beat's energy, all of it heat in the plexus \\
+What is drawn in & Patterns falling in, scrambled & The beat's energy, all of it heat: in the plexus, then the gas of light \\
 What turns it & The grip letting go at $\varepsilon_{c}$ & The same, everywhere together \\
 Time & Made outside; on a falling clock $28$~s from edge to turn for Sagittarius~A* & None made from the end of building to the first build of the next beat \\
 What follows & Flow-through, returning slowly, seen from afar after $10^{39}$ years or more for Sagittarius~A* & The normal fluid; the build builds the Ocean out of it; a new beat \\
@@ -7200,8 +7382,8 @@ contraction; that the new beat needs no trigger, since the build is there
 throughout and builds the Ocean out of the normal fluid as soon as it forms;
 that its
 hand is the build's, carried through the bottom; that nothing is destroyed,
-the energy staying in the plexus as heat while what was built, and its disorder,
-is reclaimed; that the fast expansion that follows the first builds ends by itself; and the slope of the density differences. It leaves open deriving the grip's
+the energy held as heat, in the plexus and then as the gas of light, while what
+was built, and its disorder, is reclaimed; that the fast expansion that follows the first builds ends by itself; and the slope of the density differences. It leaves open deriving the grip's
 rule from the Ocean's law;
 whether the turn is free of instabilities; how the gas of light loosens after
 the turn; at what temperature it becomes the normal fluid; how much the departures carry, which each place's first build sets; writing the rule of the build for the fast expansion into the law, and showing that it holds the amount at the top against its own ripple; where the fast expansion starts; whether the normal fluid forms and is built evenly enough, through the fast expansion that follows, to give the microwave background's sameness in every direction and the measured flatness; the size of the density differences; the six matter patterns per ten billion of light; and whether the
@@ -7237,8 +7419,8 @@ Sagittarius~A*, seen from inside the Ocean, is not a gathered object and holds
 no confined patterns of its own. It is a vast, self-sustaining circulation of
 the Ocean's energy --- about $4.3\times 10^6$ solar masses of load --- whose outer
 point of no return spans roughly $12.7\times 10^6\text{ km}$ in areal radius in
-the non-spinning limit, turning in place, sitting in the Milky Way's central
-eddy, and traveling with the galaxy at about $600\text{ km s}^{-1}$ relative to
+the non-spinning limit, turning in place, sitting at the center of the
+Milky Way's eddy, and traveling with the galaxy at about $600\text{ km s}^{-1}$ relative to
 the frame in which the microwave background is uniform. Its rebuild, described
 at one moment (the rebuild is continuous; the order below is an order of
 description, not of ticks), runs as follows.
@@ -7556,7 +7738,7 @@ def part_title(label: str, text: str) -> str:
             "Appendix A": "The Rebuild of a Spinning Black Hole",
             "Appendix B": "The Rebuild of the Milky Way's Eddy",
             "Appendix C": "The Rebuild across a Change of Beat",
-            "References": "References and reference basis"}[label]
+            "References": "References"}[label]
 
 
 def build_document():
