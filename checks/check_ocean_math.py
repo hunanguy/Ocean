@@ -101,7 +101,7 @@ def _derivs(f, dt, dx):
     return ft, fx, ftt, fxx
 
 @check("§3, Eq. (13)", "FORMULA",
-       "Amount and phase equations follow from the minimal law, Eq. (28), by varying the action",
+       "Amount and phase equations follow from the minimal law, Eq. (29), by varying the action",
        anchor=r"\Box\rho = \tfrac{1}{2}\lambda\,\rho\left(\rho^{2} - v^{2}\right) - \rho\,\mu^{2},")
 def _():
     lam, v = 1.3, 0.8; dt = dx = 0.05
@@ -183,7 +183,7 @@ def cs2_from_P(a, lam=1.0, v=1.0):
     return P1/(P1 + 2*mu2*P2), P1
 
 def dispersion_eq32(k, lam, v, mu):
-    """Eq. (31): roots omega^2 of (w^2-k^2)(w^2-k^2-omega_rho^2) = 4 mu^2 w^2, omega_rho^2 = lam rho_bar^2."""
+    """Eq. (32): roots omega^2 of (w^2-k^2)(w^2-k^2-omega_rho^2) = 4 mu^2 w^2, omega_rho^2 = lam rho_bar^2."""
     M2 = lam*(v*v + 2*mu*mu/lam)
     # w^4 - w^2 (2k^2 + M^2 + 4mu^2) + k^2(k^2 + M^2) = 0
     b = 2*k*k + M2 + 4*mu*mu; cc = k*k*(k*k + M2)
@@ -191,7 +191,7 @@ def dispersion_eq32(k, lam, v, mu):
     return (b - disc)/2, (b + disc)/2
 
 def dispersion_from_lagrangian(k, lam, v, mu):
-    """Expand the minimal law, Eq. (29), to second order about rho_bar, theta = mu t,
+    """Expand the minimal law, Eq. (30), to second order about rho_bar, theta = mu t,
     numerically, and solve det(A^H H A) = 0 for omega^2 (flat 1+1, signature -+)."""
     rb = math.sqrt(v*v + 2*mu*mu/lam)
     def L(q):  # q = (r, r_t, r_x, phi_t, phi_x)
@@ -212,8 +212,8 @@ def dispersion_from_lagrangian(k, lam, v, mu):
     roots = [brentq(det, ws[i], ws[i+1]) for i in range(len(ws)-1) if vals[i]*vals[i+1] < 0]
     return sorted(r*r for r in roots)
 
-@check("§11.4, Eq. (31)", "FORMULA",
-       "The disturbance equation (31) follows from the minimal law expanded numerically",
+@check("§11.4, Eq. (32)", "FORMULA",
+       "The disturbance equation (32) follows from the minimal law expanded numerically",
        anchor=r"\left(\omega^{2} - k^{2}\right)\left(\omega^{2} - k^{2} - \omega_{\rho}^{2}\right) = 4\mu^{2}\omega^{2}")
 def _():
     lam, v, mu = 1.0, 1.0, 0.35; worst = 0
@@ -222,8 +222,8 @@ def _():
         worst = max(worst, max(abs(x - y)/y for x, y in zip(a, b)))
     return verdict(worst < 1e-4, f"largest relative difference in omega^2: {worst:.1e}")
 
-@check("§11.4, Eq. (29)", "CONSISTENCY",
-       "Sound speed three ways: from P, from the small-k slope of Eq. (31), and the stated (1+a)/(1+3a)",
+@check("§11.4, Eq. (30)", "CONSISTENCY",
+       "Sound speed three ways: from P, from the small-k slope of Eq. (32), and the stated (1+a)/(1+3a)",
        anchor=r"$c_{s}^{2} = (1 + a)/(1 + 3a)$")
 def _():
     worst = 0
@@ -235,7 +235,7 @@ def _():
         worst = max(worst, abs(fromP - stated)/stated, abs(slope - stated)/stated)
     return verdict(worst < 1e-5, f"largest relative difference: {worst:.1e}")
 
-@check("§11.4, Eq. (30)", "FORMULA",
+@check("§11.4, Eq. (31)", "FORMULA",
        "gamma = -(2+3a)/(3a) from |g00| = P' c_s and g_ij = P'/c_s; below -1 for all a; -> -1 at large a",
        anchor=r"\gamma = -\frac{2 + 3a}{3a},")
 def _():
@@ -253,7 +253,7 @@ def _():
     return verdict(worst < 1e-4 and below and abs(big + 1) < 1e-6,
                    f"largest relative difference {worst:.1e}; always below -1: {below}; a=1e6 gives {big:.7f}")
 
-@check("§11.4", "NUMBER", "Gapped rest rhythm omega_0^2 = lambda v^2 + 6 mu^2 from Eq. (31) at k = 0",
+@check("§11.4", "NUMBER", "Gapped rest rhythm omega_0^2 = lambda v^2 + 6 mu^2 from Eq. (32) at k = 0",
        anchor=r"\omega_{0}^{2} = \lambda v^{2} + 6\mu^{2}")
 def _():
     lam, v, mu = 1.3, 0.7, 0.4
@@ -276,10 +276,10 @@ def _():
     return verdict(close(1 - cs, a, 2e-3), f"1 - c_s = {1-cs:.6e} vs a = {a:.1e}")
 
 @check("§11.1", "FORMULA",
-       "Gapless branch of Eq. (31): omega^2 = c_s^2 k^2 + B k^4 with B about 4a^2 (in units of 1/M^2)",
+       "Gapless branch of Eq. (32): omega^2 = c_s^2 k^2 + B k^4 with B about 4a^2 (in units of 1/M^2)",
        anchor=r"the coefficient of the $k^{4}$ term is about $4a^{2}$")
 def _():
-    # Series of the lower root of Eq. (31): B = (S - M^2)^2 / S^3 with S = M^2 + 4 mu^2, i.e. B M^2 = 4a^2(1+a)/(1+3a)^3.
+    # Series of the lower root of Eq. (32): B = (S - M^2)^2 / S^3 with S = M^2 + 4 mu^2, i.e. B M^2 = 4a^2(1+a)/(1+3a)^3.
     out = []
     for a in [0.3, 0.05]:
         lam = v = 1.0; mu = math.sqrt(a/2); M2 = 1 + a; cs2 = (1 + a)/(1 + 3*a)
@@ -298,7 +298,7 @@ def _():
     return verdict(abs(val - 4e-46) < 1e-50, f"4a^2 = {val:.0e} for a = 1e-23")
 
 # --- §9.1 ---------------------------------------------------------------------
-@check("§9.1, Eq. (26)", "FORMULA", "V'' = lambda(3 phi^2 - v^2), negative for |phi| < v/sqrt(3)",
+@check("§9.1, Eq. (27)", "FORMULA", "V'' = lambda(3 phi^2 - v^2), negative for |phi| < v/sqrt(3)",
        anchor=r"\Veff''(\phi) = \lambda\left(3\phi^{2} - v^{2}\right),")
 def _():
     lam, v = 1.1, 0.9; V = lambda p: lam/4*(p*p - v*v)**2; worst = 0
@@ -312,7 +312,7 @@ def _():
 def iso(r, M=1.0):
     psi = 1 + M/(2*r); U = (1 - M/(2*r))/(1 + M/(2*r)); return psi, U
 
-@check("§11.7, Eq. (34)", "FORMULA",
+@check("§11.7, Eq. (35)", "FORMULA",
        "psi and U satisfy rule (a) div(psi^2 grad U) = 0 and rule (b) lap psi = 0",
        anchor=r"\psi = 1 + \frac{GM}{2rc_{0}^{2}}, \qquad")
 def _():
@@ -438,7 +438,7 @@ def _():
     return verdict(np.abs(slope).max() < 1e-12, f"largest |d ln p/d ln n| = {np.abs(slope).max():.1e} (Sandvik et al. exclude above ~1e-5)")
 
 # --- §11.9: the grip enters as a correction to the stress (Argon, 3.15.1) ------------
-@check("§11.9, Eq. (38)", "FORMULA",
+@check("§11.9, Eq. (39)", "FORMULA",
        "The grip's two expansion equations hold with what is in a region kept (edot = -3H(e+p)); the stress e(1-e/ec), p(1-2e/ec) - e^2/ec gives both and is itself kept; a bare factor kappa_eff in Eq. (1) would give 1 - e/ec in dH/dt",
        anchor=r"It enters as a correction to the stress, energy density $\varepsilon(1 - \varepsilon/\varepsilon_{c})$")
 def _():
@@ -457,7 +457,7 @@ def _():
                        f"a bare factor misses by at least {min(bare):.1e} (200 random states)")
 
 # --- §11.9: the phase at the point of no return -----------------------------------
-@check("§11.9, Eq. (37)", "FORMULA",
+@check("§11.9, Eq. (38)", "FORMULA",
        "Build's law at a resting mass: theta = mu(t + f), (1 - 2M/r) f' = sqrt(2M/r): turning per moment made exactly mu; regular at the edge; flow = free fall from rest; 42.1 and 11.2 km/s",
        anchor=r"\left(1 - \frac{2M}{r}\right) f'(r) = \sqrt{\frac{2M}{r}} .")
 def _():
@@ -472,7 +472,7 @@ def _():
     return verdict(ok, f"-(grad theta)^2/mu^2 - 1: {max(abs(n + 1) for n in norm):.1e}; at the edge f' - dr*/dr -> {reg[-1]:.4f} (finite); "
                        f"flow speed = sqrt(2M/r): {fall}; {vsun:.1f} km/s at 1 AU, {vearth:.1f} km/s at the Earth's surface")
 
-@check("§11.9, Eq. (37) with Eq. (6)", "CONSISTENCY", "With u = -grad(theta)/mu, the phase of Eq. (37) gives a flow forward in time and inward at every radius",
+@check("§11.9, Eq. (38) with Eq. (6)", "CONSISTENCY", "With u = -grad(theta)/mu, the phase of Eq. (38) gives a flow forward in time and inward at every radius",
        anchor=r"\theta = \mu_{\infty}\left[t + f(r)\right], \qquad")
 def _():
     M = 1.0; bad = []
@@ -494,12 +494,12 @@ def _():
     return verdict(close(dfl, 4*M/b, 1e-8), f"deflection {dfl*b:.6f} GM/(b c^2)")
 
 # ================================================================ NUMBERS
-@check("§7.5, Eq. (24)", "NUMBER", "hbar c / 0.511 MeV = 386 femtometers", anchor=r"\approx 386\ \text{femtometers},")
+@check("§7.5, Eq. (25)", "NUMBER", "hbar c / 0.511 MeV = 386 femtometers", anchor=r"\approx 386\ \text{femtometers},")
 def _():
     xi = hbar*c/(0.51099895*MeV)
     return verdict(close(xi*1e15, 386, 0.002), f"{xi*1e15:.2f} fm")
 
-@check("§13.2(3), Eq. (40)", "NUMBER", "alpha_G = G m_e^2/(hbar c) = (l_P/xi_0)^2 ~ 1.75e-45",
+@check("§13.2(3), Eq. (41)", "NUMBER", "alpha_G = G m_e^2/(hbar c) = (l_P/xi_0)^2 ~ 1.75e-45",
        anchor=r"\;\approx\; 1.75 \times 10^{-45},")
 def _():
     aG = G*me**2/(hbar*c); xi = hbar/(me*c)
@@ -557,7 +557,7 @@ def _():
     two = max(abs(c0 - 2*s0), abs(c0 + 2*s0))*age        # largest change allowed at two standard deviations
     return verdict(two <= stated, f"two-standard-deviation bound {two:.2e} against the stated {stated:.0e} (strict: no margin)")
 
-@check("§10.3, Eq. (27)", "NUMBER", "Lambda = G^2 m_e^6/(alpha^6 hbar^4) ~ 1.36e-52 m^-2",
+@check("§10.3, Eq. (28)", "NUMBER", "Lambda = G^2 m_e^6/(alpha^6 hbar^4) ~ 1.36e-52 m^-2",
        anchor=r"\approx 1.36 \times 10^{-52}\,\mathrm{m}^{-2},")
 def _():
     L = G**2*me**6/(alpha**6*hbar**4)
@@ -850,6 +850,29 @@ def _():
           and abs(rh - 6.3) < 0.1 and PAPER.has(r"falls to the eddy's limit at about $6.3$~kpc"))
     return verdict(ok, f"far out V^4/(GMg) = {out[0][0]:.4f}; Milky Way model V = {out[2][1]:.1f} km/s; turning at the limit at {rh:.2f} kpc")
 
+@check("§6, Eq. (17)", "NUMBER", "Where galaxies crowd: an eddy reaching R = V^2/a carries V^2 R/G = (g_dag/a) M_b; one eddy round the crowd holds V_c^2 r/G, r a/V_c^2 of the galaxies' own; Coma: 808 members' stars 1.23e13 Msun (Taylor x1.4, clusters/), the lean read there 1.5-1.8e-12 -> g_dag/a 70-80 and own eddies about 9e14; crowd eddy V_c about 660 km/s, 2e14 within 2 Mpc, a fifth to a third of the measured (clusters/coma_lensing.py)",
+       anchor=r"round them all would turn at about $660\,\mathrm{km\,s^{-1}}$")
+def _():
+    Mpc = 3.0857e22; out = []
+    for Mb in (1e9, 1e11, 1.23e13):
+        for a in (1.5e-12, 1.8e-12):
+            m = Mb*Msun; V = (G*m*gdag)**0.25; R = V*V/a
+            out.append(abs(V*V*R/G/(gdag/a*m) - 1))
+    m = 1.23e13*Msun; Vc = (G*m*gdag)**0.25; k = [gdag/a for a in (1.8e-12, 1.5e-12)]
+    own = [x*1.23e13 for x in k]; crowd = Vc**2*2*Mpc/G/Msun
+    ok = (max(out) < 1e-12 and 65 <= k[0] <= 70 and 78 <= k[1] <= 82 and 0.8e15 <= own[0] and own[1] <= 1.0e15
+          and 655e3 <= Vc <= 670e3 and round(crowd/1e14) == 2 and PAPER.has(r"$g_{\dagger}/a$ is about $70$ to")
+          and PAPER.has(r"Coma the stars of"))
+    return verdict(ok, f"identity to {max(out):.1e}; g_dag/a {k[0]:.0f}-{k[1]:.0f}; own {own[0]:.2g}-{own[1]:.2g} Msun; V_c {Vc/1e3:.0f} km/s; crowd within 2 Mpc {crowd:.3g} Msun")
+
+@check("§6", "NUMBER", "Sum over all galaxies: eddies carrying g_dag/a = 70-80 times their galaxy's stars and gas carry 5.1-6.1 times all ordinary matter, with Fukugita & Peebles 2004's stars, remnants and cold gas in galaxies (Table 1, entries 3.3-3.10: 0.00345 of 0.045, 7.7%), against the 5.3 read for all departures (Section 5.1)",
+       anchor=r"times all ordinary matter, since the stars, their remnants and the cold gas in")
+def _():
+    gal = 0.0015 + 0.00055 + 0.00036 + 0.00005 + 0.00007 + 0.00014 + 0.00062 + 0.00016; f = gal/0.045
+    lo, hi = gdag/1.8e-12*f, gdag/1.5e-12*f
+    ok = round(f*100, 1) == 7.7 and round(lo, 1) == 5.1 and round(hi, 1) == 6.1 and PAPER.has(r"carry $5.1$ to $6.1$")
+    return verdict(ok, f"share in galaxies {f*100:.2f}%; eddies {lo:.2f}-{hi:.2f} times ordinary matter")
+
 @check("§6, Eq. (15)", "FORMULA", "The second relation of Eq. (15): rho/sqrt(1 + 2 rho) = y/sqrt(3); half the Ocean tied up (rho = 1) where y = 1; the local power d ln rho/d ln y = 1 + rho/(1 + rho), 1 at the outskirts and 2 deep inside; far out the eddy is sqrt(g_N g_dag)",
        anchor=r"Half the Ocean is tied up exactly where the")
 def _():
@@ -944,21 +967,25 @@ def _():
     Vs = [(1 - 10**(-off))*ge*R0/vt/1e3 for off in (0.10, 0.13)]
     return verdict(abs(Vs[0] - 16) < 0.5 and abs(Vs[1] - 20) < 0.5, f"{Vs[0]:.1f} and {Vs[1]:.1f} km/s")
 
-@check("§6", "SIMULATION", "Escape speed 528 +24/-25 km/s at the Sun places the eddy's edge at about 100-230 kpc in the model",
-       anchor=r"edge at about $100$ to $230$~kpc")
+@check("§6", "SIMULATION", "Escape speed 528 +24/-25 km/s read as Deason et al. define it, the speed to reach a boundary at 2 r200, about 400-500 kpc: with the eddy reaching V^2/a for the lean read in Coma (1.5-1.8e-12), 524-538 km/s in the model; an edge inside the boundary must lie at least 150-270 kpc out (503 km/s to a 400 kpc boundary, 528 to a 500 kpc one)",
+       anchor=r"the speed to reach that boundary is $524$ to $538\,\mathrm{km\,s^{-1}}$")
 def _():
     from scipy.integrate import quad
     from scipy.optimize import brentq
     M = 6e10*Msun; a_, b_ = 3.0*kpc, 0.28*kpc; R0 = 8.1*kpc
     gd = lambda r: G*M*r/(r*r + (a_ + b_)**2)**1.5
-    rg = np.logspace(math.log10(0.5*kpc), math.log10(2500*kpc), 300); Mg = np.array([_M_mn(x) for x in rg])
+    rg = np.logspace(math.log10(0.5*kpc), math.log10(3000*kpc), 300); Mg = np.array([_M_mn(x) for x in rg])
     Mr = lambda r: float(np.interp(math.log(r), np.log(rg), Mg))
-    def vesc(Re):
-        dphi = quad(lambda r: gd(r) + _geddy_rule(r, Mr(r)), R0, Re, limit=400, epsrel=1e-6)[0]
-        return math.sqrt(2*(dphi + G*(M + _geddy_rule(Re, Mr(Re))*Re*Re/G)/Re))/1e3
-    edges = [brentq(lambda Re: vesc(Re*kpc) - v, 40, 2000, xtol=0.5) for v in (503, 528, 552)]
-    ok = abs(edges[0] - 100) < 8 and abs(edges[2] - 230) < 10 and edges[0] < edges[1] < edges[2]
-    return verdict(ok, f"edge {edges[0]:.0f} kpc (503 km/s), {edges[1]:.0f} (528), {edges[2]:.0f} (552)")
+    def vesc(Rb, Re):
+        f = lambda r: gd(r) + _geddy_rule(r, Mr(r)) if r < Re else G*M/r**2 + _geddy_rule(Re, Mr(Re))*Re*Re/r**2
+        return math.sqrt(2*quad(f, R0, Rb, limit=400, epsrel=1e-6)[0])/1e3
+    V = (G*M*gdag)**0.25; reach = [V*V/a for a in (1.8e-12, 1.5e-12)]
+    v = [vesc(Rb*kpc, reach[0]) for Rb in (400, 500)]
+    e1 = brentq(lambda R: vesc(400*kpc, R*kpc) - 503, 20, 399, xtol=0.5)
+    e2 = brentq(lambda R: vesc(500*kpc, R*kpc) - 528, 20, 499, xtol=0.5)
+    ok = (min(reach) > 500*kpc and round(v[0]) == 524 and round(v[1]) == 538 and 140 <= e1 <= 160 and 255 <= e2 <= 275
+          and PAPER.has(r"an edge inside it would have to lie at least $150$ to $270$~kpc out"))
+    return verdict(ok, f"reach {reach[0]/kpc:.0f}-{reach[1]/kpc:.0f} kpc; to 400/500 kpc: {v[0]:.0f}/{v[1]:.0f} km/s; edge at least {e1:.0f} (503, 400 kpc) / {e2:.0f} kpc (528, 500 kpc)")
 
 @check("Appendix B", "NUMBER", "The Sun's share at the Earth's distance about 2e-8; the eddy supplies about 38% of the turning at the Sun (radial x1.62); vertical 10-18% within a kiloparsec",
        anchor=r"about $38$ percent of the")
@@ -1001,7 +1028,7 @@ def curl(f, p, hh=1.0):
         e_ = np.zeros(3); e_[j] = hh; d[:, j] = (f(p + e_) - f(p - e_))/(2*hh)
     return np.array([d[2, 1] - d[1, 2], d[0, 2] - d[2, 0], d[1, 0] - d[0, 1]])
 
-@check("§11.8, Eq. (35)", "FORMULA", "A boost of the resting mass's geometry gives the sideways tilt (2 + 2 gamma) u V",
+@check("§11.8, Eq. (36)", "FORMULA", "A boost of the resting mass's geometry gives the sideways tilt (2 + 2 gamma) u V",
        anchor=r"\mathbf{s} = (2 + 2\gamma)\, u\, \mathbf{V}, \qquad u = \frac{G m}{c_{0}^{2}\, d},")
 def _():
     out = []
@@ -1014,7 +1041,7 @@ def _():
     ok = all(close(k, 2 + 2*g, 1e-5) for g, k in out)
     return verdict(ok, "; ".join(f"gamma={g}: tilt coefficient {k:.6f} (rule {2+2*g})" for g, k in out))
 
-@check("§11.8, Eq. (36)", "SIMULATION", "Summed tilts of a spinning two-layer Earth equal 2G (J x r)/(c^2 r^3)",
+@check("§11.8, Eq. (37)", "SIMULATION", "Summed tilts of a spinning two-layer Earth equal 2G (J x r)/(c^2 r^3)",
        anchor=r"\mathbf{s} = \frac{2G}{c_{0}^{2}}\,\frac{\mathbf{J}\times\mathbf{r}}{r^{3}},")
 def _():
     om = 7.2921e-5; R = 6.371e6; Rc = 3.48e6
@@ -1436,7 +1463,7 @@ def _():
     a = PAPER.has(r"n \equiv \rho^{2}"); b = PAPER.has(r"n(r) \;\simeq\;"); cc = PAPER.has(r"with $n = 1$ if")
     return ("NOTE", "three meanings of n, inherited from 3.10") if a and b and cc else ("PASS", "no clash")
 
-@check("§6, §2.2, §2.5, §12.7", "CONSISTENCY", "Symbols after the 22 Nov validations: the tie-up in Eq. (15) is B, not the Ocean's amount rho; the cutoff in Eq. (40) is E_d, not the coupling kappa; the load's potential is Psi, not the Ocean's field Phi; the disk's lengths are a_d, b_d, not the stiffness a; the supply in Eq. (39) is S, not the tilt s")
+@check("§6, §2.2, §2.5, §12.7", "CONSISTENCY", "Symbols after the 22 Nov validations: the tie-up in Eq. (15) is B, not the Ocean's amount rho; the cutoff in Eq. (41) is E_d, not the coupling kappa; the load's potential is Psi, not the Ocean's field Phi; the disk's lengths are a_d, b_d, not the stiffness a; the supply in Eq. (40) is S, not the tilt s")
 def _():
     bad = [p for p in (r"1+\rho}", r"\rho/(1+\rho)", r"\mathrm{str}[k_{1}]\, \kappa^{2}", r"\kappa^{2}/2\pi", r"\nabla\!\left(\Phi -", r"$\Phi_{b}", r"$a = 3.0$~kpc", r"+ s\left(\mu^{2}") if PAPER.has(p)]
     good = all(PAPER.has(p) for p in (r"1+B}", r"E_{\mathrm{d}}^{2}", r"\nabla\!\left(\Psi -", r"a_{\mathrm{d}} = 3.0", r"+ S\left(\mu^{2}"))
@@ -1462,10 +1489,10 @@ def _():
     lo, hi = 5e17/2.6e-6, 1e18/2.6e-6
     return verdict(1.5e23 < lo < 2.5e23 and 3.5e23 < hi < 4.5e23, f"{lo:.1e} to {hi:.1e} kg/m^3")
 
-@check("§11.4, §11.7, §11.9", "CONSISTENCY", "Symbol M is a mass only (Eq. 31 uses omega_rho for the heavy branch)")
+@check("§11.4, §11.7, §11.9", "CONSISTENCY", "Symbol M is a mass only (Eq. 32 uses omega_rho for the heavy branch)")
 def _():
     clash = PAPER.has(r"M^{2} = \lambda\bar{\rho}^{2}")
-    return ("FAIL", "M^2 = lambda rho_bar^2 in Eq. (31) while M is a mass elsewhere") if clash else ("PASS", "M is a mass throughout")
+    return ("FAIL", "M^2 = lambda rho_bar^2 in Eq. (32) while M is a mass elsewhere") if clash else ("PASS", "M is a mass throughout")
 
 @check("§3", "FORMULA", "The single-field equation omits the phase term -rho mu^2, which moves the settled amount by the fraction a/2",
        anchor=r"which moves the settled amount from $v$ by the fraction $a/2$")
@@ -1479,7 +1506,7 @@ def _():
     ok = all(abs(sh/(a/2) - 1) < 1e-3 and abs(r) < 1e-12 for a, sh, r in out)
     return verdict(ok, "; ".join(f"a={a:g}: shift {sh:.3e} (a/2 = {a/2:.1e})" for a, sh, _ in out))
 
-@check("§7.2, Eq. (20)", "FORMULA", "Two coupled fields: the quadratic action is the minimal law's expansion; branches c_s^2 = (1+a)/(1+3a), gap^2 = lambda v^2 + 6 mu^2, k^4 term 4a^2",
+@check("§7.2, Eq. (21)", "FORMULA", "Two coupled fields: the quadratic action is the minimal law's expansion; branches c_s^2 = (1+a)/(1+3a), gap^2 = lambda v^2 + 6 mu^2, k^4 term 4a^2",
        anchor=r"+ 4\bar{\rho}\,\mu\,\delta\rho\, u^{\mu}\partial_{\mu}\delta\theta \Big].")
 def _():
     lam, v, mu = 1.0, 1.0, 0.07; rb = math.sqrt(v*v + 2*mu*mu/lam); a = 2*mu*mu/(lam*v*v)
