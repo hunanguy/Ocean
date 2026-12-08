@@ -1,0 +1,13 @@
+# Rihtaršič, Bradač, Desprez, Harshan, Martis, Willott, Asada, Sarrouh, Cornil-Baïotto, Biviano et al. 2026, "Mapping dark matter in the Bullet Cluster using JWST imaging and spectroscopy"
+
+A&A 710, A207 (2026), DOI 10.1051/0004-6361/202659214; arXiv:2601.22245. Data release: CANUCS Bullet Cluster DR1 (GO 4598, "Silver Bullet for Dark Matter"), https://niriss.github.io/data_release_bullet_cluster.html; files on canfar.net (`BULLET_DR1/catalogs`). Licence CC BY 4.0.
+
+**Read, 6 Dec 2026.** From the arXiv source: the observations (§2), the cluster-member selection (§3, "Cluster members") and the NIRSpec member table (appendix). Not read: the lens model's fit and its comparison with other models. Also read: the data-release page, and the photometric catalogue itself (`hlsp_canucs_jwst-hst_multi_bullet-clu_multi_v1_photometry-cat.fits`, downloaded by Keith).
+
+**Data.** JWST NIRCam in eight filters (F090W–F444W, about 6.4 ks each) and HST ACS, over both crowds; NIRSpec prism spectra of 271 objects. Photometric catalogue: 20,138 sources over about 1.7 × 1.1 Mpc at the Bullet, with total (Kron) fluxes in nJy, EAZY photometric redshifts and rest-frame fluxes, and spectroscopic redshifts (Barrena 2002, Richard 2021, their NIRSpec). EAZY's rest-frame fluxes are on the scale of the 0.3″ aperture fluxes, not the totals (checked: rest-frame J over aperture F150W is 1.05 ± 0.02; over total F150W, 0.24). The catalogue's bright cluster galaxies (FLAG_BCG, 59) were fitted with a model and have USE_PHOT off; their photometric redshifts are poor. The catalogue has no star masses.
+
+**Members (theirs).** Spectroscopic redshifts 0.28–0.36 from the literature (Barrena 2002, a 2009 A&A study, Föex 2017, IMACS, Richard 2021's MUSE) and their 34 NIRSpec members (16 in the model), plus EAZY photometric members (68% interval overlapping 0.28–0.32), visually checked; cut at F277W < 21.3: 219 members. F277W tracks star mass most tightly among their bands (scatter 0.12 dex against BAGPIPES masses). A group behind the Bullet at z ≈ 0.35 lies in the same field.
+
+**Not used.** Their lens model's halos, scaling relations and mass maps (another framework's parameterisation); their reading of the results.
+
+**Use.** v3.18 clusters item, the Bullet Cluster: `clusters/bullet_members_canucs.py` (member list and star masses from the catalogue), `clusters/bullet_canucs_run.py`, `clusters/bullet_lean.py`; record `claude/v3.18-bullet.md`, section "Real galaxies, at the right places". The catalogue's positions also showed that Clowe et al.'s "main cluster BCG" is the main crowd's northern cD, 167 kpc from Bradač et al.'s southern cD.
