@@ -1,4 +1,4 @@
-# Math check, version 3.18
+# Math check, version 3.19
 
 114 checks: 113 pass, 1 note, 0 fail.
 
@@ -95,7 +95,7 @@
 | PASS | §12.7 | FORMULA | Under the build's law the settled Ocean's L_X = v^2 + s vanishes (s = -v^2): the phase carries no wave of its own | L_X = 5.6e-11 in the settled Ocean |
 | PASS | §13.2 | CONSISTENCY | Open Items list only what is open: the varying-m_e item (stated in §7), the rotation item (now in §12.4) and the stability item (now in §12.7, Health) are not in §13.2; every item reference resolves through a label | removed from 13.2: True; bare numbered references left: 0; §7 states the m_e result: True |
 | PASS | §12.7, Health | CONSISTENCY | Where the settled Ocean's fall lines meet the phase keeps one value; inside a single static mass they meet only at the center, arriving at the central escape speed (Earth, two-layer model: 14.7 km/s; surface 11.2), with the phase continuous there (a cone point) | inflow at the center 14.7 km/s, at the surface 11.2 km/s; phase offset center to surface 9.50e-07 s (finite); near the center theta grows as v0 /x//c^2 (ratio 1.000000) |
-| PASS | Preface, §13.1, §14, §15 | CONSISTENCY | What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list; every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong | preface 5: ['The scale gap', 'The strength of gravity', "The plexus's own waves", 'The measured vacuum', "The settled Ocean's pressure"]; §13.1 5; §14 decisive 5; §13.1 fields complete: True; §15 3 predictions, fields complete: True |
+| PASS | Preface, §13.1, §14, §15 | CONSISTENCY | What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list, in the same order; every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong | preface 5: ["The plexus's own waves", 'The strength of gravity', 'The measured vacuum', 'The scale gap', "The settled Ocean's pressure"]; §13.1 5; §14 decisive 5; same order in all three: True; §13.1 fields complete: True; §15 3 predictions, fields complete: True |
 | PASS | whole paper | CONSISTENCY | Every \eqref and \ref has a \label; every \cite has a \bibitem | missing labels []; missing bibitems []; never cited [] |
 | PASS | bibliography | CONSISTENCY | Bibliography is in first-citation order (as 3.10 states) | in order |
 | PASS | preface | CONSISTENCY | The count in 'N revisions have followed' equals the number of revision entries | 15 entries (in order, last: the fifteenth); the sentence says Fifteen |

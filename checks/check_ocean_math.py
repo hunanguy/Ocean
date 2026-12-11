@@ -1340,7 +1340,7 @@ def _():
     return verdict(ok, f"inflow at the center {v[0]/1e3:.1f} km/s, at the surface {v[i]/1e3:.1f} km/s; phase offset center to surface {f[i]-f[0]:.2e} s (finite); near the center theta grows as v0 |x|/c^2 (ratio {cone:.6f})")
 
 @check("Preface, §13.1, §14, §15", "CONSISTENCY",
-       "What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list; every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong")
+       "What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list, in the same order; every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong")
 def _():
     b = PAPER.body
     i0 = b.index(r"\subsection*{What would kill it}"); i1 = b.index(r"\paragraph{Conventions.}")
@@ -1353,9 +1353,11 @@ def _():
     preds = re.split(r"\\item ", b[k0:k1])[1:]
     pred_ok = all(all(f in it for f in (r"\emph{Test:}", r"\emph{Settled", r"\emph{Wrong")) for it in preds)
     l0 = b.index(r"\label{sec:program}"); dec = b[l0:k0].count(r"\emph{(decisive)}") - 1   # minus the definition sentence
+    decn = re.findall(r"\\item \\textbf\{([^}]+?)\}\s*\\emph\{\(decisive\)\}", b[l0:k0])
     match = len(pref) == len(names) and all(any(n.startswith(pn) for n in names) for pn in pref)
-    ok = match and fields_ok and pred_ok and dec == len(names)
-    return verdict(ok, f"preface {len(pref)}: {pref}; §13.1 {len(names)}; §14 decisive {dec}; §13.1 fields complete: {fields_ok}; §15 {len(preds)} predictions, fields complete: {pred_ok}")
+    same_order = pref == names == decn
+    ok = match and same_order and fields_ok and pred_ok and dec == len(names)
+    return verdict(ok, f"preface {len(pref)}: {pref}; §13.1 {len(names)}; §14 decisive {dec}; same order in all three: {same_order}; §13.1 fields complete: {fields_ok}; §15 {len(preds)} predictions, fields complete: {pred_ok}")
 
 @check("whole paper", "CONSISTENCY", "Every \\eqref and \\ref has a \\label; every \\cite has a \\bibitem")
 def _():
