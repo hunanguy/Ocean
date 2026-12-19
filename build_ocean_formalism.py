@@ -926,10 +926,28 @@ from pathlib import Path
 #        on Health's conditions; glossary entries Ghost, Imaginary speed,
 #        Half-angle wave, Exclusion, The stop; smaller fixes. Records:
 #        claude/validation-3.19.1-assessment.md, apply_v3191_validation.py.
+#   3.20 What was held until the fast expansion ended was the energy, not light;
+#        the first build's pairs come out (preface, glossary, Sections 5.2, 5.3,
+#        12.4, Appendix C). The strength of gravity from the build instead of a
+#        count of waves: Equation (41) is the share and the turning, each part
+#        of the energy at its own distance, the shares added to first order
+#        (Section 12.7); it leaves the kill list. The dent is a fact of the
+#        Ocean, its size taken. Exactly three families from the empty setting,
+#        with the Higgs measurements closing the way out (Section 12.9 item 5).
+#        After the outside reading (validation-3.20.md): the Ocean has no
+#        grain, and the stop at the dent's width changes no speed (Section 12.9
+#        item 7); a share away from the energy is read from the record (Section
+#        12.7); what flows through a black hole's core is the state, and energy
+#        and state leave at the edge, as Hawking radiation, so the random walk
+#        back out is gone (Sections 8.2, 11.9, Appendix A); the dent's share
+#        and the horizon's told apart (Section 11.9); glossary entry "The
+#        plexus's own waves". Open in Section 13.2: how a record is read; why
+#        the plexus's own waves are not counted in the share. Calculations in
+#        gravity/. No measured outcome of 3.19.1 moves.
 
-DOCNAME = "Ocean_Scalar_Tensor_Hydrodynamics_v3_19_1"
-VERSION = "3.19.1"
-APPDOC = "Ocean_Appendix_A_Spinning_Black_Hole_v3_19_1"
+DOCNAME = "Ocean_Scalar_Tensor_Hydrodynamics_v3_20"
+VERSION = "3.20"
+APPDOC = "Ocean_Appendix_A_Spinning_Black_Hole_v3_20"
 
 PREAMBLE = r"""
 \documentclass[11pt,a4paper]{article}
@@ -1057,7 +1075,7 @@ PREAMBLE = r"""
 \title{\Large Scalar--Tensor Hydrodynamics\\[4pt]
 \normalsize Gravity as the Response of a Vacuum Medium:\\
 A Modified Gravity Framework for Vacuum Viscosity and Cyclic Vacuum Cosmology}
-\date{Revised Formalism --- Version 3.19.1}
+\date{Revised Formalism --- Version 3.20}
 \author{Keith Hays}
 """
 
@@ -1087,8 +1105,7 @@ Relativity's geometry, with the measured frame dragging and the observed size of
 hole's shadow. Collapse stops and turns where the Ocean's capacity is fully
 drawn. The Ocean-wide waves on which every pattern is built obey a law
 whose frame part is the teleparallel equivalent of General Relativity; the same
-law carries light and the other carriers and, if the field that gives mass does
-not respond to the rulers' overall scale, allows exactly three families of
+law carries light and the other carriers and allows exactly three families of
 matter. A galaxy and the eddy of the medium around it are one region, and the
 energy rebuilt in the eddy, built from the Ocean left free by the loans the galaxy's builds hold,
 with one limit, gives the baryonic Tully--Fisher and radial acceleration relations
@@ -1305,8 +1322,7 @@ number in a table.
 \item A medium has a shortest distance over which it can bend before it springs
 back. In the Ocean it is the width of a dent, near the Planck length, and the dent
 is at the center of what follows: no wave is squeezed below it, a cascade of ever
-smaller waves ends there, its cost together with the kinds of wave the plexus
-carries sets the strength of gravity, it tunes the dynamo that sets each kind of
+smaller waves ends there, it tunes the dynamo that sets each kind of
 matter's lowest energy, and the Ocean's grip, read at its width, turns a collapse
 around.
 \item And the waves a medium carries come in kinds, and each kind either has a lowest energy or has none. A kind with one can be held in place; a kind without one cannot. That gives a principled distinction between what counts as
@@ -1336,9 +1352,8 @@ Earth.
 The big bang, on this account, is a change of beat, not the start of the Ocean. At the end of the last beat everything built had been taken down, and its
 energy was heat. As the heat loosened it became a fluid, and the build, which is
 always there, built out of it. The very first build had only energy to work
-from, so it made pairs of matter and antimatter in enormous numbers and put the
-whole beat's energy into the plexus, the Ocean-wide waves on which every pattern
-is built. The builds that followed used that energy to build more Ocean, holding its amount, how much Ocean there is at each place, at the top of its potential, the most energy each part of the Ocean can hold before its grip lets go, and made every new part of the Ocean the same
+from. It built the Ocean, and with it the plexus, the Ocean-wide waves on which
+every pattern is built, and put the whole beat's energy into the plexus. The builds that followed used that energy to build more Ocean, holding its amount, how much Ocean there is at each place, at the top of its potential, the most energy each part of the Ocean can hold before its grip lets go, and made every new part of the Ocean the same
 as the part it came from. Held there, the Ocean expanded fast, everywhere at once, until its capacity was fully drawn. This fast expansion is not inflation; Section~\ref{sec:beatbegins} says how it differs. Then it settled, and the energy it had held
 was built into light: the light we now see as the microwave background.
 
@@ -1376,7 +1391,7 @@ than the one it has since been held to, and the gap between the two turned out
 to be where the interesting work was.
 
 \newpage
-Sixteen revisions have followed, and they share a shape.
+Seventeen revisions have followed, and they share a shape.
 
 \noindent
 \textbf{The first} corrected a structural error. In the original formulation the
@@ -1587,8 +1602,8 @@ between beats the Ocean is first a gas of light and then a normal fluid, the
 same everywhere, and that the build builds the Ocean out of the normal fluid
 nearly all at once, with no current until the first builds make it, so nothing
 winds round and the forming leaves no flaws. The light the normal fluid is built
-into, as its pairs meet and return to light, is the microwave background, which
-the eleventh revision had read as heat left over from the beat's beginning. (The energy is the same throughout: the heat becomes the normal fluid, which is built into light. The fourteenth found when, and named it at the Ocean's level. Once the Ocean's capacity is fully drawn and the fast expansion that follows the first builds ends, the rebuilds at each place return the Ocean's amount to $v$ and build the energy it held into light, one rebuild per rhythm. In the plexus, those rebuilds are the pairs meeting and returning to light.) It completed the full Milky
+into is the microwave background, which
+the eleventh revision had read as heat left over from the beat's beginning. (The energy is the same throughout: the heat becomes the normal fluid, which is built into light. The fourteenth found when, and named it at the Ocean's level. Once the Ocean's capacity is fully drawn and the fast expansion that follows the first builds ends, the rebuilds at each place return the Ocean's amount to $v$ and build the energy it held into light, one rebuild per rhythm.) It completed the full Milky
 Way analysis that the twelfth left open, and the eddy passed. The real Milky Way,
 built from its measured stars and gas, was fitted to its rotation curve and to
 the up-and-down motions of stars near the Sun, on the same data and in the same
@@ -1657,7 +1672,7 @@ published with this version, in the repository's clusters folder.
 
 \medskip
 \noindent
-\textbf{The sixteenth} is the one this version records. It asked what the
+\textbf{The sixteenth} asked what the
 plexus's own waves must be. The waves built at a place are the waves that
 arrive there, so each wave's energy is in proportion to its frequency: the only
 sea that looks the same to every traveler and at every place, and the one from
@@ -1671,6 +1686,20 @@ that the framework does not yet give is open. The plexus's own waves leave the
 list of what would kill the framework
 (Section~\ref{sec:plexuslaw}). The calculations
 are published with this version, in the repository's plexus folder.
+
+\medskip
+\noindent
+\textbf{The seventeenth} is the one this version records. It asked what was held
+until the fast expansion ended: light, or the energy for it. It was the energy.
+Light has no lowest energy, so it cannot be held, and any made while the Ocean
+expands fast thins away. The first build puts the beat's energy into the plexus, and
+whatever form it has there, the reclaiming takes it and hands it forward to the
+builds, which build more Ocean with it. When the capacity is fully drawn, what is
+backed up behind the dent becomes light, not all at once but as the Ocean's amount
+returns to its settled value. None of this needs pairs of matter and antimatter from
+the first build, which the account had kept from before the fourteenth found where
+the light comes from. What form the energy has in the plexus until then, and how it
+becomes light, are open (Section~\ref{sec:lawopen}). The revision also took the strength of gravity from the build. Since the ninth it had come from a count of the plexus's kinds of wave, and the sign in that count was the wrong way round. Gravity is the energy built at each place: the more is built, the less time is made there, and the more each rebuild leans toward it, so it can only attract. The dent is a fact of the Ocean, set for the beat; its size is taken, not derived. The reason there are no more than three families is the empty setting, not the count (Section~\ref{sec:plexuslaw}). The share of the capacity that energy uses is in proportion to the energy, because there is one kind of build, which fetches all energy at one rate. The strength of gravity leaves the list of what would kill the framework.
 
 \medskip
 \noindent
@@ -1695,22 +1724,6 @@ to hunt for them; each is open, and leaves this list once settled
 (Section~\ref{sec:killopen}). They are in the order they are being worked on,
 the likeliest to end the framework first and accounting for dependencies between
 items.
-
-\noindent
-\textbf{The strength of gravity.} Gravity is extraordinarily weak. Between two
-electrons the electric force is about $4 \times 10^{42}$ times stronger than
-their gravity; that ratio is measured, not assumed. If gravity is the medium's
-response, the medium must produce it. Counting the kinds of wave the plexus
-carries gives gravity's sign, attraction, provided the field that gives mass does
-not respond to the rulers' overall scale; if it does, as an ordinary field would,
-the count gives a gravity that repels. Its measured strength then places the
-Ocean's own scale, the cost of a dent, near the Planck energy
-(Section~\ref{sec:lawrules}). Its feebleness between two electrons then comes
-down to how far the electron's mass lies below that scale: the field that joins
-the two hands settles at about $6 \times 10^{-18}$ of the dent, and the electron
-reads it with a strength of about $3 \times 10^{-6}$. Neither number is yet
-derived; both are among the open items (Section~\ref{sec:lawopen}). The count
-is also only a first estimate.
 
 \noindent
 \textbf{The measured vacuum.} What looks like empty space has already been
@@ -1905,11 +1918,10 @@ an ordinary fluid, not a gas, and not yet built. It is not the normal part of a
 superfluid, flowing beside it: it exists only between beats, and the build builds
 the Ocean out of it. It is the same at every place.
 The build builds the Ocean out of it all at once, and with the first
-build, time and the new beat begin. The first build makes pairs from it and puts the beat's energy into the plexus (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[The first builds] The builds out of the normal fluid, all at once, with which a beat and its time begin. The first build at each place is supplied by the fluid alone; it makes pairs in enormous numbers and puts the beat's energy into the plexus (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[The first flow] The turning of the phase by the first builds at each place. It drives the dynamo, the dynamo keeps the plexus running, and from then on the plexus supplies every build (Appendix~\ref{sec:beatrebuild}). \item[The hot early beat] The stage after the fast expansion ends, when the light built then and the first matter, the transition plasma, carry sound together. It ends when the expansion has cooled the light to about $3000$~K and the light is set free; that light is the microwave background (Section~\ref{sec:withinbeat}). \item[The first stages of a beat] Between beats: the gas of light at the bottom, the turn, and the normal fluid. Then, in order: the first builds, with which the beat and its time begin; the first flow; the fast expansion; its end, when the light we measure and the matter beside it are built and settled Ocean becomes the build's default; and the hot early beat, when that light and the first matter carry sound together until the light is set free (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[Healing length] The shortest distance over which the Ocean's own amount
+build, time and the new beat begin. The first build puts the beat's energy into the plexus (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[The first builds] The builds out of the normal fluid, all at once, with which a beat and its time begin. The first build at each place is supplied by the fluid alone; it puts the beat's energy into the plexus (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[The first flow] The turning of the phase by the first builds at each place. It drives the dynamo, the dynamo keeps the plexus running, and from then on the plexus supplies every build (Appendix~\ref{sec:beatrebuild}). \item[The hot early beat] The stage after the fast expansion ends, when the light built then and the first matter, the transition plasma, carry sound together. It ends when the expansion has cooled the light to about $3000$~K and the light is set free; that light is the microwave background (Section~\ref{sec:withinbeat}). \item[The first stages of a beat] Between beats: the gas of light at the bottom, the turn, and the normal fluid. Then, in order: the first builds, with which the beat and its time begin; the first flow; the fast expansion; its end, when the light we measure and the matter beside it are built and settled Ocean becomes the build's default; and the hot early beat, when that light and the first matter carry sound together until the light is set free (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}). \item[Healing length] The shortest distance over which the Ocean's own amount
 can bend before it springs back: the width of a dent, near the Planck length,
-set by the cost of a dent. Not the size of any excitation, and not a grain of
-the Ocean's own part; the plexus's waves stop at it, the only grain there could
-be (Section~\ref{sec:plexuslaw}). Each kind of confined pattern has its own localization length, its
+set by the cost of a dent. Not the size of any excitation, and not a grain;
+the plexus's waves stop at it (Section~\ref{sec:plexuslaw}). Each kind of confined pattern has its own localization length, its
 reduced Compton length; the electron's is about 386~femtometers
 (Section~\ref{sec:threshold}).
 \item[Localized excitation] An excitation localized in the sense of
@@ -1937,12 +1949,7 @@ sector is the whole population of them. Never a second substance.
 only the Ocean's. It is positive at every place, on the conditions of
 Section~\ref{sec:lawrules} (Health), never destroyed, and handed
 forward from one moment to the next by the rebuild
-(Sections~\ref{sec:preservation} and~\ref{sec:buildreclaim}). Its forms: the
-plexus's running, its waves down to the dent's width, vast in all,
-which carries the rulers and clocks, does not gravitate and is not
-counted in the load, and on which the builds' loans draw
-(Section~\ref{sec:lawrules}); the flow's energy, kept up by the builds, on which
-nothing but the plexus draws; through the fast expansion that follows a beat's first builds, the energy the build keeps in the Ocean's amount $\rho$ held at the top of its potential, $\lambda v^{4}/4 = \varepsilon_{c}$ per volume (Equation~\eqref{eq:grip}), which counts in
+(Sections~\ref{sec:preservation} and~\ref{sec:buildreclaim}). Its forms: the plexus's running, its own waves down to the dent's width, vast in all, which carries the rulers and clocks, does not gravitate and is not counted in the load, since it is already in every build, the settled Ocean's included, and the load is what is built above it (Section~\ref{sec:lawrules}); the flow's energy, kept up by the builds, on which nothing but the plexus draws, through the dynamo; through the fast expansion that follows a beat's first builds, the energy the build keeps in the Ocean's amount $\rho$ held at the top of its potential, $\lambda v^{4}/4 = \varepsilon_{c}$ per volume (Equation~\eqref{eq:grip}), which counts in
 the share as the flow's energy does (Section~\ref{sec:beatbegins}); what is built, a pattern's energy gathered and
 circulating in place, which measurement reads as mass; the load, the energy to
 be rebuilt at a place, which slows the making of time there; the loan, what a
@@ -1977,8 +1984,14 @@ the standard model's value from the measured rate of the muon's decay, not
 derived (Section~\ref{sec:plexuslaw}).
 \item[Plexus] The Ocean-wide waves on which every pattern is built and which
 carry the re-made state. They are built and reclaimed at every place, and the
-dynamo's energy powers the plexus. Not a structure, and never local: the whole
-Ocean is one connected state of them.
+dynamo's energy powers the plexus. Not a structure, and never local: the whole Ocean is one connected state of them.
+\item[The plexus's own waves] The plexus's waves as they go on at every place,
+whether or not anything is built on them. The paper also calls them the plexus's
+\emph{running}, since the dynamo keeps the plexus running. They carry the rulers
+and clocks, and reach down to the dent's width and no finer. Light and matter are
+built above them and are load; the plexus's own waves are not
+(Section~\ref{sec:lawrules}). How much energy they hold is not derived
+(Section~\ref{sec:lawopen}).
 \item[Re-made state] What the Ocean rebuilds around a pattern along with it:
 its energy (which sets clocks), its motion (the tilt) and its pushes (the
 rulers' stretch and squeeze); ten numbers at each place.
@@ -2007,8 +2020,7 @@ against a finger over the end of a hose, and no kind of pattern is held. After
 it, it is the resonator: it tunes the dynamo, as a resonator sets the pitch of a
 steadily driven string, and the kinds of pattern it tunes can be held
 (Sections~\ref{sec:beatbegins} and~\ref{sec:lawrules}).
-\item[The Ocean's capacity] The rate at which the Ocean can draw energy to
-rebuild what is in it, $c_{0}^{4}/2G$; the same at every place within a beat
+\item[The Ocean's capacity] How fast the Ocean can draw energy to rebuild what is in it: $c_{0}^{4}/2G$ for each unit of distance crossed at the one speed, which is $c_{0}^{5}/2G$ for each unit of time; the same at every place within a beat
 (Section~\ref{sec:lawrules}).
 \item[The Ocean's grip] $\kappa(\phi)$, how strongly the Ocean's rulers and clocks
 respond to what is in them: at each place, the part of the Ocean's capacity not
@@ -2031,11 +2043,7 @@ about $67\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$ (Section~\ref{sec:withinbeat}).
 \item[Gravity] The uneven making of time: each place makes its own time, slower
 where there is more to rebuild, and each rebuild leans toward the slower side,
 which is falling (Section~\ref{sec:timemade}). Seen from afar it is the
-variation of the carrying speed (Section~\ref{sec:onespeed}). Its strength is
-set by how many kinds of wave the plexus carries and by the cost of a dent,
-$1/G \simeq -\,\mathrm{str}[k_{1}]\,E_{\mathrm{d}}^{2}/2\pi$
-(Equation~\eqref{eq:inducedG}), and from it follows the Ocean's capacity for
-rebuilding, $c_{0}^{4}/2G$. Nothing reaches across: each pattern reads only the state
+variation of the carrying speed (Section~\ref{sec:onespeed}). Its strength is set by the Ocean's capacity for rebuilding, $c_{0}^{4}/2G$, which the measured $G$ reads (Equation~\eqref{eq:inducedG}). Nothing reaches across: each pattern reads only the state
 at its own place (Section~\ref{sec:buildstate}).
 \item[Load] The energy to be rebuilt at a place, read as the share of the Ocean's
 capacity in use. Where the load is greater, less time is made; travel is turned
@@ -2209,9 +2217,7 @@ and of the phase rate $\mu$ defined below, and so is $\xi(\phi)$ where it is the
 healing length, the width of a dent. The lowest energy of each kind of pattern,
 and with it the kind's localization length (Equation~\eqref{eq:healing}), is set
 by the plexus: by the field the dynamo sustains to give mass, one of the kinds of
-wave the plexus carries (Section~\ref{sec:lawrules}). $\kappa(\phi)$ is set by
-both: by how many kinds of wave the plexus carries and by the cost of a dent,
-which belongs to $\rho$ (Equation~\eqref{eq:inducedG}). The quartic potential of
+wave the plexus carries (Section~\ref{sec:lawrules}). $\kappa(\phi)$ is set by the Ocean's capacity, which the measured $G$ reads (Equation~\eqref{eq:inducedG}), and by how much of it is already drawn at the width of a dent, which belongs to $\rho$ (Equation~\eqref{eq:grip}). The quartic potential of
 Section~\ref{sec:defocusing} is a potential for $\rho$, and the beat transitions
 of the Heartbeat are transitions of $\rho$. The shift symmetry forbids any dependence on the value of $\theta$
 itself, so the phase has no potential and no gap, and the mass-gap entry of
@@ -2538,8 +2544,7 @@ settled Ocean in the region grows with its volume. Once the drive per volume
 falls below the settled Ocean's need, the energy in the plexus falls short, and
 with it the settled Ocean's own, so $w$ rises above $-1$, further as the volume
 goes on growing, until nothing gathered is left and the drive runs out
-(Section~\ref{sec:collapse}). The dent tunes the dynamo, so $G$ and the
-electron's mass, which the tuning sets, do not change with it. Nothing carries
+(Section~\ref{sec:collapse}). The dent tunes the dynamo, so the electron's mass, which the tuning sets, does not change with it. Nor does $G$, which reads the Ocean's capacity, the same at every place within a beat (Section~\ref{sec:consequences}). Nothing carries
 $w$ below $-1$: the build builds settled Ocean and no more, so nothing fills it beyond what the build keeps, and with its amount held at $v$ the settled Ocean has none
 of the extra freedoms the survey's authors name for a crossing \cite{desi2025}.
 If the crossing is confirmed, the framework as written is wrong
@@ -2696,8 +2701,7 @@ fluid, the same at every place. The build cannot build out of the gas of light;
 it builds out of the normal fluid. It is attached to its reclaiming throughout,
 needs no trigger, and is left-handed as it always was. It builds the Ocean out
 of the normal fluid all at once. With the first build time is made again:
-the new beat's first moment. The first build makes pairs in enormous numbers and
-puts the beat's energy into the plexus; the builds that follow use it to build more Ocean, its amount $\rho$ held at the top of its potential, where each volume holds $\lambda v^{4}/4 = \varepsilon_{c}$ (Equation~\eqref{eq:grip}), through the fast expansion that follows, and when that expansion ends the energy is built into
+the new beat's first moment. The first build puts the beat's energy into the plexus; the builds that follow use it to build more Ocean, its amount $\rho$ held at the top of its potential, where each volume holds $\lambda v^{4}/4 = \varepsilon_{c}$ (Equation~\eqref{eq:grip}), through the fast expansion that follows, and when that expansion ends the energy is built into
 light, the microwave background, and settled Ocean becomes the build's default, its amount at $v$ (Section~\ref{sec:beatbegins}, Appendix~\ref{sec:beatrebuild}).
 
 The nearest established precedent is the cyclic model of Steinhardt and Turok
@@ -2759,13 +2763,14 @@ which of these the Ocean gives.
 
 \paragraph{The first build.} \textbf{[Candidate]} The first build at each place
 is supplied by the normal fluid alone (Appendix~\ref{sec:beatrebuild}, step~7).
-From energy alone it makes pairs in enormous numbers, and the plexus they are
-built on emerges with it: the first build puts the beat's energy into the
+From energy alone it builds the Ocean, and the plexus emerges with it: the first build puts the beat's energy into the
 plexus, since there is nowhere else for the build to put it. The builds that follow use that energy to build more Ocean, its amount held at the top of its potential: the quartic potential of Section~\ref{sec:defocusing}, $\lambda(\rho^{2} - v^{2})^{2}/4$, is least at the settled value $v$ and greatest where the amount is least, and there each volume holds $\lambda v^{4}/4$. Held at the top, the amount is a small fraction of $v$, not zero, so the phase keeps its value and turns; the energy of each volume held there falls short of $\lambda v^{4}/4$ only by twice the square of that fraction. The part of the Ocean held at the top grows until the capacity is fully drawn. The
 same energy moves from the plexus into the Ocean's amount, so the share never
-passes one. The light of the first pairs is not built into the new Ocean, so it
-thins as the Ocean grows, by more than ninety powers of ten before the fast
-expansion ends; the light we measure is built later.
+passes one. Whatever form that energy has in the plexus, the
+reclaiming takes it and hands it forward to the builds
+(Section~\ref{sec:buildreclaim}). What form it has through the fast expansion is
+not known, except that no kind of pattern, the electron's included, can yet be
+held. The light we measure is built when the fast expansion ends.
 
 \paragraph{The rule of the build.} \textbf{[Candidate]} From the first builds until the fast expansion ends, the dent meets the flow as a valve, not yet as the resonator that tunes the
 dynamo (Section~\ref{sec:lawrules}): the energy is near the limit, the flow
@@ -2811,7 +2816,7 @@ grip's bar on dent-wide waves does not reach it (Section~\ref{sec:lawrules}).
 n_{s} - 1 = \frac{d\ln H^{2}}{dN} = -\frac{2}{N_{\mathrm{end}} - N} ,
 \end{equation*}
 set only by how many factors of $e$ are left before the end. The size at which
-the measured spectrum is read, $0.05$ per megaparsec, was one dent wide $62.8$ factors of $e$ before the light, with the light starting at the limit's temperature, about $5.5 \times 10^{27}$~eV, shared among the kinds of wave of Section~\ref{sec:family}, and its heat kept since, as in the standard account's thermal history. About two of those factors of $e$ pass after the fast expansion ends, while the amount returns to $v$ (below), so that size was laid down $60.8$ factors of $e$ before the end, and
+the measured spectrum is read, $0.05$ per megaparsec, was one dent wide $62.8$ factors of $e$ before the light, with the light starting at the limit's temperature, about $5.5 \times 10^{27}$~eV, shared among the kinds of wave of Section~\ref{sec:family}, and its heat kept since, as in the standard account's thermal history. That counts the light as if it were all made at once. It is not: half of it is made only once the Ocean has grown by about three more factors of $e$, as the amount returns to $v$ (below), and it starts cooler for that. Together these take about two factors of $e$ off the count, so that size was laid down $60.8$ factors of $e$ before the end, and
 \begin{equation*}
 n_{s} = 1 - \frac{2}{60.8} = 0.967 ,
 \end{equation*}
@@ -2824,14 +2829,14 @@ lie within about half a standard deviation of both. No number in the
 calculation is chosen for the slope. Three readings enter it, and none moves the
 slope by more than $0.001$: the size taken as one over its wavenumber (taken as a
 whole wavelength, the slope is $0.968$), the light's heat shared among the kinds
-of wave of Section~\ref{sec:family}, and about two factors of $e$ after the end.
+of wave of Section~\ref{sec:family}, and about two factors of $e$ off the count because the light is not made all at once.
 
 The size takes one number, the press's strength. The strength the spectrum reads, $2.1 \times 10^{-9}$, needs $\Gamma$ of about $3 \times 10^{-8}$, and nothing in the
 framework yet gives a number near it (Section~\ref{sec:lawopen}). The slope itself needs $\Gamma$ far below one: from a share of one half the fast expansion lasts $\pi/2\Gamma$ factors of $e$, and the sixty the slope needs require $\Gamma$ below about $0.025$.
 
 \paragraph{The end of the fast expansion.} \textbf{[Candidate]} When the
 capacity is fully drawn, the valve becomes the resonator. The build no longer
-holds the amount at the top: it returns to $v$ at the dent's own pace, and the energy it held is built into light at one rebuild per rhythm (Section~\ref{sec:earthrebuild}, step~4). From energy alone the build makes patterns only as pairs, which meet and return to light (Section~\ref{sec:antimatter}). From then on settled Ocean is the build's default, its amount at $v$ and its phase turning, and the flow's energy is the beat's (Section~\ref{sec:lawrules}). What is built otherwise, light, matter and departures, is handed forward and stays. The dent tunes the dynamo, and the
+holds the amount at the top: it returns to $v$ at the dent's own pace, and the energy it held is built into light at one rebuild per rhythm (Section~\ref{sec:earthrebuild}, step~4). What is backed up behind the dent at that moment becomes light as the amount returns to $v$: the energy in the Ocean's amount at the top, and whatever excess remains in the plexus. \textbf{[Candidate]} What was held until then was the energy, not light. Nothing forbids light during the fast expansion, but light has no lowest energy, so it cannot be held (Section~\ref{sec:kindsheld}), and any made then thins as the Ocean grows: of light made one factor of $e$ before the end, about two parts in a hundred are left at the end. From then on settled Ocean is the build's default, its amount at $v$ and its phase turning, and the flow's energy is the beat's (Section~\ref{sec:lawrules}). What is built otherwise, light, matter and departures, is handed forward and stays. The dent tunes the dynamo, and the
 kinds of pattern it tunes, the electron's among them, can be held: the end of the fast expansion mirrors the end of the beat, where the dynamo can no longer hold them
 (Section~\ref{sec:consequences}). The light built then is the microwave
 background's light. The matter beside the light, about six matter patterns per ten billion of light, is made there too; what leaves more builds than reclaimings then, and by
@@ -3321,8 +3326,7 @@ structure behind the crowd, sets the lean there. Counting the stars, the hot gas
 and each galaxy's own eddy in its room, the part of the place nearer to its galaxy
 than to any other member, the galaxies' own eddies give the measured bending of
 light across its $14$ measured radii with $a$ of $1.5$ to
-$1.8 \times 10^{-12}\,\mathrm{m\,s^{-2}}$. Then $g_{\dagger}/a$ is about $70$ to
-$80$, and their own eddies carry about $9 \times 10^{14}$ solar masses. One eddy
+$1.8 \times 10^{-12}\,\mathrm{m\,s^{-2}}$. Then $g_{\dagger}/a$ is about $67$ to $80$, and their own eddies carry about $9 \times 10^{14}$ solar masses. One eddy
 round them all would turn at about $660\,\mathrm{km\,s^{-1}}$ and hold about
 $2 \times 10^{14}$ within $2\,\mathrm{Mpc}$: a fifth to a third of what is
 measured, whatever the lean. The same lean meets three other measurements. Round
@@ -3331,8 +3335,7 @@ $1\,\mathrm{Mpc}$, and excludes an end where the turning has fallen to more than
 about $2 \times 10^{-12}\,\mathrm{m\,s^{-2}}$ \cite{mistele2024}, in the source's
 reading, which chooses lenses with no large neighbor and takes distances from an
 expansion rate of $73\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. It places the Milky Way's
-eddy as the escape speed asks (above). And summed over all galaxies, eddies that
-each carry $70$ to $80$ times their galaxy's stars and gas carry $5.1$ to $6.1$
+eddy as the escape speed asks (above). And summed over all galaxies, eddies that each carry $67$ to $80$ times their galaxy's stars and gas carry $5.1$ to $6.1$
 times all ordinary matter, since the stars, their remnants and the cold gas in
 galaxies are about $7.7$ percent of it \cite{fukugita2004}, against the $5.3$ the
 measured distances and peaks read for all departures (Section~\ref{sec:withinbeat});
@@ -3496,6 +3499,7 @@ the electron's kind it is $386$~femtometers. It is a threshold, not a
 granularity and not a size (Section~\ref{sec:sec7open}, item~\ref{open:size}).
 
 \subsection{The localization criterion}
+\label{sec:kindsheld}
 
 The partition is by kind of wave. A kind with a gap can be held in place: its
 patterns are confined, localized excitations, and contribute to $\Tmat$. A kind
@@ -3547,8 +3551,7 @@ of a dent in the Ocean, the electron would be ``the lightest pattern the Ocean
 can hold'', and everything lighter, neutrinos included, would be necessarily
 coherent. Three things rule that out. Neutrinos have
 mass, measured from their oscillations, so they are confined patterns of kinds
-with small gaps, lighter than the electron. The strength of gravity puts the
-dent near the Planck energy (Equation~\eqref{eq:inducedG}). And the electron's
+with small gaps, lighter than the electron. The measured slope of the density differences excludes so small a dent: it would come out near $0.94$, where about $0.97$ is measured (Section~\ref{sec:beatbegins}). And the electron's
 mass is a property of the dynamo's field strength, not of the Ocean's grip. The
 $0.511\,\mathrm{MeV}$ is a readout of the present beat, not an input.
 
@@ -3582,9 +3585,7 @@ pattern fails to scale exactly.
 
 \smallskip
 \noindent
-\textbf{So is the strength of gravity.} $G$ is set by the plexus's waves and the
-dent (Equation~\eqref{eq:inducedG}), both of the tuning, and so is the Planck
-length assembled from it, so the ratio $\alpha_{G}$ of~\eqref{eq:alphaG} is
+\textbf{So is the strength of gravity.} $G$ is how the Ocean's capacity is read (Equation~\eqref{eq:inducedG}), and the capacity is the same at every place within a beat (Section~\ref{sec:buildstate}), and so is the Planck length assembled from it, so the ratio $\alpha_{G}$ of~\eqref{eq:alphaG} is
 fixed for the beat as well (Section~\ref{sec:sec7open}, item~\ref{open:hierarchy}). Lunar laser
 ranging over fifty years finds $\dot{G}/G = (-5.0 \pm 9.6) \times 10^{-15}$ per
 year \cite{biskupek2021}; if that rate has been steady, $G$ has changed by less
@@ -3947,10 +3948,7 @@ the theory fails. The Ocean's resistance to compression ($\lambda > 0$,
 Section~\ref{sec:defocusing}) cannot turn the inward flow around once it is
 inside the point of no return; a loosening of the Ocean's grip under extreme
 compression can (Section~\ref{sec:edge}), stopping the fall short of a point and
-turning it around $28$ seconds after the crossing, on the clock of a traveler falling in from rest far away, for Sagittarius~A*. \textbf{[Open]} The return must be slow enough, seen from afar,
-to fit everything observed of black holes. How slow depends on what the Ocean
-is made of; with steps of a dent's width it is slow enough, but how the flow
-crosses back is not yet derived. Separately, each kind's lowest energy is set by the
+turning it around $28$ seconds after the crossing, on the clock of a traveler falling in from rest far away, for Sagittarius~A*. What flows through is the state. It leaves with the black hole's energy at the edge, as Hawking radiation (Section~\ref{sec:blackholes}), slowly enough to fit everything observed of black holes. \textbf{[Open]} How what leaves at the edge carries the state that has passed through the core is not yet derived. Separately, each kind's lowest energy is set by the
 dynamo's field where the pattern is (Section~\ref{sec:threshold}): if the
 core's state weakens that field, the traveler's confined patterns are no longer
 held there and dissolve into coherent waves rather than being crushed. Whether
@@ -3972,11 +3970,7 @@ The black hole's own rebuild is followed in Appendix~\ref{sec:holerebuild}.
 patterns are scrambled until nothing distinguishes them from the black hole.
 The carried quantities, energy, momentum and charge, add to its mass, net
 rotation and charge. The state is preserved (Section~\ref{sec:preservation})
-and returns to the Ocean. \textbf{[Open]} By which route: as Hawking radiation,
-over about $10^{87}$ years for Sagittarius~A*; through the flow-through of the
-core, of order $10^{39}$ years or longer seen from afar if the return is a random
-walk (Section~\ref{sec:edge}), long before Hawking radiation would finish; or at
-a beat transition, if one comes sooner
+and returns to the Ocean as Hawking radiation, over about $10^{87}$ years for Sagittarius~A*, or at a beat transition, if one comes sooner
 (Section~\ref{sec:acrossbeats}). Within half a minute of the crossing (at most
 about a minute, letting go at the horizon) the traveler is gone as a pattern; in principle the traveler is never gone as a state.
 
@@ -4227,9 +4221,6 @@ if not in form:
 substances;
 
 \item the appearance of a coherence length in the galactic regime;
-\item the strength of gravity as the stiffness of a sea of vacuum waves against
-bending, set by how many kinds of wave there are and by their shortest
-wavelength (Sakharov's induced gravity, as given in \cite{visser2002});
 \item the reading of antimatter as a pattern whose own time runs counter to
 ours (Stueckelberg's, as used in \cite{boyle2018});
 \item the fixing of charges in thirds by balance conditions on each family.
@@ -4313,9 +4304,7 @@ matter; this framework has neither.
 everything built taken away and the energy returned, giving the next beat a
 low-disorder start; General Relativity's recollapse keeps its disorder
 (Section~\ref{sec:collapse}).
-\item \emph{Fifteen built per family.} The empty setting is not built, which
-keeps the sign that makes induced gravity attract (Equation~\eqref{eq:inducedG})
-and requires neutrinoless double-beta decay (Sections~\ref{sec:family}
+\item \emph{Fifteen built per family.} The empty setting is not built, which allows at most three families (Section~\ref{sec:plexuslaw}) and requires neutrinoless double-beta decay (Sections~\ref{sec:family}
 and~\ref{sec:predict}). The prediction of that decay is shared with other
 work \cite{boyle2018}; the reason for it is not.
 \item \emph{The partition.} The division of the plexus's waves by kind
@@ -4454,8 +4443,7 @@ medium is counted twice; Section~\ref{sec:split} states the split and why the
 minimal law alone cannot carry it. Section~\ref{sec:rebuild} states the law
 that does: the re-made state carries the split, so that only patterns are
 sources; the first-order law for clocks, rulers and tilt follows from one speed
-and preservation; and beyond first order the plexus's resistance to bending has
-Einstein's form. What remains to be derived is in Section~\ref{sec:lawopen}.
+and preservation; and beyond first order the plexus's frame law has Einstein's form. What remains to be derived is in Section~\ref{sec:lawopen}.
 
 % =========================================================================
 \section{One Speed and the Split}
@@ -5166,8 +5154,7 @@ no return it cannot reverse. The Ocean's resistance to compression ($\lambda >
 0$, Section~\ref{sec:defocusing}) is not enough.
 \item \textbf{The Ocean's grip can.} Equation~\eqref{eq:field} carries
 $\kappa(\phi)$, how strongly the Ocean's rulers and clocks respond to what is in
-them. That response is a draw on the Ocean's capacity, the rate $c_{0}^{4}/2G$
-at which it can draw energy to rebuild (Section~\ref{sec:lawrules}), and what is
+them. That response is a draw on the Ocean's capacity, the $c_{0}^{4}/2G$ it can draw to rebuild for each unit of distance crossed at the one speed (Section~\ref{sec:lawrules}), and what is
 already drawn cannot respond again: the grip at a place is the part of the
 capacity there not already drawn. It is read at the finest scale the Ocean has,
 the width of a dent, $\xi = \hbar c_{0}/E_{\mathrm{dent}}$, which is also the
@@ -5179,9 +5166,7 @@ $\varepsilon$, and
 \label{eq:grip}
 \end{equation}
 with $\varepsilon/\varepsilon_{c}$ the share. The load counts, and so does the
-energy each place's build keeps: the energy of the Ocean's flow, and through the fast expansion that follows a beat's first builds the Ocean's amount held at the top (Section~\ref{sec:beatbegins}). The plexus's running does not count (Sections~\ref{sec:sides} and~\ref{sec:lawrules}). At a share of one the capacity at
-a place is fully drawn,
-what is in it does not slow the clocks there, and a collapsing region stops
+energy each place's build keeps: the energy of the Ocean's flow, and through the fast expansion that follows a beat's first builds the Ocean's amount held at the top (Section~\ref{sec:beatbegins}). The plexus's running does not count (Sections~\ref{sec:sides} and~\ref{sec:lawrules}). The share read here is not the one that reaches one at a point of no return. That one is a whole mass's, read at its distance, and it is about time: seen from afar no time is made there, and nothing turns. This one is a dent-wide region's, and it is about the capacity. At a share of one the capacity at a place is fully drawn, what is in it does not slow the clocks there, and a collapsing region stops
 and turns: $H^{2} = (8\pi G/3c_{0}^{2})\,\varepsilon\,(1 - \varepsilon/\varepsilon_{c})$,
 with $dH/dt = -4\pi G(\varepsilon + p)(1 - 2\varepsilon/\varepsilon_{c})/c_{0}^{2}$,
 which keeps the sign of the item above until $\varepsilon_{c}/2$ and then
@@ -5210,25 +5195,13 @@ shows they must \cite{archibald2018}.
 \end{itemize}
 
 \paragraph{The return, seen from afar.} On a falling clock the turnaround is
-quick; for an outside observer the delay is set by the region just outside the
-point of no return, through which the reversed flow must come back. How the
-flow crosses that region is a property of what the Ocean is made of. Written as
-a function of the step $\ell$ by which it crosses, the delay is
-$\tau \sim (GM/c_{0}^{2})^{q+1}/(c_{0}\,\ell^{q})$, with $q = 1$ if the crossing is a random
-walk and $q = 2$ if it is slower; both forms are borrowed scalings,
-to be derived. The $q = 1$ form is a random walk across the black hole's size in
-steps of $\ell$, the same rule that keeps light made in the Sun's core inside
-the Sun for tens of thousands of years or more; what comes out is not what went
-in, as gamma rays made in the core leave the surface as sunlight. Black holes of
-a few solar masses are seen merging after billions of years; taking five solar
-masses and ten billion years, with $q = 1$ the step must be $\ell \lesssim 6 \times 10^{-19}$~m, close to the scale, about
-$10^{-18}$~m, down to which the electron shows no size. With the step the width
-of a dent, both forms pass by far: with $q = 1$ the return takes about
-$10^{27}$ years for five solar masses and about $10^{39}$ years for
-Sagittarius~A*, longer still with $q = 2$. Every known black hole returns what it holds far in
-the future, consistent with none having been seen to do so. The release, if a
-random walk, would leak out gradually and thermalized, like starlight, rather
-than as a single burst.
+quick. Outward travel is cut off at the point of no return, so nothing travels
+back out of the core. What passes through the core is the state, and it leaves
+with the black hole's energy at the edge, as Hawking radiation
+(Section~\ref{sec:blackholes}): over about $10^{67}$ years for one solar mass and
+longer for any larger, while black holes of a few solar masses are seen merging
+after billions of years. How what leaves at the edge carries the state that has
+passed through the core is not yet derived.
 
 \subsection{What the Ocean must be made of}
 \label{sec:substrate}
@@ -5255,16 +5228,12 @@ angle around it, which each unit's direction of time-making and hand supply
 (Section~\ref{sec:sec7open}, item~\ref{open:size}). Frame dragging adds nothing further: it
 is carried by the re-made tilt (Section~\ref{sec:framedrag}).
 
-Black holes add two numbers (Section~\ref{sec:edge}). The grip turns collapse
+Black holes add one number (Section~\ref{sec:edge}). The grip turns collapse
 around only where a dent-width region is filled to its capacity, near the Planck
 density (Equation~\eqref{eq:grip}), far beyond any known object; the triple
 pulsar PSR~J0337+1715, whose neutron star falls as its white dwarf does, needs
 only that it lie above about $2$ to $4 \times 10^{23}\,\mathrm{kg\,m^{-3}}$,
-depending on the density taken for the neutron star's core. And if
-the return near a point of no return is a quick random walk, the substrate must
-redirect flow at spacings of about $6 \times 10^{-19}$~m or less, which steps of a
-dent's width meet. Its account
-will fix how long a black hole takes to return what it holds.
+depending on the density taken for the neutron star's core. 
 
 % =========================================================================
 \section{The Rebuild and the Law}
@@ -5304,9 +5273,7 @@ surely as the Earth: every unit of it carries the build's forward direction and
 left hand, its re-made state is re-made at every place, and the plexus is built
 and reclaimed at every moment (Section~\ref{sec:lawrules}). Three things differ.
 A pattern carries more than a place does: its kind, its version, its extent
-and its pairing, and its build holds a loan (Section~\ref{sec:buildstate}). A pattern's build is
-supplied from the Ocean around it, as the build's loan; the settled Ocean's build needs
-no more than it carries. Both are supplied from the plexus, not directly but by
+and its pairing, and its build holds a loan (Section~\ref{sec:buildstate}). A pattern's build is supplied by its own reclaiming, and what more it needs is borrowed from the Ocean next to it, as the build's loan; the settled Ocean's build needs no more than it carries. Both are supplied from the plexus, not directly but by
 recycling: the energy of the built plexus is reclaimed, and that energy does the
 building. The dynamo keeps the plexus running and the flow runs the dynamo;
 nothing but the plexus draws on the flow's energy;
@@ -5449,9 +5416,8 @@ antimatter partner are the same pattern, built and reclaimed. Rotation acts on
 the three arrows' directions in space, not on whether time is being made or
 unmade, so no rotation turns matter into antimatter, as observation requires.
 No second internal phase is needed for this.
-\item \emph{What it must reproduce.} At the first build this happened in
-enormous numbers (Appendix~\ref{sec:beatrebuild}). The light we measure, the
-microwave background, was built later, when the fast expansion that followed the first builds ended (Section~\ref{sec:beatbegins}), and so was the matter made beside it:
+\item \emph{What it must reproduce.} The light we measure, the
+microwave background, was built when the fast expansion that followed the first builds ended (Section~\ref{sec:beatbegins}), and so was the matter made beside it:
 about six matter patterns per ten billion of light. The baryon-to-photon ratio is
 $(6.104 \pm 0.058) \times 10^{-10}$ from the standard account's fit to the
 microwave background and
@@ -5559,9 +5525,9 @@ every pattern of matter is built on its half-angle waves
 
 The Ocean is best described as a new superfluid. Nothing moving through it
 feels friction. Its phase is connected across the whole Ocean, and it has a
-direction and a hand at every place. It has no container and no outside; its
-own part has no grain, and the plexus's waves stop at the dent's width, a grain
-that nothing moving through it can feel (Section~\ref{sec:plexuslaw}). Its flow conducts: currents
+direction and a hand at every place. It has no container and no outside; it
+has no grain, and the stop of the plexus's waves at the dent's width is nothing that
+anything moving through it can feel (Section~\ref{sec:plexuslaw}). Its flow conducts: currents
 in the flow drive the dynamo that powers the plexus, and read the plexus. As in the fluid theory of dynamos, a
 dynamo needs some leakage in order to run, and here the leakage is not friction. It is the plexus's own reclaiming,
 which the flow must keep supplying. Nothing is dissipated, so nothing moving
@@ -5613,8 +5579,7 @@ reclaiming \\
 \end{minipage}
 \end{table}
 The share's form is a reading of General Relativity's clock rate outside a
-resting mass, with capacity $c_{0}^{4}/2G$; what in the Ocean sets the
-capacity is the strength of gravity, below. The outward spreading of the record
+resting mass, with capacity $c_{0}^{4}/2G$; the measured strength of gravity is how the capacity is read (below). The outward spreading of the record
 is measured: the binary pulsar's orbit decays at $0.9983 \pm 0.0016$ of the
 rate outward spreading gives \cite{weisberg2016}, where inward spreading would reverse its sign.
 
@@ -5681,43 +5646,34 @@ of the plexus. One requirement follows: the
 settled Ocean must carry no charge under the plexus, since a medium that did would
 give light a mass, as a superconductor does.
 
-\paragraph{The strength of gravity.} If the plexus is a sea of waves, its
-resistance to being bent has Einstein's form, and its strength is set by how
-many kinds of wave it carries and by their shortest wavelength
-\cite{visser2002}:
+\paragraph{The strength of gravity.} Gravity is the build's. The energy of a build is
+fetched from the plexus at the one speed, and the fetching takes the place of making
+time, so a place where more energy is built makes less time, and each rebuild near it
+leans toward it (Section~\ref{sec:timemade}). Energy built is positive, so gravity only ever attracts.
+How much less time is made is set by the Ocean's capacity. Energy $E$ built at a
+distance $r$ uses a share of it, and the share turns travel:
 \begin{equation}
-\frac{1}{G} \;\simeq\; -\frac{1}{2\pi}\,\mathrm{str}[k_{1}]\, E_{\mathrm{d}}^{2},
+\mathrm{share} \;=\; \frac{E}{\left(c_{0}^{4}/2G\right) r}, \qquad
+\ddot{\mathbf{x}} \;=\; \frac{c_{0}^{2}}{2}\,\nabla\,\mathrm{share},
 \label{eq:inducedG}
 \end{equation}
-where $E_{\mathrm{d}}$ is the shortest-wave cutoff, here the cost of a dent (with $\hbar = c_{0} = 1$), and
-$\mathrm{str}[k_{1}]$ counts each kind of wave with a weight fixed by its type
-(boson-like kinds with one sign, fermion-like kinds with the other). Gravity
-attracts only if $\mathrm{str}[k_{1}] < 0$. Counting the kinds the rebuild
-builds (Section~\ref{sec:family}), the twelve force carriers and the field the
-dynamo sustains to give mass, and taking that field not to respond to the
-overall scale of the rulers, gives $\mathrm{str}[k_{1}] = -\tfrac{1}{2}$\footnote{Weights
-$k_{1}$ summed over each kind's states, as tabulated in \cite{visser2002}: a
-massless carrier $-\tfrac{2}{3}$, a left-handed (Weyl) build $-\tfrac{1}{6}$, a
-scalar not responding to the rulers' scale $0$; fermion-like kinds enter
-$\mathrm{str}$ with the opposite sign. Twelve carriers give $-8$; three families
-of fifteen builds give $+\tfrac{15}{2}$; the four states of the field that gives
-mass give $0$. With sixteen builds per family the total is $0$. If the field
-that gives mass did respond to that scale, as an ordinary field would, each of
-its four states would weigh $+\tfrac{1}{6}$; the total would be $+\tfrac{1}{6}$,
-and gravity would repel (Section~\ref{sec:killopen}). Other
-conventions (per state, or with gauge-fixing modes counted separately) rescale
-the weights and the cutoff together, so the sign is what the comparison
-tests.}: gravity
-attracts, and the dent lies at about $3.5$ times the Planck energy, about
-$4 \times 10^{28}\,\mathrm{eV}$ (a one-loop estimate; factors of order one depend
-on how the cutoff is taken). The Ocean's own vast energy does not gravitate,
-because nothing is outside it to press on it. The dent is the resonator, and
-the Planck scale is the dent seen through gravity, not a second scale. The
-plexus's waves reach down to the dent's width and no finer. The waves counted
-here are the plexus's own running, which carries the rulers and
-clocks; they are not load and are not counted in the share
-(Section~\ref{sec:sides}). The load is built above them, and a region a
-dent's width in radius holds load only up to its capacity, about a
+and the measured $G$ is how the capacity is read. That energy is built at its own place and nowhere else. Elsewhere, a build reads the share from the record, which has spread there at the one speed (Section~\ref{sec:earthrebuild}). The share is one time over another: the time to fetch $E$ at the rate $c_{0}^{5}/2G$, over the time the one speed takes to cross $r$. It is in proportion to the energy because there is one kind of build (Section~\ref{sec:buildreclaim}), which fetches all energy at one rate, and nothing is counted twice. Where energy is spread out, each part of it counts at its own distance and, to first order, the shares add, as the tilts do (Section~\ref{sec:framedrag}). What lies all round farther out then adds the same at every place within, and leans nowhere; only the energy within a distance leans there. An even ball of patterns falling together shows that nothing else would do. No place inside it is special, and it stays even only if the lean goes as the energy within each distance. Beyond first order the lean has the
+form the frame law gives it, which is Einstein's (Section~\ref{sec:plexuslaw}). An Ocean that is the same at every
+place leans nowhere; there the share that the energy within a distance uses at that distance gives the rate at which it flows apart
+(Section~\ref{sec:edge}), and flow is not limited by the one speed. The plexus's waves
+are not a second source of gravity: the energy a build uses is the plexus's, and
+nothing is counted twice (Section~\ref{sec:sides}). The Ocean's own vast energy does not gravitate,
+because nothing is outside it to press on it.
+
+The build, the reclaiming and the dent are facts of the Ocean. The build and the
+reclaiming are the same in every beat; the dent is set for the beat
+(Appendix~\ref{sec:beatrebuild}, step~10). The dent is the resonator. Its size is not derived, and
+nothing measured reads it closely. The strength of gravity sets the Ocean's settled amount
+near the Planck energy (Section~\ref{sec:beatbegins}), and the dent is $\sqrt{\lambda}$ times that
+amount. It is taken here at about $3.5$ times the Planck energy, about
+$4 \times 10^{28}\,\mathrm{eV}$; one ten times larger or smaller would move the slope of
+Section~\ref{sec:beatbegins} by less than $0.001$. The plexus's waves reach down to the dent's width
+and no finer. They are the plexus's own waves, its running, and they carry the rulers and clocks. They are already in every build, the settled Ocean's included, and the load is what is built above them, so they are not counted in the share (Section~\ref{sec:sides}). The flow's energy is counted. It is the Ocean's own, settled or not, and it reaches the plexus only through the dynamo, so counting it counts nothing twice. A region a dent's width in radius holds load only up to its capacity, about a
 twenty-fifth of one dent's energy (Equation~\eqref{eq:grip}): no wave as short
 as a dent is ever built into the load, because the grip lets go first. A build's loan is a draw on the Ocean's energy at this scale, not on the energy
 of its flow: the loans held by the Earth's builds, together the Earth's
@@ -5729,25 +5685,21 @@ energy of the flow there.
 the amount's ripple runs below $c_{s}$, and the phase has no wave of its own. In the settled Ocean the supply cancels the bare
 current and $L_{,X}$ vanishes, so the conditions $L_{,X} > 0$ and $\Kk > 0$,
 which belong to a phase that carries a wave, do not arise; the ripple's gap,
-the dent $\sqrt{\lambda}\,v$, is real for $\lambda > 0$, and the strength of
-gravity places it near the Planck energy (Equation~\eqref{eq:inducedG}), so about the present state $\lambda > 0$. Through the fast expansion that follows a beat's first builds the amount is held at the top of its potential (Section~\ref{sec:beatbegins}), where the potential alone would give its ripple an imaginary gap; it stays there because the build re-makes each place the same as the Ocean it comes from, and whether that holds the ripple is open with the rule's place in the law (Section~\ref{sec:lawopen}). Where the settled Ocean's fall lines meet, at a mass's center or between masses, the phase keeps
+the dent $\sqrt{\lambda}\,v$, is real for $\lambda > 0$, and it is taken near the Planck energy (above), so about the present state $\lambda > 0$. Through the fast expansion that follows a beat's first builds the amount is held at the top of its potential (Section~\ref{sec:beatbegins}), where the potential alone would give its ripple an imaginary gap; it stays there because the build re-makes each place the same as the Ocean it comes from, and whether that holds the ripple is open with the rule's place in the law (Section~\ref{sec:lawopen}). Where the settled Ocean's fall lines meet, at a mass's center or between masses, the phase keeps
 one value, since each place makes its own and the fall carries nothing in.
 Inside a mass, where they meet, the builds there hold their loans, and holding
 them resists. What departures do where the lines meet is open
 (Section~\ref{sec:lawopen}). The re-made state's first-order law has
 exactly two waves; any change to it adds four more, which binary pulsars
-rule out. Beyond first order the law inherits Einstein's form, provided the
-plexus's grain picks out no frame, which the cosmic-ray bounds already require
-(Section~\ref{sec:nogo}). The plexus's own waves carry energy in
+rule out. Beyond first order the law inherits Einstein's form, since
+the plexus's waves pick out no frame in all a pattern can take in (Section~\ref{sec:plexuslaw}). The plexus's own waves carry energy in
 proportion to their frequency, the only sea that lets nothing feel drag, because
 of how they are built (Section~\ref{sec:plexuslaw}). None of the waves the
 plexus law gives has an imaginary speed: each travels at the one speed, or below
 it where it has a mass, with a real frequency. Each carries positive energy, so
 none is a ghost, provided three conditions hold; the joining field's own ripple
 has no law here and is not checked. The re-made state's two waves carry positive
-energy exactly when gravity attracts, which the count of
-Equation~\eqref{eq:inducedG} gives with the field that gives mass not responding
-to the rulers' scale; with the opposite strength masses would repel and both
+energy exactly when gravity attracts, which it does because the energy a build builds is positive (above); with the opposite strength masses would repel and both
 waves would carry negative energy. Light's two waves carry positive energy
 exactly when like charges repel, as they are measured to; at first order each of
 the other carriers has a law of the same form, whose sign is taken from the
@@ -5782,17 +5734,12 @@ for the inputs.
 Of the sixteen settings the table allows, one carries nothing and takes part in
 nothing: the right-handed neutrino in the standard model's terms. The rebuild
 does not build it. A build with nothing in it is not a build; the mathematics
-allows it, the Ocean does not make it. Equation~\eqref{eq:inducedG} gives a
-second reason: with sixteen built per family, the known kinds give no gravity
-at all. Fifteen are built.
+allows it, the Ocean does not make it. Fifteen are built.
 
 A light sterile neutrino, in the standard model's terms, is such a setting: it
 would carry nothing and take part in nothing except a mixing with the known
 kinds. The Ocean says there is none. It is the principle that the empty setting
-is not built that excludes it, not Equation~\eqref{eq:inducedG} alone: one such
-build added to the forty-five moves $\mathrm{str}[k_{1}]$ from $-\tfrac{1}{2}$ to
-$-\tfrac{1}{3}$, and gravity still attracts; only one in every family brings it
-to zero. The searches for a sterile neutrino are therefore a test of this
+is not built that excludes it. The searches for a sterile neutrino are therefore a test of this
 subsection. The most direct so far, MicroBooNE's, with two neutrino beams in one
 detector, sees no sign of one, excludes at 95 percent confidence a single light
 sterile neutrino as the explanation of the LSND and MiniBooNE anomalies, and
@@ -5871,9 +5818,13 @@ which keeps the light patterns light. The fifteen builds keep all five
 consistency sums of a quantum law only as a whole family, as the standard model's
 do \cite{pdg2024}; charges come out
 $+\tfrac{2}{3}$, $-\tfrac{1}{3}$, $0$ and $-1$, and atoms exactly neutral.
-Attraction from the count of Section~\ref{sec:lawrules}, with the field that
-gives mass not responding to the rulers' overall scale, allows at most three
-families and the measured difference between building and reclaiming needs at least three, as Kobayashi and Maskawa found \cite{kobayashi1973}: \emph{exactly three families}. The width of the $Z$ counts three neutrinos light enough to be made in its decay, one to a family (Section~\ref{sec:family}); a fourth family whose neutrino is heavier would escape that count, so it is the bound from attraction, and its condition, that excludes one.
+The measured difference between building and reclaiming needs at least three
+families, as Kobayashi and Maskawa found \cite{kobayashi1973}. The empty setting allows at most
+three. It is not built (Section~\ref{sec:family}), so a neutrino can have mass only by joining its
+own reclaiming (Section~\ref{sec:predict}), which leaves it light. Every family's neutrino is then made in
+the decay of the $Z$, and the width of the $Z$ counts three: \emph{exactly three families}. To escape
+that count, a fourth family's neutrino would have to join its own reclaiming more than ten billion times as
+strongly as the known ones, which are all lighter than $0.45\,\mathrm{eV}$ \cite{katrin2025}. Measurement closes that way out as well. With one joining field, as here, a fourth family that reads it as the others do would change how the field's particle is made and how it decays, and what was measured of it by 2012 excludes one at $5.3$ standard deviations \cite{eberhardt2012}.
 \item \textbf{A half-angle from whole units.} The plexus's internal orientation is
 built of whole units. A knot of it has a whole-number count, keeps it, and is
 undone only by its anti-knot; the hand term counted on the knot makes it a
@@ -5899,8 +5850,7 @@ rule ties a wave's energy to its frequency at every place. A wave that reaches a
 place where clocks run slower is read there at a higher frequency, with its
 energy higher by the same factor, and it keeps that rule at every clock rate
 only if each wave's energy is in proportion to its frequency.
-Because that sea looks the same to every observer, its resistance to being bent
-(Section~\ref{sec:lawrules}) cannot feel the frame's orientation, and the law of
+Because that sea looks the same to every observer, the rulers and clocks it carries (Section~\ref{sec:lawrules}) cannot feel the frame's orientation, and the law of
 item~1 is the only law built from the twists that does not. The waves stop at
 the dent's width, at each place in its own rest frame. A traveler reads that
 stop shifted up ahead of it and down behind it, so for the traveler the sea is
@@ -5914,20 +5864,12 @@ pattern is zero until its own frequency comes within that shift of the stop. So
 the stop is the same for every traveler in all a pattern can take in. The
 calculations are published in the repository's plexus folder.
 
-Near the dent, where nothing reaches, the dent's finite width could show as a
-grain. Whether its effect reaches down to the energies patterns carry is not
-derived; if it does not, no measurement can see it. If it does, as a change of
-speed that grows with energy, measurement bounds it. One in proportion to energy
-is excluded, by the arrival times of light from a gamma-ray burst
-\cite{lhaaso2024} and by the exact sameness of building and reclaiming. One in
-proportion to the square of the energy, at the dent's strength, is excluded if
-it makes matter faster than light: protons near $10^{20}$~eV would then outrun
-light and radiate it away, against the bound of Section~\ref{sec:nogo}, unless
-its strength were below about $10^{-6}$. If it makes matter slower, it passes
-for light by a factor of about $6 \times 10^{7}$ \cite{lhaaso2024}, and for the
-highest-energy cosmic rays by a factor of about $1.4$ \cite{auger2022}, which
-lies within the dent's own uncertainty of order one. Its sign and strength are
-not derived.
+The stop is not a grain. It is the shortest width at which a wave is built, the
+same at every place, and it changes no speed: the rebuild runs at the one speed
+whatever the energy. A speed that changed with energy would read differently to a
+traveler ahead than behind, at every energy and not only near the stop, and travel
+would leave a trace. The arrival times of light from a gamma-ray burst show no such
+change \cite{lhaaso2024}.
 \end{enumerate}
 What the plexus law leaves open is gathered in Section~\ref{sec:lawopen}.
 
@@ -5965,15 +5907,6 @@ joins it. They are in the order they are being worked on, the likeliest to end
 the framework first and accounting for dependencies between items. The work is
 set out in Section~\ref{sec:program}.
 \begin{itemize}
-\item \textbf{The strength of gravity.} \emph{Open:} the count's order-one
-factors; whether the field that gives mass responds to the rulers' overall
-scale, since if it does the count gives $+\tfrac{1}{6}$ and a gravity that
-repels (Section~\ref{sec:lawrules}); and whether further kinds of wave exist. \emph{To do:} make the count
-exact and reproduce the measured value of $G$. \emph{Settled by:} calculation,
-then comparison with the laboratory-measured value of $G$. \emph{Fails if} the
-exact count cannot give the measured $G$, or gives a gravity that repels, or
-if the neutrino masses prove to be in the inverted ordering and neutrinoless
-double-beta decay is not seen (Section~\ref{sec:predictions}).
 \item \textbf{The measured vacuum.} \emph{Open:} the plexus's share in the
 vacuum's measured effects. \emph{To do:} compute its contribution to vacuum
 polarization, and so to the Lamb shift and the electron's anomalous magnetic
@@ -6012,9 +5945,8 @@ Which waves the plexus carries, and so the kind, the version and the extent of a
 pattern, from the Ocean's own kinds of movement (its flow, its rivers and eddies,
 its ripple) rather than from a table. The plexus law has narrowed this: the
 strong force's mixing has three complex directions, as the measured color
-factors require, and there are exactly three families, no more than attraction
-allows (with the field that gives mass not responding to the rulers' overall
-scale) and no fewer than the measured difference between building and
+factors require, and there are exactly three families, no more than the empty setting
+allows and no fewer than the measured difference between building and
 reclaiming needs (Section~\ref{sec:plexuslaw}); that the plexus carries exactly
 these is not derived. The amount of matter made beside the light when the fast expansion ends: the sign follows from the build being in front of its attached reclaiming; the size is to be derived (Section~\ref{sec:beatbegins}). The plexus's own waves: the size of the proportion between each wave's energy and its frequency, one number for the whole Ocean and what other work calls $\hbar/2$ (Section~\ref{sec:plexuslaw}), is not derived. And these, stated elsewhere and gathered here:
 \begin{itemize}
@@ -6080,6 +6012,8 @@ mass is confirmed (Section~\ref{sec:galactic}).
 travel of their stars rather than by rotation, ellipticals and dwarf
 spheroidals; the early disks
 galaxy by galaxy; and how the density differences the build leaves grow into the large-scale web, and where and when galaxies form in it.
+\item \emph{How a record is read.} A mass's record carries its energy, motion and pushes outward at the one speed (Section~\ref{sec:earthrebuild}), and how much it turns another body is known (Equation~\eqref{eq:inducedG}). How that body's own builds read it, across the body, is not.
+\item \emph{The plexus's own waves and the share.} The plexus's own waves, its running, are not counted in the share, because they are already in every build and the load is what is built above them (Section~\ref{sec:lawrules}). That is a rule of the framework, not yet shown by calculation, and much rests on it: with the energy per wave other work gives \cite{boyer2019}, those of light's kind alone, where there is no light, would more than fill a dent-wide region if they counted.
 \item \emph{The plexus law's open items.} The strong books' hand term; the scale
 near $10^{15}$~GeV the neutrinos' masses need by the standard account's seesaw
 (a candidate is where the three kinds of books come closest, about $2.4 \times
@@ -6087,14 +6021,12 @@ near $10^{15}$~GeV the neutrinos' masses need by the standard account's seesaw
 \cite{pdg2024}); the reading
 strengths; the joining field's size far
 below the dent; the odd hand count for patterns with no strong books; two weak
-directions; the grain's sign and strength, and whether it reaches down to the
-energies patterns carry (Section~\ref{sec:plexuslaw}); the mixing
+directions (Section~\ref{sec:plexuslaw}); the mixing
 between the neutrinos' kinds and the exact form of their oscillation in the
 rebuild's terms (Section~\ref{sec:family}).
 \item \emph{The plexus's waves' health.} It rests on three conditions
 (Section~\ref{sec:lawrules}, Health), and the framework does not yet give all of
-them. That gravity attracts is the strength of gravity
-(Section~\ref{sec:killopen}). That like excludes like is given for a knot of
+them. That gravity attracts is the build's, since the energy it builds is positive (Section~\ref{sec:lawrules}). That like excludes like is given for a knot of
 the plexus's orientation, where the strong directions are odd
 (Section~\ref{sec:plexuslaw}); which patterns are knots is not said here, so for
 the builds themselves, with or without strong books, it is open, the odd hand
@@ -6115,7 +6047,7 @@ in it holding their loans, is not yet in the law, which the scale gap asks for
 cheap, slow disturbance the scale-hierarchy route requires (Section~\ref{sec:sec7open},
 item~\ref{open:hierarchy}); and what departures do where the settled Ocean's
 fall lines meet (Section~\ref{sec:lawrules}).
-\item \emph{Energy's books across expansion.} That what the build supplies balances what lengthening waves give up (Section~\ref{sec:waveenergy}); and how the beat's energy, which the first build puts into the plexus, holds the amount at the top through the fast expansion while the Ocean grows by more than sixty factors of $e$, and what of it is left when the expansion ends (Section~\ref{sec:beatbegins}).
+\item \emph{Energy's books across expansion.} That what the build supplies balances what lengthening waves give up (Section~\ref{sec:waveenergy}); and how the beat's energy, which the first build puts into the plexus, holds the amount at the top through the fast expansion while the Ocean grows by more than sixty factors of $e$, what form it has in the plexus then, how it becomes light when the expansion ends, and what of it is left (Section~\ref{sec:beatbegins}).
 \item \emph{A black hole's capacity for state.} Why it goes as the horizon's area rather than the volume, and any infall asymmetry for a black hole traveling relative to the Ocean (Section~\ref{sec:blackholes}).
 \item \emph{The light elements.} The deuterium and helium the Ocean's own expansion history leaves in the first minutes (Section~\ref{sec:program}).
 \item \emph{The beat's constant.} How the dent tunes the dynamo so that the electron's mass is fixed for the beat, and what sets the tuning for the next beat (Section~\ref{sec:consequences}).
@@ -6125,12 +6057,8 @@ fall lines meet (Section~\ref{sec:lawrules}).
 where in General Relativity what falls in piles up without limit; what the
 rebuild does there, and the region within it, toward the ring where General Relativity fails, belongs
 with the core (Section~\ref{sec:framedrag}).
-\item \emph{A black hole's core.} How the reversed flow crosses back out of the
-core, and so whether the return is slow enough, seen from afar, to fit
-everything observed of black holes; whether compression strengthens or weakens
-the field the dynamo sustains there; and by which route the state returns to
-the Ocean, as Hawking radiation, through the flow-through of the core, or at a
-beat transition (Sections~\ref{sec:traveller} and~\ref{sec:edge}).
+\item \emph{A black hole's core.} How what leaves at the edge as Hawking radiation carries the state that has passed through the core; and whether compression strengthens or weakens
+the field the dynamo sustains there (Sections~\ref{sec:traveller} and~\ref{sec:edge}).
 \item \emph{The couplings in $C$.} How the Ocean's amount and phase couple to the
 re-made state that carries the geometry, to the dissipative stress, including
 whether $\Pimn$ has any role beyond the damping by light in the hot early beat
@@ -6156,8 +6084,7 @@ temperature it becomes the normal fluid; and how evenly the normal fluid forms a
 \label{sec:sec7open}
 
 \begin{enumerate}[label=(\arabic*)]
-\item\label{open:gaps} \textbf{The gaps.} Each kind's lowest energy must be derived: the dent's
-from the Ocean's own law, and each plexus kind's from the dynamo, with the
+\item\label{open:gaps} \textbf{The gaps.} The dent is a fact of the Ocean, set for the beat; its size is taken here, not derived (Section~\ref{sec:lawrules}). Each plexus kind's lowest energy must be derived from the dynamo the dent tunes, with the
 electron's $0.511\,\mathrm{MeV}$ from the strength of the field the dynamo
 sustains (Section~\ref{sec:program}, ``The cost of a dent'').
 \item\label{open:hierarchy} \textbf{The scale hierarchy.} Galactic-scale effects act across
@@ -6193,14 +6120,11 @@ measured dimensionless ratio
 \;\approx\; 1.75 \times 10^{-45},
 \label{eq:alphaG}
 \end{equation}
-against $\alpha \approx 1/137$ for electromagnetism. Written as a length, it
+against $\alpha \approx 1/137$ for electromagnetism: between two electrons the electric force is about $4 \times 10^{42}$ times stronger than their gravity. Written as a length, it
 places the Planck length $\ell_{P} = \sqrt{\hbar G / c_{0}^{3}} \approx 1.6 \times
-10^{-35}$~m about $10^{22}$ below $\xi_{e}$. Here the Planck length is not a
-second scale: it is the dent's width seen through gravity
-(Equation~\eqref{eq:inducedG}). Gravity is weak at the electron's scale because
+10^{-35}$~m about $10^{22}$ below $\xi_{e}$. Here the Planck length is not a second scale: it is the Ocean's capacity read as a length, and the dent's width is taken near it (Section~\ref{sec:lawrules}). Gravity is weak at the electron's scale because
 the electron's lowest energy sits nearly $10^{23}$ below the dent. The twin is
-therefore a question about the dynamo: why the joining field it sustains
-settles so far below the dent that tunes it, the hierarchy problem in the
+therefore a question about the dynamo: why the joining field it sustains settles at only about $6 \times 10^{-18}$ of the dent that tunes it, and why the electron reads it with a strength of only about $3 \times 10^{-6}$, the hierarchy problem in the
 Ocean's form, listed with the plexus law's open items above.
 \item\label{open:sm} \textbf{Relation to the Standard Model.} The Higgs mechanism accounts for
 $m_{e}$ through a Yukawa coupling to the Higgs field. In this framework that
@@ -6330,14 +6254,9 @@ Derive Equation~\eqref{eq:field} with the Ocean's own state defining the metric 
 only excitations as sources (Section~\ref{sec:sides}), under the one-speed law,
 including how $P(\phi)$ enters $c_{s}$ and the conservation conditions that
 follow.
-\item \textbf{The strength of gravity} \emph{(decisive)}. Equation~\eqref{eq:inducedG}
-gives $G$ from the plexus's kinds of wave and the dent, with the sign that makes
-gravity attract only for fifteen builds per family and a field giving mass that
-does not respond to the overall scale of the rulers
-(Section~\ref{sec:lawrules}). Make the count exact: fix the order-one factors,
-derive that no further kinds exist (or count them), and show
-that the result is $G$'s measured value, equivalently $\alpha_{G}$
-of~\eqref{eq:alphaG}. A separate numerical
+\item \textbf{The strength of gravity.} Gravity is the build's, and the measured $G$ reads the Ocean's capacity (Equation~\eqref{eq:inducedG}, Section~\ref{sec:lawrules}). Why gravity is so weak at the electron's scale, $\alpha_{G}$ of~\eqref{eq:alphaG}, is
+the electron's lowest energy against the dent (Section~\ref{sec:sec7open},
+item~\ref{open:hierarchy}). A separate numerical
 relation stands beside this: the relation of Section~\ref{sec:coincidence}
 gives the strength of gravity from the electron mass and the cosmological
 constant, $G = \alpha^{3} \hbar^{2} \sqrt{\Lambda} / m_{e}^{3}$. With $\Lambda$
@@ -6354,10 +6273,7 @@ direction and gives General Relativity's spinning hole outside, depending only
 on mass and spin (Section~\ref{sec:framedrag}); give the Ocean's account within
 the hole's inner edge, which the build's slicing passes and which belongs with
 the core.
-\item \textbf{The cost of a dent.} Derive the gap of the Ocean's amount, and
-with it the healing length of~\eqref{eq:healing}, from the Ocean's own law. In the stiff Ocean the gap is $\sqrt{\lambda}\,v$ and the healing length its inverse, $\xi = \hbar c_{0}/E_{\mathrm{dent}}$. Holding the limit at the top through the fast expansion already sets the settled amount by the strength of gravity, $v^{2} = 3/(2\pi G)$, whatever the dent's value (Section~\ref{sec:beatbegins}), and with Equation~\eqref{eq:inducedG} that fixes $\lambda = 8\pi^{2}/3 \approx 26$ at one loop; what is left to derive is the count's factors of order one, which move it. The strength of gravity places
-the dent near the Planck energy (Equation~\eqref{eq:inducedG}), so the healing
-length lies near the Planck length; it is not the electron's
+\item \textbf{The cost of a dent.} The cost of a dent, the gap of the Ocean's amount, is a fact of the Ocean, set for the beat, and with it the healing length of~\eqref{eq:healing}. In the stiff Ocean the gap is $\sqrt{\lambda}\,v$ and the healing length its inverse, $\xi = \hbar c_{0}/E_{\mathrm{dent}}$. Holding the limit at the top through the fast expansion already sets the settled amount by the strength of gravity, $v^{2} = 3/(2\pi G)$, whatever the dent's value (Section~\ref{sec:beatbegins}), and with the dent taken at about $3.5$ times the Planck energy (Section~\ref{sec:lawrules}) $\lambda$ is about $26$. The healing length then lies near the Planck length; it is not the electron's
 $386$~femtometers, which is the electron's own localization length, set by the
 dynamo (Section~\ref{sec:threshold}). Derive the electron's
 $0.511\,\mathrm{MeV}$, and each kind's lowest energy, from the field the dynamo
@@ -6427,9 +6343,7 @@ regularity: stiffness cannot do it, and the candidate is the loosening grip of
 Section~\ref{sec:edge}, the part of the capacity not already drawn
 (Equation~\eqref{eq:grip}); derive that rule from the Ocean's law, as the correction to
 the stress given there, and show that
-it acts at the core of a black hole as at the end of a beat's contraction. Calculate the turnaround at the core
-and the time a black hole takes to return what it holds, which depend on what
-the Ocean is made of (Section~\ref{sec:edge}).
+it acts at the core of a black hole as at the end of a beat's contraction. Calculate the turnaround at the core, and derive how what leaves at the edge carries the state that has passed through it (Section~\ref{sec:edge}).
 \item \textbf{The scale gap} \emph{(decisive)}. Resolve or explain the hierarchy between the kiloparsecs across which galactic effects act and the Ocean's own scale, the
 width of a dent near the Planck length; and its twin, the electron's lowest
 energy nearly $10^{23}$ below the dent. The candidate route of
@@ -6538,9 +6452,8 @@ follows produce the microwave background's uniformity, and that the fast expansi
 \label{sec:predictions}
 
 What the framework says will be found, where each comes from, how it is settled
-and what would show it wrong. A failed prediction need not end the framework;
-where it would, it is also among the things that would kill it
-(Section~\ref{sec:killopen}).
+and what would show it wrong. A failed prediction need not end the framework.
+Where one would, its entry says so.
 \begin{itemize}
 \item \textbf{No long-wavelength gravitational waves from the beat's first stages.}
 The beat begins with nothing to stretch and squeeze over long distances
@@ -6556,16 +6469,12 @@ the other searches, together with the ordering of the neutrino masses from
 oscillation experiments; under the normal ordering the rate can lie below their
 reach. \emph{Wrong if} the masses are shown to be in the
 inverted ordering, where the rate cannot be small, and the next generation of
-searches does not see it. The framework would then fail with the account of the
-families: a partner built in every family brings gravity's count to zero
-(Section~\ref{sec:family}).
+searches does not see it. The framework would then fail: either the empty setting is built (Section~\ref{sec:family}), or the reclaiming does not work as described here (Section~\ref{sec:predict}).
 \item \textbf{No light sterile neutrino.} The empty setting is not built
 (Section~\ref{sec:family}). \emph{Test:} short-baseline searches; the search with
 two beams finds none \cite{microboone2025}. \emph{Settled by:} experiment under
 way, MicroBooNE so far and the further short-baseline detectors. \emph{Wrong if}
-one is found. The account of the families would fail, and gravity's count would
-survive: one such build moves it from $-\tfrac{1}{2}$ to $-\tfrac{1}{3}$, and
-gravity still attracts.
+one is found. The account of the families would fail, since the empty setting would have been built; gravity, which is the build's, would not be touched.
 \end{itemize}
 
 % =========================================================================
@@ -6972,11 +6881,6 @@ Advances in Astronomy \textbf{2011}, 829340 (2011); arXiv:1012.3045.
 P.-H. Chavanis, \emph{Polytropes, logotropes, the universal value of the surface
 density of dark matter halos, and the value of the cosmological constant}, arXiv:2603.21302 (2026).
 
-\bibitem{visser2002}
-M.~Visser, \emph{Sakharov's induced gravity: a modern perspective}, Mod. Phys.
-Lett. A \textbf{17}, 977 (2002); doi:10.1142/S0217732302006886;
-arXiv:gr-qc/0204062.
-
 \bibitem{boyle2018}
 L.~Boyle, K.~Finn and N.~Turok, \emph{CPT-symmetric universe}, Phys. Rev. Lett.
 \textbf{121}, 251301 (2018); arXiv:1803.08928.
@@ -7206,6 +7110,17 @@ M.~Hendry, M.~Hohmann, J.~Levi Said, J.~Mifsud and E.~Di Valentino,
 M.~Kobayashi and T.~Maskawa, \emph{CP-violation in the renormalizable theory of
 weak interaction}, Prog. Theor. Phys. \textbf{49}, 652 (1973).
 
+\bibitem{katrin2025}
+KATRIN Collaboration (M.~Aker et al.), \emph{Direct neutrino-mass measurement based
+on 259 days of KATRIN data}, Science \textbf{388}, 180 (2025);
+doi:10.1126/science.adq9592; arXiv:2406.13516.
+
+\bibitem{eberhardt2012}
+O.~Eberhardt, G.~Herbert, H.~Lacker, A.~Lenz, A.~Menzel, U.~Nierste and
+M.~Wiebusch, \emph{Impact of a Higgs boson at a mass of 126~GeV on the standard
+model with three and four fermion generations}, Phys. Rev. Lett. \textbf{109},
+241802 (2012); doi:10.1103/PhysRevLett.109.241802; arXiv:1209.1101.
+
 \bibitem{baer2001}
 O.~B\"ar and U.-J. Wiese, \emph{Can one see the number of colors?}, Nucl. Phys.
 B \textbf{609}, 225 (2001); doi:10.1016/S0550-3213(01)00288-7;
@@ -7224,12 +7139,6 @@ Z.~Cao \emph{et al.} (LHAASO Collaboration), \emph{Stringent tests of Lorentz
 invariance violation from LHAASO observations of GRB 221009A}, Phys. Rev. Lett.
 \textbf{133}, 071501 (2024); doi:10.1103/PhysRevLett.133.071501;
 arXiv:2402.06009.
-
-\bibitem{auger2022}
-The Pierre Auger Collaboration, \emph{Testing effects
-of Lorentz invariance violation in the propagation of astroparticles with the
-Pierre Auger Observatory}, J. Cosmol. Astropart. Phys. \textbf{01} (2022) 023;
-doi:10.1088/1475-7516/2022/01/023; arXiv:2112.06773.
 
 \bibitem{kamlandzen2024}
 S.~Abe \emph{et al.} (KamLAND-Zen Collaboration), \emph{Search for Majorana
@@ -7485,12 +7394,11 @@ time is made again: the new beat's first moment. \textbf{[Candidate]} The first
 build is the only one in the beat supplied by the fluid rather than by a
 reclaiming. The fluid gives it energy and nothing else: no pairing,
 and books that are empty. From energy
-alone a build can make a pattern only as a pair, a build and a reclaiming that do
-not belong to each other (Section~\ref{sec:antimatter}), so the first build makes
-pairs in enormous numbers, and the plexus they are built on emerges with it; from
+alone it builds the Ocean, and the plexus emerges with it; from
 the first build on, the plexus is there at every build. The first build puts the
-beat's energy into the plexus. Its reclaiming takes the pairs down and hands
-forward what a build is made from, and the builds that follow use that energy to build more Ocean, its amount $\rho$ held at the top of its potential, where each volume holds $\lambda v^{4}/4 = \varepsilon_{c}$ (Equation~\eqref{eq:grip}). The normal fluid is the same at every place, so the Ocean's phase
+beat's energy into the plexus. No kind of pattern can yet be held
+(Section~\ref{sec:beatbegins}). Whatever form the energy has there, the reclaiming
+takes it and hands it forward, and the builds that follow use it to build more Ocean, its amount $\rho$ held at the top of its potential, where each volume holds $\lambda v^{4}/4 = \varepsilon_{c}$ (Equation~\eqref{eq:grip}). The normal fluid is the same at every place, so the Ocean's phase
 begins the same at every place.
 
 \item \textbf{The first flow.} There is no flow without a build. The first builds
@@ -7544,7 +7452,7 @@ What draws it in & The fall, inside one region & Reclaiming alone, at every plac
 What is drawn in & Patterns falling in, scrambled & The beat's energy, all of it heat: in the plexus, then the gas of light \\
 What turns it & The grip letting go at $\varepsilon_{c}$ & The same, everywhere together \\
 Time & Made outside; on a falling clock $28$~s from edge to turn for Sagittarius~A* & None made from the end of building to the first build of the next beat \\
-What follows & Flow-through, returning slowly, seen from afar after $10^{39}$ years or more for Sagittarius~A* & The normal fluid; the build builds the Ocean out of it; a new beat \\
+What follows & Flow-through of the state, which leaves with the energy at the edge, as Hawking radiation & The normal fluid; the build builds the Ocean out of it; a new beat \\
 Hand & The beat's left twist, unchanged & The left twist, carried by the build through the bottom \\
 \bottomrule
 \end{tabularx}
@@ -7739,11 +7647,7 @@ return, what the black hole has just been --- its mass, its spin tilt, its charg
 and its travel with the galaxy --- spreads outward through the plexus at $c_s$,
 aimed at where the hole is now. From inside the point of no return, no
 immediate record can spread outward, because the inward flow of the rebuild
-outruns $c_s$; the reversed core flow must work its way back across the steep
-region near the edge by a random walk across the fine scale $\ell$, taking of
-order $\tau \sim (GM/c_0^2)^{q+1}/(c_0 \ell^q) \gtrsim 10^{39}\text{ years}$
-seen from afar for Sagittarius~A*, with steps of a dent's width, before leaking
-out thermalized.
+outruns $c_s$; what the core hands on leaves at the edge, as Hawking radiation (Step 4).
 
 \item \textbf{Others rebuild themselves reading it.} The star S0-2, orbiting
 close to Sagittarius~A*, reads the outside record across its body. Its near side
@@ -7760,8 +7664,7 @@ casting the shadow of radius $3\sqrt{3}\,GM/c_0^2$ observed from the Earth.
 reclaimed next.} Unlike the Earth's builds, which return their small binding-energy loans
 to the Ocean as the Earth moves on at each moment, the black hole's builds hold their total scoop
 inside the point of no return from rebuild to rebuild, until early accretion and
-jet extraction outside, slow flow-through from the loosened core, Hawking
-radiation at the edge, or the global reclaiming at the end of the beat returns
+jet extraction outside, Hawking radiation at the edge, or the global reclaiming at the end of the beat returns
 all of its energy and state to the Ocean.
 \end{enumerate}
 
@@ -7787,7 +7690,7 @@ Capacity Share & $1.4\times 10^{-9}$ at the surface; clocks slow by $\sim 7\time
 The Scoop (Loan) & Gravitational binding energy ($\sim 5\times 10^{-10}\,M_\oplus$), returned as the Earth moves on & Total rest energy held on loan by the builds inside the horizon; the part held for its spin extractable in the ergosphere \\
 Frame-Dragging Tilt & Re-made tilt $s$ turns GP-B gyroscopes by $-39.2\text{ mas yr}^{-1}$ & Tilt exceeds $c_s$ in the ergosphere, enforcing co-rotation; falls off as $2G(J\times r)/(c_0^2 r^3)$ \\
 Interior Regularity & Hydrostatic pressure ($360\text{ GPa}$ at center) supported by confined matter patterns & Stiffness cannot halt collapse; loosening of grip $\kappa(\phi)$ at $\varepsilon_c$ turns collapse into flow-through \\
-Return of State & Continuous as the pattern travels; geoneutrinos and heat escape freely & Early jets/accretion outside; Hawking radiation ($10^{87}\text{ yr}$) and core random walk ($\gtrsim 10^{39}\text{ yr}$) \\
+Return of State & Continuous as the pattern travels; geoneutrinos and heat escape freely & Early jets/accretion outside; Hawking radiation ($10^{87}\text{ yr}$) \\
 \bottomrule
 \end{tabularx}
 
@@ -7824,9 +7727,7 @@ Lense--Thirring tilt to first order in spin $J$, beyond first order in
 spin --- where the Ocean's rulers cannot shrink isotropically in all three spatial
 directions --- the plexus's frame law sets them by direction and gives the Kerr
 exterior, and with it the shadow distortion and merger ringdown spectrum
-(Section~\ref{sec:framedrag}); the region within the inner edge remains. Second, deriving the grip's rule from the Ocean's law, and how the reversed
-flow crosses back, will fix the exponent $q$ of the random-walk return delay in
-Step 10.
+(Section~\ref{sec:framedrag}); the region within the inner edge remains. Second, the grip's rule, which turns the collapse around in Step 9, is to be derived from the Ocean's law.
 \end{enumerate}
 
 """

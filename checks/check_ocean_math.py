@@ -630,19 +630,6 @@ def _():
     return verdict(close(rc/rhoP, 1.5, 0.05) and 1e96 < rc < 1e97*1.2 and 1e-80 < s_ns < 1e-78 and close(1/frac, 25, 0.05),
                    f"rho_c = {rc:.2e} kg/m^3 = {rc/rhoP:.2f} Planck densities; neutron star share {s_ns:.1e}; one dent / content at turn = {1/frac:.1f}")
 
-@check("§11.9", "NUMBER", "Return with steps of a dent's width, q = 1: ~1e27 yr (5 Msun), ~1e39 yr (Sgr A*)",
-       anchor=r"$10^{27}$ years for five solar masses and about $10^{39}$ years for")
-def _():
-    EP = math.sqrt(hbar*c**5/G); xi = hbar*c/(3.5*EP)
-    t5 = (5*GMsun/c**2)**2/(c*xi)/yr; tS = (4.3e6*GMsun/c**2)**2/(c*xi)/yr
-    return verdict(0.3e27 < t5 < 3e27 and 0.3e39 < tS < 3e39, f"{t5:.1e} yr; {tS:.1e} yr")
-
-@check("§11.9", "NUMBER", "q = 1 return: five solar masses merging after ten billion years needs l <~ 6e-19 m (Sgr A* ~1e22 years at that limit)",
-       anchor=r"taking five solar masses and ten billion years, with $q = 1$ the step must be $\ell \lesssim 6 \times 10^{-19}$~m")
-def _():
-    lmax = (5*GMsun/c**2)**2/(c*10e9*yr); tau = (4.3e6*GMsun/c**2)**2/(c*6e-19)/yr
-    return verdict(close(lmax, 6e-19, 0.1) and 1e21 < tau < 1e23, f"l < {lmax:.1e} m; Sgr A* {tau:.1e} years")
-
 @check("§8", "NUMBER", "Hawking glow traced back: finer than a dent (3.5 E_P) after (4GM/c^3) ln(E_dent/kT): ~2 ms (1 Msun), ~2.5 h (Sgr A*)",
        anchor=r"far time earlier for a black hole of one solar mass, about $2.5$~hours for")
 def _():
@@ -850,7 +837,7 @@ def _():
           and abs(rh - 6.3) < 0.1 and PAPER.has(r"falls to the eddy's limit at about $6.3$~kpc"))
     return verdict(ok, f"far out V^4/(GMg) = {out[0][0]:.4f}; Milky Way model V = {out[2][1]:.1f} km/s; turning at the limit at {rh:.2f} kpc")
 
-@check("§6, Eq. (17)", "NUMBER", "Where galaxies crowd: an eddy reaching R = V^2/a carries V^2 R/G = (g_dag/a) M_b; one eddy round the crowd holds V_c^2 r/G, r a/V_c^2 of the galaxies' own; Coma: 808 members' stars 1.23e13 Msun (Taylor x1.4, clusters/), the lean read there 1.5-1.8e-12 -> g_dag/a 70-80 and own eddies about 9e14; crowd eddy V_c about 660 km/s, 2e14 within 2 Mpc, a fifth to a third of the measured (clusters/coma_lensing.py)",
+@check("§6, Eq. (17)", "NUMBER", "Where galaxies crowd: an eddy reaching R = V^2/a carries V^2 R/G = (g_dag/a) M_b; one eddy round the crowd holds V_c^2 r/G, r a/V_c^2 of the galaxies' own; Coma: 808 members' stars 1.23e13 Msun (Taylor x1.4, clusters/), the lean read there 1.5-1.8e-12 -> g_dag/a 67-80 and own eddies about 9e14; crowd eddy V_c about 660 km/s, 2e14 within 2 Mpc, a fifth to a third of the measured (clusters/coma_lensing.py)",
        anchor=r"round them all would turn at about $660\,\mathrm{km\,s^{-1}}$")
 def _():
     Mpc = 3.0857e22; out = []
@@ -861,11 +848,11 @@ def _():
     m = 1.23e13*Msun; Vc = (G*m*gdag)**0.25; k = [gdag/a for a in (1.8e-12, 1.5e-12)]
     own = [x*1.23e13 for x in k]; crowd = Vc**2*2*Mpc/G/Msun
     ok = (max(out) < 1e-12 and 65 <= k[0] <= 70 and 78 <= k[1] <= 82 and 0.8e15 <= own[0] and own[1] <= 1.0e15
-          and 655e3 <= Vc <= 670e3 and round(crowd/1e14) == 2 and PAPER.has(r"$g_{\dagger}/a$ is about $70$ to")
+          and 655e3 <= Vc <= 670e3 and round(crowd/1e14) == 2 and PAPER.has(r"$g_{\dagger}/a$ is about $67$ to")
           and PAPER.has(r"Coma the stars of"))
     return verdict(ok, f"identity to {max(out):.1e}; g_dag/a {k[0]:.0f}-{k[1]:.0f}; own {own[0]:.2g}-{own[1]:.2g} Msun; V_c {Vc/1e3:.0f} km/s; crowd within 2 Mpc {crowd:.3g} Msun")
 
-@check("§6", "NUMBER", "Sum over all galaxies: eddies carrying g_dag/a = 70-80 times their galaxy's stars and gas carry 5.1-6.1 times all ordinary matter, with Fukugita & Peebles 2004's stars, remnants and cold gas in galaxies (Table 1, entries 3.3-3.10: 0.00345 of 0.045, 7.7%), against the 5.3 read for all departures (Section 5.1)",
+@check("§6", "NUMBER", "Sum over all galaxies: eddies carrying g_dag/a = 67-80 times their galaxy's stars and gas carry 5.1-6.1 times all ordinary matter, with Fukugita & Peebles 2004's stars, remnants and cold gas in galaxies (Table 1, entries 3.3-3.10: 0.00345 of 0.045, 7.7%), against the 5.3 read for all departures (Section 5.1)",
        anchor=r"times all ordinary matter, since the stars, their remnants and the cold gas in")
 def _():
     gal = 0.0015 + 0.00055 + 0.00036 + 0.00005 + 0.00007 + 0.00014 + 0.00062 + 0.00016; f = gal/0.045
@@ -1210,15 +1197,24 @@ def _():
     sh = 2*3.986004418e14/(6.371e6*c*c); slow = 1 - math.sqrt(1 - sh)
     return verdict(close(slow, 7e-10, 0.01) and close(slow, sh/2, 1e-6), f"slowing {slow:.3e} = share/2")
 
-@check("§12.7", "FORMULA", "Induced gravity count: carriers -8, 15 builds per family +15/2, conformal joining field 0: str[k1] = -1/2; cutoff 3.5 E_P; 16 per family gives 0",
-       anchor=r"Twelve carriers give $-8$; three families of fifteen builds give $+\tfrac{15}{2}$")
+@check("§12.7, Equation (41)", "FORMULA", "Gravity from the build: share = E/((c^4/2G) r) and turning (c^2/2) grad share give the Earth's 9.82 m/s^2 and the Moon's fall, and the same share for an Ocean the same everywhere gives H^2 = (8 pi G/3c^2) eps",
+       anchor=r"Energy built is positive, so gravity only ever attracts.")
 def _():
-    from fractions import Fraction as F
-    k_vec, k_weyl, k_conf = F(-2, 3), F(-1, 6), F(0)
-    s15 = 12*k_vec + 4*k_conf - 3*15*k_weyl; s16 = 12*k_vec + 4*k_conf - 3*16*k_weyl
-    ratio = math.sqrt(2*math.pi/float(-s15)); EP = math.sqrt(hbar*c**5/G)/eV
-    return verdict(s15 == F(-1, 2) and s16 == 0 and close(ratio, 3.5, 0.02) and 3.5e28 < ratio*EP < 4.8e28,
-                   f"str = {s15} (15/family), {s16} (16/family); cutoff {ratio:.2f} E_P = {ratio*EP:.2e} eV")
+    share = lambda E, r: E/(c**4/(2*G)*r); E = 5.9722e24*c*c
+    g1, g2 = (c*c/2*share(E, r)/r for r in (6.371e6, 3.844e8)); eps, r = 7.6e-10, 1e25
+    H2 = (c*math.sqrt(share(4/3*math.pi*r**3*eps, r))/r)**2
+    return verdict(close(g1, 9.82, 2e-3) and close(g2, 2.70e-3, 3e-3) and close(H2, 8*math.pi*G*eps/(3*c*c), 1e-9), f"{g1:.3f} m/s^2; Moon {g2:.3e}; H^2 ratio {H2/(8*math.pi*G*eps/(3*c*c)):.6f}")
+
+@check("§12.7, inside a mass", "FORMULA", "Equation (41) inside spread-out energy: each part of an even ball of the Earth's mass at its own distance, the shares added, leans as the energy within alone does; what lies all round farther out adds the same share everywhere within",
+       anchor=r"each part of it counts at its own distance and, to first order, the shares add")
+def _():
+    M, R, n = 5.9722e24, 6.371e6, 40000; q = (np.arange(n)+.5)/n; rho = M*c*c/(4/3*math.pi); cap = c**4/(2*G)
+    part = lambda r, lo: np.sum(np.where(q > lo, rho*2*math.pi*q*q*((r+q)-np.abs(r-q))/(r*q), 0))/n/(cap*R)
+    worst = 0
+    for f in (.1, .25, .5, .75, 1.5):
+        h = f*1e-3; lean = -c*c/2*(part(f+h, 0)-part(f-h, 0))/(2*h*R); worst = max(worst, abs(lean/(G*M*min(1., f**3)/(f*R)**2)-1))
+    flat = [part(f, .8) for f in (.01, .3, .6, .79)]; spread = max(flat)/min(flat)-1
+    return verdict(worst < 1e-3 and spread < 1e-9, f"lean within {worst:.1e} of the energy within; outer part's share even to {spread:.0e}; share at the middle {part(.001, 0):.2e}")
 
 @check("§12.4", "NUMBER", "Baryon-to-photon ratio from the microwave background and from deuterium agree (Fields et al. 2020)",
        anchor=r"$(6.148 \pm 0.191) \times 10^{-10}$ from deuterium")
@@ -1385,9 +1381,9 @@ def _():
 @check("preface", "CONSISTENCY", "The count in 'N revisions have followed' equals the number of revision entries")
 def _():
     words = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
-             "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth"]
+             "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth"]
     cards = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
-             "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen"]
+             "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen"]
     entries = re.findall(r"\\textbf\{The (\w+)\}", PAPER.body)
     entries = [e for e in entries if e in words]
     m = re.search(r"(\w+) revisions have followed", PAPER.body)
@@ -1465,19 +1461,22 @@ def _():
     a = PAPER.has(r"n \equiv \rho^{2}"); b = PAPER.has(r"n(r) \;\simeq\;"); cc = PAPER.has(r"with $n = 1$ if")
     return ("NOTE", "three meanings of n, inherited from 3.10") if a and b and cc else ("PASS", "no clash")
 
-@check("§6, §2.2, §2.5, §12.7", "CONSISTENCY", "Symbols after the 22 Nov validations: the tie-up in Eq. (15) is B, not the Ocean's amount rho; the cutoff in Eq. (41) is E_d, not the coupling kappa; the load's potential is Psi, not the Ocean's field Phi; the disk's lengths are a_d, b_d, not the stiffness a; the supply in Eq. (40) is S, not the tilt s")
+@check("§6, §2.2, §2.5, §12.7", "CONSISTENCY", "Symbols after the 22 Nov validations: the tie-up in Eq. (15) is B, not the Ocean's amount rho; the load's potential is Psi, not the Ocean's field Phi; the disk's lengths are a_d, b_d, not the stiffness a; the supply in Eq. (40) is S, not the tilt s")
 def _():
     bad = [p for p in (r"1+\rho}", r"\rho/(1+\rho)", r"\mathrm{str}[k_{1}]\, \kappa^{2}", r"\kappa^{2}/2\pi", r"\nabla\!\left(\Phi -", r"$\Phi_{b}", r"$a = 3.0$~kpc", r"+ s\left(\mu^{2}") if PAPER.has(p)]
-    good = all(PAPER.has(p) for p in (r"1+B}", r"E_{\mathrm{d}}^{2}", r"\nabla\!\left(\Psi -", r"a_{\mathrm{d}} = 3.0", r"+ S\left(\mu^{2}"))
-    return verdict(not bad and good, f"old forms present: {bad}" if bad else "B, E_d, Psi, a_d/b_d, S in place")
+    good = all(PAPER.has(p) for p in (r"1+B}", r"\nabla\!\left(\Psi -", r"a_{\mathrm{d}} = 3.0", r"+ S\left(\mu^{2}"))
+    return verdict(not bad and good, f"old forms present: {bad}" if bad else "B, Psi, a_d/b_d, S in place")
 
-@check("§12.7, footnote; §13.3", "NUMBER", "Sakharov count: with the field that gives mass conformal (weight 0) str[k1] = -8 + 15/2 = -1/2; minimally coupled (+1/6 per state, four states) it is +1/6 and gravity repels; the paper says so",
-       anchor=r"the total would be $+\tfrac{1}{6}$")
+@check("§7.5, §12.7, §13.2, §14", "NUMBER", "The dent's size is taken, not read: ten times smaller or larger moves the slope by less than 0.001; at the electron's energy the slope would be near 0.94; lambda about 26 at 3.5 Planck energies",
+       anchor=r"would move the slope of")
 def _():
-    from fractions import Fraction as F
-    conf = 12*F(-2,3) - 45*F(-1,6) + 4*0
-    mini = 12*F(-2,3) - 45*F(-1,6) + 4*F(1,6)
-    return verdict(conf == F(-1,2) and mini == F(1,6), f"conformal {conf}, minimal {mini}")
+    EP = math.sqrt(hbar*c**5/G)/eV; hc = hbar*c/eV
+    def ns(x):
+        T = (3*x*x/(8*math.pi)*30/(math.pi**2*106.75))**0.25*EP
+        return 1 - 2/(math.log(2.7255*8.617333e-5/T*(3.909/106.75)**(1/3)*x*EP/(0.05/3.08567758e22*hc)) - 2.01)
+    s = [ns(x) for x in (0.35, 3.5, 35.0)]; e1 = ns(0.51099895e6/EP); lam = 3.5**2*2*math.pi/3
+    return verdict(max(abs(s[0]-s[1]), abs(s[2]-s[1])) < 1e-3 and close(e1, 0.94, 5e-3) and close(lam, 26, 0.02),
+                   f"slopes {s[0]:.4f}, {s[1]:.4f}, {s[2]:.4f}; at the electron {e1:.4f}; lambda {lam:.1f}")
 
 @check("§12.3, step 4", "NUMBER", "Mismatch bound: clocks steady to a few 1e-17 a year (Lange 2021) over one rebuild per electron rhythm, about 1e28 a year, give about 1e-45 per rebuild",
        anchor=r"would have to lie below about one part in $10^{45}$ per rebuild")

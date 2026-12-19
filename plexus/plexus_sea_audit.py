@@ -7,7 +7,7 @@ A. Traveler: a sea the same in every direction in the Ocean's local rest frame, 
 B. Proportional sea stopped at Omega = 1 in the Ocean's local rest frame; a traveler that takes in energy only at its own
    frequency (v3.18 Section 9.3 (3)); net push along travel per absorbed energy.
 C. Places: e(U w)/U = e(w) for every clock rate U, tested for e = w^p.
-D. The 1 Nov grain arithmetic against the bounds in references/auger-liv-2022.note.md and lhaaso-grb221009a-liv-2024.note.md.
+D. The 1 Nov grain arithmetic (3.19.1; from 3.20 the paper has no grain) against the bounds in references/auger-liv-2022.note.md and lhaaso-grb221009a-liv-2024.note.md.
 E. The 9 Dec entry "at 0.83 of the cut: push -0.005 at speed 0.1": single frequency against the script's band.
 F. A wave falling through Eq. (35)'s geometry, written fresh (finer grid, shorter wave than 9 Dec).
 """

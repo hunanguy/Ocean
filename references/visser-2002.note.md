@@ -10,3 +10,6 @@
 3. Costs stated: the cosmological constant comes out of order κ⁴ unless put in by hand (p. 7); observation requires it below ~10⁻¹²³ in Planck units (Eqs. 24–25). Pauli's finiteness conditions, cancellations among species, are needed to tame it; the Standard Model does not satisfy them.
 
 **Use in 3.12.** The strength of gravity as the stiffness of the plexus, a sea of waves the dynamo sustains, against bending: set by the waves' shortest wavelength (the cost of a dent) and by a weighted count of the kinds. With fifteen builds per family, twelve carriers and a conformally coupled field giving mass, str[k₁] = −1/2: gravity attracts and the dent lies near 3.5 times the Planck energy. With sixteen per family the count gives no gravity.
+
+**From v3.20.** Not cited: the strength of gravity comes from the build (§12.7), not from a count of waves. Summed with this paper's own
+stop, the count gives the size and the weights printed here and the opposite sign (`gravity/families.py`, part A).
