@@ -9,7 +9,7 @@ Photons (subluminal, only if a subdominant proton component exists): δ_γ,2 > �
 **Caveats stated by the authors.** Limits depend strongly on cosmic-ray composition; the fitted model does
 not describe the data satisfactorily (deviance ~300 for 110 points), so the mild preference for small
 nonzero δ is not claimed as a signal.
-**How we used it.** δ_had,2 < 1e-57 /eV² → scale 3.16 × 10²⁸ eV. v3.19.1 §12.9 item 7: a quadratic grain at the
-dent (√(4π) Planck energies, 4.33 × 10²⁸ eV) passes this bound by a factor of about 1.4, inside the dent's own
-order-one uncertainty, and only for the sign that makes matter slower; the faster sign is excluded at the dent's
-strength by the vacuum-radiation bound the paper cites in §11.4 (Coleman and Glashow 1999).
+**How we used it.** Cited in v3.19.1 only, and wrongly: §12.9 item 7 had a grain at the dent, making matter slower, pass the
+cosmic-ray limit by about 1.4. The hadron limits are for the other sign only ("We consider only positive LIV coefficients"),
+matter faster than light. From v3.20 the paper has no grain (the stop at the dent's width changes no speed) and does not cite
+this paper. Corrected 19 Dec 2026.
