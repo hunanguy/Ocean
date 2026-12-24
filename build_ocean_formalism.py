@@ -944,10 +944,24 @@ from pathlib import Path
 #        plexus's own waves". Open in Section 13.2: how a record is read; why
 #        the plexus's own waves are not counted in the share. Calculations in
 #        gravity/. No measured outcome of 3.19.1 moves.
+#   3.21 The electron and light: the electron's magnet and light off light worked
+#        from the plexus law (new Section 12.11), and the rebuild of one
+#        electron (new Appendix D). One build at each place (Section 12.1); a
+#        pair can open and close inside a rebuild (Section 12.4). What is left
+#        of a pattern in a black hole: its fine-grained state never leaves the
+#        Ocean and becomes readable again outside the hole (preface, glossary
+#        "State", Sections 8.2, 11.9, 13.2, 14, Appendix A). "Part", not "most",
+#        of a black hole's return comes back early (Section 8.1, preface). The
+#        kill list opens with the rule that every hard measurement must be met
+#        and holds the light elements, next to be worked, and the scale gap;
+#        screening, the Casimir force and the settled Ocean's pressure are on
+#        the open list (Sections 13.1, 13.2, 14, preface). ATLAS 2019 in place of ATLAS
+#        2017. Appendix headings read "Appendix A". Calculations in electron/.
+#        No equation, prediction or number of 3.20 moves.
 
-DOCNAME = "Ocean_Scalar_Tensor_Hydrodynamics_v3_20"
-VERSION = "3.20"
-APPDOC = "Ocean_Appendix_A_Spinning_Black_Hole_v3_20"
+DOCNAME = "Ocean_Scalar_Tensor_Hydrodynamics_v3_21"
+VERSION = "3.21"
+APPDOC = "Ocean_Appendix_A_Spinning_Black_Hole_v3_21"
 
 PREAMBLE = r"""
 \documentclass[11pt,a4paper]{article}
@@ -1072,10 +1086,14 @@ PREAMBLE = r"""
   \InsertMark{oceanended}{#1 #2}\medskip}
 \renewcommand{\arraystretch}{1.25}
 
+% In the appendices a section heading reads "Appendix A", not "A" alone.
+\makeatletter
+\g@addto@macro\appendix{\renewcommand\@seccntformat[1]{\ifnum\pdfstrcmp{#1}{section}=0 \appendixname\ \fi\csname the#1\endcsname\quad}}
+\makeatother
 \title{\Large Scalar--Tensor Hydrodynamics\\[4pt]
 \normalsize Gravity as the Response of a Vacuum Medium:\\
 A Modified Gravity Framework for Vacuum Viscosity and Cyclic Vacuum Cosmology}
-\date{Revised Formalism --- Version 3.20}
+\date{Revised Formalism --- Version 3.21}
 \author{Keith Hays}
 """
 
@@ -1334,18 +1352,7 @@ mysteries and become two behaviors of one thing.
 
 \subsection*{Black holes}
 
-A black hole, on this account, is the Ocean's largest whirlpool. It does not
-gather a substance; it gathers organization. Whatever falls in is stripped of
-its own pattern until it turns with the whirlpool. Black holes recycle; they do
-not drain. Most of what they return comes back early, as light and jets from
-the matter swirling around them, and the rest leaves over immense times as
-faint radiation. Energy returns to the Ocean; structure does not. Nothing is
-gathered at its center: what falls in flows through and returns to the Ocean,
-much later. Its horizon is a point of no return, not a surface and not an edge
-of the Ocean, which stays whole across it. Section~\ref{sec:traveller} follows a
-single traveler in. A spinning black hole holds its spin as the net circulation
-of the Ocean within it, by the same rule that turns the gyroscopes around the
-Earth.
+A black hole, on this account, is the Ocean's largest whirlpool. It does not gather a substance. Its horizon is a point of no return, not a surface and not an edge of the Ocean, which stays whole across it. Black holes recycle; they do not drain. Part of what they return comes back early, as light and jets from the matter swirling around them, and the rest leaves over immense times as faint radiation. What crosses is reclaimed as it has been at every moment of its existence, but no build makes it into its pattern again: its energy, spin and charge go to the hole, and its state flows through the center, where nothing is gathered, to be readable again outside the hole in that faint radiation. A spinning black hole holds its spin as the net circulation of the Ocean within it, by the same rule that turns the gyroscopes around the Earth. Section~\ref{sec:traveller} follows a single traveler in.
 
 \subsection*{The new beat}
 
@@ -1378,9 +1385,8 @@ done here. Outside a resting mass the framework reproduces General Relativity's
 geometry (Section~\ref{sec:strongfield}), and its eddy and the settled Ocean's
 thinning have been fitted to measured galaxies and to the measured expansion, and with its expansion the microwave background's peaks fall where they are measured (Sections~\ref{sec:galactic} and~\ref{sec:withinbeat}); the rest has not.
 Section~\ref{sec:program} is an itemized list of the work required, and
-several items on it could terminate the framework outright; Section~\ref{sec:killopen}
-lists them first. They are stated
-plainly rather than buried, because a proposal that cannot specify how it would
+Section~\ref{sec:killopen} lists first what could terminate the framework
+outright. The items are stated plainly rather than buried, because a proposal that cannot specify how it would
 fail is not worth the paper it occupies.
 
 \subsection*{How this document came to exist}
@@ -1391,7 +1397,7 @@ than the one it has since been held to, and the gap between the two turned out
 to be where the interesting work was.
 
 \newpage
-Seventeen revisions have followed, and they share a shape.
+Eighteen revisions have followed, and they share a shape.
 
 \noindent
 \textbf{The first} corrected a structural error. In the original formulation the
@@ -1689,7 +1695,7 @@ are published with this version, in the repository's plexus folder.
 
 \medskip
 \noindent
-\textbf{The seventeenth} is the one this version records. It asked what was held
+\textbf{The seventeenth} asked what was held
 until the fast expansion ended: light, or the energy for it. It was the energy.
 Light has no lowest energy, so it cannot be held, and any made while the Ocean
 expands fast thins away. The first build puts the beat's energy into the plexus, and
@@ -1700,6 +1706,12 @@ returns to its settled value. None of this needs pairs of matter and antimatter 
 the first build, which the account had kept from before the fourteenth found where
 the light comes from. What form the energy has in the plexus until then, and how it
 becomes light, are open (Section~\ref{sec:lawopen}). The revision also took the strength of gravity from the build. Since the ninth it had come from a count of the plexus's kinds of wave, and the sign in that count was the wrong way round. Gravity is the energy built at each place: the more is built, the less time is made there, and the more each rebuild leans toward it, so it can only attract. The dent is a fact of the Ocean, set for the beat; its size is taken, not derived. The reason there are no more than three families is the empty setting, not the count (Section~\ref{sec:plexuslaw}). The share of the capacity that energy uses is in proportion to the energy, because there is one kind of build, which fetches all energy at one rate. The strength of gravity leaves the list of what would kill the framework.
+
+\medskip
+\noindent
+\textbf{The eighteenth} is the one this version records. It asked how a single electron is rebuilt, and whether that rebuild gives its magnet the strength it is measured to have. The simplest law for an electron gives its magnet one strength, and the measured magnet is stronger by about one part in 860. Other work puts the difference down to what empty space does around the electron. There is no empty space, so in the Ocean the difference must come from the rebuild. The framework's laws for the electron and for light, taken alone, give the simplest strength exactly. Nearly all the rest comes from two builds. The build at a place rebuilds the whole plexus for that place. Within it, the electron's build lays light down, and that light is then made by a second build, its own, while the electron's build goes on; the electron takes the light up again before it leaves. From when the light is laid down until it is taken up again, the two builds need more than the electron carries, so they borrow the rest from the Ocean next to them, and then return it. With the strength of charge taken from one measurement, as the Ocean's capacity is read from $G$, and with the small part the strong and weak carriers add, that gives the magnet as $1.001\,159\,652\,180\,20$, against the measured $1.001\,159\,652\,180\,59$. There is one kind of build, so the same step holds however many times light is laid down. Light scatters off light by the same step: light opens into a build and a reclaiming of a charged kind and closes again. Worked out, that gives $79$ and $95$ nanobarns, against the measured $120 \pm 22$ and $107 \pm 27$. What the two builds borrow comes to about a fifth of the electron's own energy, and it is finite only because light's waves stop at the dent's width. A fifth story joins the Earth's, the spinning black hole's, the eddy's and the change of beat's: one electron, the smallest (Section~\ref{sec:electronlight}, Appendix~\ref{sec:electronrebuild}).
+
+The revision also asked what is left of a pattern that falls into a black hole. The pattern is reclaimed, as it was at every moment before, but no build makes it again. Its energy, spin and charge go to the hole. What is left is its fine-grained state, which was never separate from the Ocean's own, so nothing has to carry it out. It becomes readable again outside the hole as the hole's energy leaves in faint radiation; how it does so is open (Section~\ref{sec:lawopen}). The electron's calculations are published with this version, in the repository's electron folder.
 
 \medskip
 \noindent
@@ -1719,20 +1731,18 @@ of thinking.
 
 \subsection*{What would kill it}
 
-What would end the framework as written, named so that a reader does not have
-to hunt for them; each is open, and leaves this list once settled
-(Section~\ref{sec:killopen}). They are in the order they are being worked on,
-the likeliest to end the framework first and accounting for dependencies between
-items.
+The Ocean must give every hard measurement science already has, and any one it
+misses ends it. What follows could end the framework outright and can be worked
+on now, named so that a reader does not have to hunt for it. Each entry leaves
+this list once settled (Section~\ref{sec:killopen}). The first is the next to be
+worked.
 
 \noindent
-\textbf{The measured vacuum.} What looks like empty space has already been
-measured doing things. It screens electric charge, it scatters light off light, and in very
-strong magnetic fields it splits light by polarization, as a crystal does.
-Standard physics predicts these effects by other means, in some cases to many
-decimal places. If the Ocean is real, these are its properties, and it must
-reproduce the same numbers. Agreement would be strong support. Any disagreement
-would be fatal.
+\textbf{The light elements.} In the first minutes of a beat the hot Ocean made
+deuterium and helium. How much of each was left depends on how fast the Ocean
+was expanding, and both amounts are measured. The Ocean has an expansion of its
+own, and what that expansion leaves has not been worked out. If it does not come
+out at the measured amounts, the framework is wrong.
 
 \noindent
 \textbf{The scale gap.} For the Ocean to explain galactic rotation it must be
@@ -1779,14 +1789,7 @@ property of the medium's state rather than a setting with no reason behind it.
 How much of it can be lent, about one part in forty-four, is read from the
 limit's measured value, not derived. Until it is derived, the gap stays on this list.
 
-\noindent
-\textbf{The settled Ocean's pressure.} The settled Ocean's pressure is the
-negative of its energy, $w = -1$, for as long as the builds supply its flow, and
-can only rise above $-1$ as the supply runs down. DESI prefers an evolution that
-crosses $-1$ (Section~\ref{sec:withinbeat}). Fitted directly to the same
-distances and to supernovae, the shape the Ocean allows, which never crosses,
-does about as well with one number fewer. If the crossing is confirmed, the
-framework as written is wrong.
+
 
 \medskip
 \noindent
@@ -1894,7 +1897,10 @@ re-makes it, shifting. Travel is measured by the group velocity of the
 excitation relative to $u^{\mu}$, and is limited by the local carrying speed.
 \item[State] The complete configuration of the Ocean at the finest scale: its
 amount and phase, its flow and circulation, and the re-made state. What physics
-calls information.
+calls information. A pattern's fine-grained state is what each reclaiming has
+handed forward to the next build for the whole of the pattern's existence, less
+its surroundings (its re-made state) and the energy, net circulation and charge
+it carries; it is part of the Ocean's one state, never separate from it.
 \item[Pattern] The form of an excitation: organized structure recognizable at
 some scale, such as the shape of a whirlpool or the profile of a wave. Patterns
 can be scrambled; the state is not destroyed.
@@ -1952,9 +1958,7 @@ forward from one moment to the next by the rebuild
 (Sections~\ref{sec:preservation} and~\ref{sec:buildreclaim}). Its forms: the plexus's running, its own waves down to the dent's width, vast in all, which carries the rulers and clocks, does not gravitate and is not counted in the load, since it is already in every build, the settled Ocean's included, and the load is what is built above it (Section~\ref{sec:lawrules}); the flow's energy, kept up by the builds, on which nothing but the plexus draws, through the dynamo; through the fast expansion that follows a beat's first builds, the energy the build keeps in the Ocean's amount $\rho$ held at the top of its potential, $\lambda v^{4}/4 = \varepsilon_{c}$ per volume (Equation~\eqref{eq:grip}), which counts in
 the share as the flow's energy does (Section~\ref{sec:beatbegins}); what is built, a pattern's energy gathered and
 circulating in place, which measurement reads as mass; the load, the energy to
-be rebuilt at a place, which slows the making of time there; the loan, what a
-build borrows from the Ocean next to it, positive Ocean energy which holding
-resists; and between beats the gas of light and then the normal fluid, which
+be rebuilt at a place, which slows the making of time there; the loan, what a build borrows from the Ocean next to it, positive Ocean energy which holding resists; and between beats the gas of light and then the normal fluid, which
 hold all of the beat's energy. The dent is not energy. It tunes the dynamo, whose field
 sets the lowest energy of each kind of pattern, as fingers squeezing the end
 of a hose shape the spray without being water (Section~\ref{sec:lawrules}); the
@@ -2548,7 +2552,7 @@ goes on growing, until nothing gathered is left and the drive runs out
 $w$ below $-1$: the build builds settled Ocean and no more, so nothing fills it beyond what the build keeps, and with its amount held at $v$ the settled Ocean has none
 of the extra freedoms the survey's authors name for a crossing \cite{desi2025}.
 If the crossing is confirmed, the framework as written is wrong
-(Section~\ref{sec:killopen}).
+(Section~\ref{sec:lawopen}).
 
 \paragraph{The shape, against the measured distances.} With one number, how
 much drive a given amount of what is gathered gives, the candidate fixes the
@@ -3809,9 +3813,7 @@ outside and the Ocean's horizon is set by a gradient of state, with the settled
 Ocean falling freely through it.
 
 \paragraph{Black holes recycle; they do not drain.}
-A black hole is not a passage to anywhere else; there is nowhere else. It
-returns energy to the Ocean and keeps no structure. Most of the return happens
-outside the horizon and early. Accretion converts about $6$ percent of
+A black hole is not a passage to anywhere else; there is nowhere else. It returns energy to the Ocean and keeps no structure. Part of the return happens outside the horizon and early. Accretion converts about $6$ percent of
 infalling rest mass into radiation for a non-rotating black hole and up to about
 $40$ percent for a rapidly rotating one, against $0.7$ percent for nuclear
 fusion. A magnetic field threading a spinning hole can draw off its rotational
@@ -3948,11 +3950,11 @@ the theory fails. The Ocean's resistance to compression ($\lambda > 0$,
 Section~\ref{sec:defocusing}) cannot turn the inward flow around once it is
 inside the point of no return; a loosening of the Ocean's grip under extreme
 compression can (Section~\ref{sec:edge}), stopping the fall short of a point and
-turning it around $28$ seconds after the crossing, on the clock of a traveler falling in from rest far away, for Sagittarius~A*. What flows through is the state. It leaves with the black hole's energy at the edge, as Hawking radiation (Section~\ref{sec:blackholes}), slowly enough to fit everything observed of black holes. \textbf{[Open]} How what leaves at the edge carries the state that has passed through the core is not yet derived. Separately, each kind's lowest energy is set by the
+turning it around $28$ seconds after the crossing, on the clock of a traveler falling in from rest far away, for Sagittarius~A*. What flows through is the state, which never leaves the Ocean. It becomes readable again outside the hole as the black hole's energy leaves at the edge, as Hawking radiation (Section~\ref{sec:blackholes}), slowly enough to fit everything observed of black holes. Separately, each kind's lowest energy is set by the
 dynamo's field where the pattern is (Section~\ref{sec:threshold}): if the
 core's state weakens that field, the traveler's confined patterns are no longer
 held there and dissolve into coherent waves rather than being crushed. Whether
-compression strengthens or weakens it is not known.
+compression strengthens or weakens it is not known. \textbf{[Open]} How the state that has passed through the core becomes readable again through what leaves at the edge is not yet derived.
 
 \paragraph{In the rebuild's terms.} \textbf{[Framework]} At every moment the
 traveler is reclaimed and rebuilt (Section~\ref{sec:rebuild}). Falling, the
@@ -4366,24 +4368,7 @@ reading, and not a second causal speed; its two readings, the same on the spot
 and varying from afar, are separated there. The plexus's frame law gives the
 geometry's law, Einstein's form in full, and the plexus's own waves give that
 law (Section~\ref{sec:plexuslaw}).
-\item \textbf{The vacuum is already measured.} In quantum electrodynamics,
-vacuum polarization screens every charge out to the electron's reduced Compton
-wavelength, $386$~femtometers, and contributes measurably to the Lamb shift and
-to the electron's anomalous magnetic moment, in agreement with theory to many
-significant figures. The vacuum also behaves as a nonlinear optical medium.
-Light-by-light scattering, forbidden in classical electrodynamics, has been
-observed in ultra-peripheral heavy-ion collisions \cite{atlas2017}, and the
-strong linear polarization of optical light from the neutron star
-RX~J1856.5$-$3754 is evidence for vacuum birefringence in a strong magnetic
-field \cite{mignani2017}. The Casimir effect is measured. In this framework
-these are responses of the plexus, the waves light travels on, and of the
-electron's pattern on it (Section~\ref{sec:lawrules}); they are not responses
-of the Ocean's own amount at its healing length, which lies near the Planck
-length. The plexus law gives light and the electron the form of the laws that
-quantum electrodynamics quantizes (Section~\ref{sec:plexuslaw}), so these
-effects follow in form. Reproducing them quantitatively needs the strength of
-charge, which is not derived; until it is, they stand as an obligation of the
-same order as the measurements.
+\item \textbf{The vacuum is already measured.} In quantum electrodynamics, vacuum polarization screens every charge out to the electron's reduced Compton wavelength, $386$~femtometers, and contributes measurably to the Lamb shift and to the electron's anomalous magnetic moment, in agreement with theory to many significant figures. The vacuum also behaves as a nonlinear optical medium. Light-by-light scattering, forbidden in classical electrodynamics, has been observed in ultra-peripheral heavy-ion collisions \cite{atlas2019}, and the strong linear polarization of optical light from the neutron star RX~J1856.5$-$3754 is evidence for vacuum birefringence in a strong magnetic field \cite{mignani2017}. The Casimir effect is measured. In this framework these are the electron and light, made together in the build at each place (Section~\ref{sec:electronlight}); they are not responses of the Ocean's own amount at its healing length, which lies near the Planck length. The screening is the weakening of light's books with distance that the plexus law gives (Section~\ref{sec:plexuslaw}, item 3). The Casimir force belongs to the plexus's own waves (item 7); the step from them to the force between two plates is open (Section~\ref{sec:lawopen}). The strength of charge is taken from one measurement, as the Ocean's capacity is read from $G$. With it, the electron's magnet and light-by-light scattering are worked from the framework's own laws and set beside their measurements (Section~\ref{sec:electronlight}).
 \item \textbf{Antimatter is measured.} Every charged localized excitation has
 an antimatter partner, observed directly: the positron \cite{anderson1933}, the
 antiproton and antineutron, antinuclei up to antihelium-4, and bound
@@ -5196,12 +5181,10 @@ shows they must \cite{archibald2018}.
 
 \paragraph{The return, seen from afar.} On a falling clock the turnaround is
 quick. Outward travel is cut off at the point of no return, so nothing travels
-back out of the core. What passes through the core is the state, and it leaves
-with the black hole's energy at the edge, as Hawking radiation
+back out of the core. What passes through the core is the state, and it becomes readable again outside the hole as the black hole's energy leaves at the edge, as Hawking radiation
 (Section~\ref{sec:blackholes}): over about $10^{67}$ years for one solar mass and
 longer for any larger, while black holes of a few solar masses are seen merging
-after billions of years. How what leaves at the edge carries the state that has
-passed through the core is not yet derived.
+after billions of years. How the state that has passed through the core becomes readable again through what leaves at the edge is not yet derived.
 
 \subsection{What the Ocean must be made of}
 \label{sec:substrate}
@@ -5256,9 +5239,7 @@ the only side that makes anything.
 \item \emph{Reclaiming} takes the pattern just made back down: three arrows and
 a right twist. It makes nothing; it only takes away.
 \end{itemize}
-There is one kind of build. What distinguishes one pattern from another is not
-a second kind of build but which of the plexus's waves the build is made on
-(Section~\ref{sec:lawrules}). Nothing in the Ocean switches. Every change, a
+There is one kind of build. What distinguishes one pattern from another is not a second kind of build but which of the plexus's waves the build is made on (Section~\ref{sec:lawrules}). At each place there is one build: it rebuilds the plexus there as a whole, every kind of its waves together, and connects that place to the plexus beyond. Every pattern at a place is made in that one build, on its own kind of wave: a pattern followed as the point at which it exchanges energy, momentum and charge (Section~\ref{sec:consequences}) is made in the one build at its place, and its kind's field, taken across the whole Ocean, is built in every build. A pattern's build, below, is the part of a build that makes the pattern. Nothing in the Ocean switches. Every change, a
 decay included, is a reclaiming of what was and a building of something else,
 with the books balanced. The energy the reclaiming takes down is handed forward
 to the build, which is why a pattern carries straight through from one moment
@@ -5405,12 +5386,7 @@ books balance overall; the present holds the builds. We see more matter in the
 present because the antimatter is always in the past we cannot see. In every
 rebuild the build is in front and its reclaiming, attached, behind it, so where
 building begins, it begins with matter.
-\item \emph{Visible antimatter.} When energy alone starts a build and a
-reclaiming that do not belong to each other (pair creation, which needs twice
-the lowest energy of the kind made), the reclaiming has no build to meet. It
-travels through the present, where it is seen, until it meets a build of its
-kind; the two balance off, and the energy returns to light. Hidden antimatter
-met its own build; visible antimatter did not.
+\item \emph{Visible antimatter.} When energy alone starts a build and a reclaiming that do not belong to each other (pair creation, which needs twice the lowest energy of the kind made), the reclaiming has no build to meet. It travels through the present, where it is seen, until it meets a build of its kind; the two balance off, and the energy returns to light. Hidden antimatter met its own build; visible antimatter did not. Within a rebuild, such a pair can also open with less than that energy, the build's loan covering what it lacks; it closes again before the rebuild ends, the loan is returned, and nothing is seen (Section~\ref{sec:electronlight}).
 \item \emph{Not told apart by rotation.} A localized excitation and its
 antimatter partner are the same pattern, built and reclaimed. Rotation acts on
 the three arrows' directions in space, not on whether time is being made or
@@ -5888,6 +5864,99 @@ searches must see it. If the empty setting were built, it would not occur.
 Section~\ref{sec:predictions} gathers this with the framework's other
 predictions.
 
+\subsection{The electron and light}
+\label{sec:electronlight}
+
+The build at a place rebuilds the plexus there as a whole, every kind of its
+waves together, and connects the place to the plexus beyond
+(Section~\ref{sec:buildreclaim}). An electron is a pattern made in that one
+build, on its own kind of wave, and the light at its place is made in it too.
+Other work puts some of what is measured down to empty space. There is no empty
+space: in this framework those measurements are of the electron and light, made
+together.
+
+\paragraph{The magnet from the two laws.} The plexus law gives the electron as
+a half-angle wave whose two hands are joined by its lowest energy, and light as
+a twist-only sideways wave keeping charge's books
+(Section~\ref{sec:plexuslaw}, items 2 and 5). With these alone, an electron at
+rest in a weak, even magnetic field turns its magnet at exactly the rate at
+which it circles: their ratio, $g/2$, is $1$. The measured ratio is larger,
+$g/2 = 1.001\,159\,652\,180\,59(13)$ \cite{fan2023}.
+
+\paragraph{Changes inside the rebuild.} \textbf{[Candidate]} Every change is a
+reclaiming of what was and a building of something else, with the books
+balanced (Section~\ref{sec:buildreclaim}). A free electron cannot lay down
+light that leaves: with its energy and motion handed forward, it would need
+more than it carries. Within the one build at its place, the electron's build
+lays light down, and that light is then made by a second build, its own, while
+the electron's build goes on; the electron takes the light up again before it
+leaves. From when the light is laid down until it is taken up again, the two
+builds need more than the electron carries, and borrow the rest from the Ocean
+next to them, as every pattern's build does; the loan is returned when the
+light is taken up. Each build still meets its own reclaiming exactly
+(Section~\ref{sec:earthrebuild}, step 4). In the same way, the light at the electron's place can open into a build and a reclaiming of a charged kind, the electron's above all, that do not belong together,
+below the energy a pair needs to be seen, and close again, the loan covering
+it (Section~\ref{sec:antimatter}).
+
+\paragraph{The same step every time.} Light can be laid down again before it is
+taken up, any number of times. There is one kind of build (Section~\ref{sec:buildreclaim}). Light already laid down is among the waves present, and the loan grows with it, but the law by which the electron's build lays light down is the same. So a build takes the same step every time. Only the loan differs, and the loan is part of the step. No other kind of step can enter. The electron's law is
+the half-angle wave alone and light's is the twist alone, so the magnet has no
+number of its own to be set; and what light does to the electron's energy and to
+its charge is already in the measured values of both. Light opening into a pair
+follows the same rule: to keep charge's books and pick out no frame it can only
+act as light does, with the pair's energy added to the loan. The sum is then the
+one quantum electrodynamics has worked for these same two laws. Light laid down
+once, light opening into a pair and light laid down twice were worked here from
+the framework's laws and equal the published values; for light laid down three,
+four and five times the published sums are used \cite{codata2022,volkov2024}.
+
+\paragraph{The electron's magnet.} The strength of charge is taken from one
+measurement, the recoil of rubidium atoms, $1/137.035\,999\,206$
+\cite{morel2020}. Light laid down once gives $g/2 = 1.001\,161\,410$. With light
+opening into a pair and light laid down twice it is $1.001\,159\,637$, and with
+three to five times $1.001\,159\,652\,178\,47$. Of that, $0.000\,000\,000\,002\,75$ is light opening into pairs of the muon's and tau's kinds, taken from the published sums with those kinds' measured energies. The strong and weak carriers add
+$0.000\,000\,000\,001\,72$; the strong carriers' part is read from other
+measurements, not worked \cite{codata2022}. The result is
+$g/2 = 1.001\,159\,652\,180\,20(9)$, against the measured
+$1.001\,159\,652\,180\,59(13)$: apart by $4$ parts in $10^{13}$, $2.4$ times the
+combined error. With the strength of charge from cesium's recoil instead
+\cite{parker2018} it is $1.001\,159\,652\,181\,55(23)$, apart by $3.6$ times the
+combined error on the other side. The two recoil measurements disagree with each
+other by more than either result misses, so for now the magnet cannot be tested
+more finely than about one part in $10^{12}$.
+
+\paragraph{Light off light.} Two lights that meet can open into a build and a
+reclaiming of a charged kind that do not belong together, and close again as two
+lights going other ways. This was worked from the same two laws, with every
+charged kind of the three families, and with the light that two lead nuclei
+carry as they pass taken from the nuclei's measured charge. It gives $79$
+nanobarns where ATLAS measures $120 \pm 22$ \cite{atlas2021}, apart by $1.9$ of
+the measurement's errors, and $95$ where CMS measures $107 \pm 27$
+\cite{cms2025}, apart by $0.4$. Left out are the weak carriers, which need more
+energy than nearly all of this light has, and corrections of one to three
+percent.
+
+\paragraph{What the agreement says.} Both results equal quantum
+electrodynamics', because the laws and the step are the same. They test the
+rebuild's account of the electron and light; they cannot tell it from quantum
+electrodynamics.
+
+\paragraph{The loan and the dent.} Light's waves stop at the dent's width,
+each place in its own rest frame (Section~\ref{sec:plexuslaw}, item 7). The
+electron's loan is then about $95$~keV, $0.19$ of its own energy, and finite
+only because the waves stop there; it would be $91$~keV if a dent cost ten times less and $99$~keV if it cost ten times more. Summing light's in-between
+there uses quantum electrodynamics' form, which changes the loan by about one
+percent. Where the waves stop changes the magnet by less than $10^{-48}$.
+
+\paragraph{What else the Ocean has.} Nothing else in the framework reaches the
+electron's magnet at the measured precision, $1.3 \times 10^{-13}$: gravity's
+own share, about $3 \times 10^{-46}$; the amount's ripple at the dent, about
+$3 \times 10^{-49}$; the Earth's load, which slows both rates alike; a build against its own reclaiming, below $10^{-45}$. The plexus's own waves at the electron's place are the state the one build makes there, and are counted once. Departures act on matter through the load, which
+slows both rates alike; that this is all they do is open
+(Section~\ref{sec:program}, \emph{Hearing the medium}). The account of the
+process is Appendix~\ref{sec:electronrebuild}. The calculations are published
+with this version, in the repository's electron folder.
+
 % =========================================================================
 \section{Open Items}
 \label{sec:open}
@@ -5901,22 +5970,17 @@ Section~\ref{sec:related}.
 \subsection{What would kill it}
 \label{sec:killopen}
 
-Each of these could end the framework as written. Each is open; when one is
-settled it leaves this list, and anything found that could end the framework
-joins it. They are in the order they are being worked on, the likeliest to end
-the framework first and accounting for dependencies between items. The work is
-set out in Section~\ref{sec:program}.
+The Ocean must give every hard measurement science already has, and any one it misses ends it. This list holds what could end the framework outright and can be worked on now. What is otherwise solved and only remains to be derived is in Section~\ref{sec:lawopen}, with everything else that is open. What waits on measurements others have still to make is there or in the predictions (Section~\ref{sec:predictions}). Where a failure would end the framework or show it wrong, the entry says so. When an item is settled it leaves this list, and anything found that could end the framework joins it. Two items are on it now; the first is the next to be worked. The work is set out in Section~\ref{sec:program}.
 \begin{itemize}
-\item \textbf{The measured vacuum.} \emph{Open:} the plexus's share in the
-vacuum's measured effects. \emph{To do:} compute its contribution to vacuum
-polarization, and so to the Lamb shift and the electron's anomalous magnetic
-moment, to light-by-light scattering, to vacuum birefringence and to the Casimir
-force; this needs the strength of the field the dynamo sustains. \emph{Settled
-by:} calculation, then comparison with existing measurements: the Lamb shift and
-the electron's magnetic moment, light-by-light scattering seen by ATLAS at
-CERN's Large Hadron Collider \cite{atlas2017}, vacuum birefringence seen near a
-neutron star \cite{mignani2017}, and laboratory Casimir measurements.
-\emph{Fails if} any of them disagrees with measurement.
+
+\item \textbf{The light elements.} \emph{Open:} the deuterium and helium the
+Ocean's own expansion leaves in the first minutes. Until it is worked, the paper
+takes the amount of ordinary matter from the standard account's calculation of
+them (Section~\ref{sec:withinbeat}). \emph{To do:} compute the expansion in the
+first minutes from the Ocean's own expansion history, and the deuterium and
+helium it leaves. \emph{Settled by:} calculation, then comparison with their
+measured amounts. \emph{Fails if} either disagrees with measurement.
+
 \item \textbf{The scale gap.} \emph{Open:} how much Ocean can be lent at a place,
 set by the flow's energy through the plexus, about one part in forty-four of that
 energy, which sets the limit $g_{\dagger}$ and its closeness to
@@ -5925,17 +5989,7 @@ eddy, and what sets its size. Real galaxies fitted one by one share one limit
 (Section~\ref{sec:galactic}). \emph{To do:} derive the limit from the candidate,
 the energy of the Ocean's flow acting through the plexus. \emph{Settled by:}
 calculation. \emph{Fails if} the limit cannot come from the Ocean.
-\item \textbf{The settled Ocean's pressure.} \emph{Open:} whether the expansion's
-$w$ crosses $-1$, as DESI's formula for dark energy prefers at about $3$ to
-$4\sigma$ \cite{desi2025}. \emph{To do:} the settled Ocean holds $w = -1$ while the
-builds supply its flow, and $w$ can only rise above $-1$ as the supply runs
-down; compare that shape directly with the measured distances, not through a
-fitted form. With DESI's second release and three supernova samples it fits
-about as well as the survey's form, with one number fewer, and needs no crossing
-(Section~\ref{sec:withinbeat}); repeat with later releases, and with DESI's ruler set by the
-distance sound traveled in the early beat, rather than left free. \emph{Settled by:} measurement,
-DESI's later releases with the microwave background and supernovae.
-\emph{Fails if} a crossing of $w = -1$ is confirmed.
+
 \end{itemize}
 
 \subsection{What else is open}
@@ -6049,7 +6103,9 @@ item~\ref{open:hierarchy}); and what departures do where the settled Ocean's
 fall lines meet (Section~\ref{sec:lawrules}).
 \item \emph{Energy's books across expansion.} That what the build supplies balances what lengthening waves give up (Section~\ref{sec:waveenergy}); and how the beat's energy, which the first build puts into the plexus, holds the amount at the top through the fast expansion while the Ocean grows by more than sixty factors of $e$, what form it has in the plexus then, how it becomes light when the expansion ends, and what of it is left (Section~\ref{sec:beatbegins}).
 \item \emph{A black hole's capacity for state.} Why it goes as the horizon's area rather than the volume, and any infall asymmetry for a black hole traveling relative to the Ocean (Section~\ref{sec:blackholes}).
-\item \emph{The light elements.} The deuterium and helium the Ocean's own expansion history leaves in the first minutes (Section~\ref{sec:program}).
+\item \emph{Screening against measurement.} The weakening of light's books with distance (Section~\ref{sec:plexuslaw}, item 3), set beside the measured strength of charge from far off to the energy of the $Z$.
+\item \emph{The Casimir force.} The step from the plexus's own waves (Section~\ref{sec:plexuslaw}, item 7) to the force between two uncharged plates. The measured force then gives the size of the proportion between a wave's energy and its frequency, so it is a reading and not a test.
+\item \emph{The settled Ocean's pressure.} The law gives $w = -1$ while the builds supply the settled Ocean's flow, and $w$ can only rise above $-1$ as the supply runs down (Sections~\ref{sec:lawrules} and~\ref{sec:withinbeat}). DESI's formula for dark energy prefers a crossing of $-1$ at about $3$ to $4\sigma$ \cite{desi2025}; fitted directly to DESI's second release and three supernova samples, the Ocean's shape does about as well with one number fewer and needs no crossing. Open: the same comparison with later releases, and with DESI's ruler set by the distance sound traveled in the early beat, rather than left free. A confirmed crossing would show the framework as written is wrong.
 \item \emph{The beat's constant.} How the dent tunes the dynamo so that the electron's mass is fixed for the beat, and what sets the tuning for the next beat (Section~\ref{sec:consequences}).
 \item \emph{Antimatter's charge.} Deriving from the rebuild the opposite electric charge the reclaiming carries (Section~\ref{sec:antimatter}).
 \item \emph{Focusing states.} Whether the full potential admits states that welcome compression rather than resist it (Section~\ref{sec:defocusing}).
@@ -6057,7 +6113,7 @@ fall lines meet (Section~\ref{sec:lawrules}).
 where in General Relativity what falls in piles up without limit; what the
 rebuild does there, and the region within it, toward the ring where General Relativity fails, belongs
 with the core (Section~\ref{sec:framedrag}).
-\item \emph{A black hole's core.} How what leaves at the edge as Hawking radiation carries the state that has passed through the core; and whether compression strengthens or weakens
+\item \emph{A black hole's core.} How the state that has passed through the core becomes readable again outside the hole through what leaves at the edge as Hawking radiation; and whether compression strengthens or weakens
 the field the dynamo sustains there (Sections~\ref{sec:traveller} and~\ref{sec:edge}).
 \item \emph{The couplings in $C$.} How the Ocean's amount and phase couple to the
 re-made state that carries the geometry, to the dissipative stress, including
@@ -6168,9 +6224,9 @@ one rare change.
 \label{sec:program}
 
 The items are in dependency order: each group needs the groups before it, and
-the items within a group can be worked on side by side. Items marked
-\emph{(decisive)} could end the framework as written; they are gathered, with
-what each needs, in Section~\ref{sec:killopen}. The framework's predictions are
+the items within a group can be worked on side by side. The items marked
+\emph{(decisive)} could end the framework as written; what each needs is in
+Section~\ref{sec:killopen}, in the order they are worked. The framework's predictions are
 in Section~\ref{sec:predictions}.
 
 \paragraph{0. What the Ocean is made of.}
@@ -6278,14 +6334,7 @@ $386$~femtometers, which is the electron's own localization length, set by the
 dynamo (Section~\ref{sec:threshold}). Derive the electron's
 $0.511\,\mathrm{MeV}$, and each kind's lowest energy, from the field the dynamo
 sustains and the dent's tuning of it.
-\item \textbf{The measured vacuum} \emph{(decisive)}. Its strengths
-would also fix the strength of the field the dynamo sustains, separately from
-the dent that tunes it. Compute the plexus's contribution to vacuum
-polarization, and
-hence to the Lamb shift and the anomalous magnetic moment, together with
-light-by-light scattering, vacuum birefringence and the Casimir force, and
-compare with quantum electrodynamics and with measurement
-(deficiency~(3) of Section~\ref{sec:related}).
+\item \textbf{Light and the electron.} The electron's magnet and light off light are worked (Section~\ref{sec:electronlight}). Set the weakening of charge with distance beside its measured strength, and derive the Casimir force from the plexus's own waves (Section~\ref{sec:lawopen}; deficiency~(3) of Section~\ref{sec:related}). Compare the electron's magnet again when the two measurements of the strength of charge agree. Confirm that nothing the Ocean has beyond the changes of Section~\ref{sec:electronlight} reaches the electron at the measured precision; departures are the one not yet confirmed (\emph{Hearing the medium}, below).
 \item \textbf{The beat's constant.} Determine how the dent tunes the dynamo so
 that the electron's mass is fixed for the beat while the flow that powers it
 falls (Section~\ref{sec:threshold}, Consequences), and what at a beat
@@ -6343,7 +6392,7 @@ regularity: stiffness cannot do it, and the candidate is the loosening grip of
 Section~\ref{sec:edge}, the part of the capacity not already drawn
 (Equation~\eqref{eq:grip}); derive that rule from the Ocean's law, as the correction to
 the stress given there, and show that
-it acts at the core of a black hole as at the end of a beat's contraction. Calculate the turnaround at the core, and derive how what leaves at the edge carries the state that has passed through it (Section~\ref{sec:edge}).
+it acts at the core of a black hole as at the end of a beat's contraction. Calculate the turnaround at the core, and derive how the state that has passed through it becomes readable again outside the hole through what leaves at the edge (Section~\ref{sec:edge}).
 \item \textbf{The scale gap} \emph{(decisive)}. Resolve or explain the hierarchy between the kiloparsecs across which galactic effects act and the Ocean's own scale, the
 width of a dent near the Planck length; and its twin, the electron's lowest
 energy nearly $10^{23}$ below the dent. The candidate route of
@@ -6427,7 +6476,7 @@ no longer be supplied, with $\rho$ as what resets at the transition (Section~\re
 contraction around is the loosening grip of the black-hole item (above,
 Equation~\eqref{eq:grip}; Appendix~\ref{sec:beatrebuild}).
 \item \textbf{The acoustic peaks.} Derive how much energy departures carry from the hot early beat onward, which each place's first build sets where the supply does not quite cancel the current it starts (Section~\ref{sec:beatbegins}), and the size of the density differences from which the peaks grow, which is set by the press's strength $\Gamma$, about $3 \times 10^{-8}$ for the measured size (Section~\ref{sec:beatbegins}). Derive $\Gamma$ from the strength of the flow's press on the dent against the Ocean's resistance at the dent's width (the dynamo's output, above). Their slope is derived (Section~\ref{sec:beatbegins}). With the amount the measured distances and the peaks' heights read, the microwave background's spectrum and the baryon acoustic scale come out as measured (Section~\ref{sec:withinbeat}); a derived amount must land there.
-\item \textbf{The settled Ocean's pressure} \emph{(decisive)}. Compare $w = -1$
+\item \textbf{The settled Ocean's pressure.} Compare $w = -1$
 until the shortfall begins and above it after, never below $-1$, directly with
 the measured distances, as Section~\ref{sec:withinbeat} does for DESI's second
 release and three supernova samples; repeat with later releases, and with DESI's ruler set by the
@@ -6435,7 +6484,7 @@ distance sound traveled in the early beat, rather than left free.
 \item \textbf{The growth of structure.} From the density differences the build leaves (Section~\ref{sec:beatbegins}), follow how structure grows: the clustering of matter on large scales,
 lensing by it, and where and when galaxies form, against galaxy surveys and the
 earliest galaxies seen.
-\item \textbf{The light elements.} With the Ocean's own expansion history,
+\item \textbf{The light elements} \emph{(decisive)}. With the Ocean's own expansion history,
 compute the
 expansion in the first minutes and the deuterium and helium it leaves, against
 their measured amounts.
@@ -6519,7 +6568,7 @@ the relevant limits and demonstrating quantitative agreement with observations.
 
 
 % =========================================================================
-@@APPENDIX_A@@@@APPENDIX_B@@@@APPENDIX_C@@% =========================================================================
+@@APPENDIX_A@@@@APPENDIX_B@@@@APPENDIX_C@@@@APPENDIX_D@@% =========================================================================
 \begin{thebibliography}{99}
 \footnotesize
 
@@ -6919,10 +6968,8 @@ dissipative relativistic fluid theories}, Phys. Rev. D \textbf{31}, 725 (1985).
 W.~Israel and J.~M. Stewart, \emph{Transient relativistic thermodynamics and
 kinetic theory}, Annals of Physics \textbf{118}, 341 (1979).
 
-\bibitem{atlas2017}
-ATLAS Collaboration, \emph{Evidence for light-by-light scattering in heavy-ion
-collisions with the ATLAS detector at the LHC}, Nature Phys. \textbf{13}, 852
-(2017); doi:10.1038/nphys4208; arXiv:1702.01625.
+\bibitem{atlas2019}
+ATLAS Collaboration, \emph{Observation of light-by-light scattering in ultraperipheral Pb+Pb collisions with the ATLAS detector}, Phys. Rev. Lett. \textbf{123}, 052001 (2019); doi:10.1103/PhysRevLett.123.052001; arXiv:1904.03536.
 
 \bibitem{mignani2017}
 R.~P. Mignani, V.~Testa, D.~Gonz\'alez Caniulef, R.~Taverna, R.~Turolla,
@@ -7144,6 +7191,27 @@ arXiv:2402.06009.
 S.~Abe \emph{et al.} (KamLAND-Zen Collaboration), \emph{Search for Majorana
 neutrinos with the complete KamLAND-Zen dataset}, Phys. Rev. Lett. \textbf{135},
 262501 (2025); doi:10.1103/jkf6-48j8; arXiv:2406.11438.
+
+\bibitem{fan2023}
+X.~Fan, T.~G. Myers, B.~A.~D. Sukra and G.~Gabrielse, \emph{Measurement of the electron magnetic moment}, Phys. Rev. Lett. \textbf{130}, 071801 (2023); arXiv:2209.13084.
+
+\bibitem{codata2022}
+P.~J. Mohr, D.~B. Newell, B.~N. Taylor and E.~Tiesinga, \emph{CODATA recommended values of the fundamental physical constants: 2022}, Rev. Mod. Phys. \textbf{97}, 025002 (2025); arXiv:2409.03787.
+
+\bibitem{volkov2024}
+S.~Volkov, \emph{Calculation of the total 10th order QED contribution to the electron magnetic moment}, Phys. Rev. D \textbf{110}, 036001 (2024); arXiv:2404.00649.
+
+\bibitem{morel2020}
+L.~Morel, Z.~Yao, P.~Clad\'e and S.~Guellati-Kh\'elifa, \emph{Determination of the fine-structure constant with an accuracy of 81 parts per trillion}, Nature \textbf{588}, 61 (2020); doi:10.1038/s41586-020-2964-7.
+
+\bibitem{parker2018}
+R.~H. Parker, C.~Yu, W.~Zhong, B.~Estey and H.~M\"uller, \emph{Measurement of the fine-structure constant as a test of the Standard Model}, Science \textbf{360}, 191 (2018); doi:10.1126/science.aap7706; arXiv:1812.04130.
+
+\bibitem{atlas2021}
+ATLAS Collaboration, \emph{Measurement of light-by-light scattering and search for axion-like particles with 2.2~nb$^{-1}$ of Pb+Pb data with the ATLAS detector}, J. High Energy Phys. \textbf{03}, 243 (2021); arXiv:2008.05355.
+
+\bibitem{cms2025}
+CMS Collaboration, \emph{Measurement of light-by-light scattering and the Breit--Wheeler process, and search for axion-like particles in ultraperipheral PbPb collisions at $\sqrt{s_{NN}} = 5.02$~TeV}, J. High Energy Phys. \textbf{08}, 006 (2025); arXiv:2412.15413.
 
 \bibitem{tully2014}
 R.~B. Tully, H.~Courtois, Y.~Hoffman and D.~Pomar\`ede, \emph{The Laniakea
@@ -7475,6 +7543,165 @@ next beat's settings match this one's.
 
 """
 
+APPENDIX_D = r"""\clearpage
+\section{The Rebuild of One Electron}\label{sec:electronrebuild}
+
+\paragraph{Purpose and scope.} Section~\ref{sec:earthrebuild} follows the
+rebuild of the Earth, a body of $4\times 10^{51}$ confined patterns;
+Appendices~\ref{sec:holerebuild}, \ref{sec:eddyrebuild}
+and~\ref{sec:beatrebuild} follow a spinning black hole, the Milky Way's eddy
+and the change of beat. This appendix follows the smallest: one electron, alone
+and at rest in a weak, even magnetic field, as in the trap where its magnet is
+measured \cite{fan2023}. It gathers the rebuild of Section~\ref{sec:rebuild},
+the plexus law of Section~\ref{sec:plexuslaw} and the electron and light of
+Section~\ref{sec:electronlight} into one account. The numbers it rests on are
+worked in Section~\ref{sec:electronlight}.
+
+\subsection{The setting}
+
+The electron is at the Earth's surface, where the share is
+$1.39\times 10^{-9}$, which sets how fast clocks run there
+(Section~\ref{sec:earthrebuild}, step 7). Everything below is described on the
+spot, where the one speed is measured with the same value for the electron's
+circulation, for light and for the record, because the instruments are
+patterns of the same Ocean (Section~\ref{sec:onespeed}).
+
+\paragraph{What the electron is.} Not a second substance: the framework
+admits none, and matter is the localized population of the one medium. The
+electron is one localized excitation of it, a confined pattern on its own kind
+of plexus wave: a half-angle wave on the plexus's frame, returning to itself
+only after two full turns, its two hands joined (Section~\ref{sec:plexuslaw},
+item 5). It appears point-like because it exchanges energy, momentum and charge
+in whole units and at a single point, which needs no smallness
+(Section~\ref{sec:consequences}). This account follows it as that point, built
+in the one build at its place; taken as its kind's field across the whole
+Ocean, it is built in every build. It is one case of the rule, not an
+exception to it.
+Its lowest energy, $0.511$~MeV, is its reading strength, about
+$3\times 10^{-6}$, times the field the dynamo sustains, $246.22$~GeV, over
+$\sqrt{2}$; both are taken from measurement. Its charge is $-1$. Its
+localization length, $386$~fm, is a threshold, not a size.
+
+\paragraph{How often it is rebuilt.} Once per rhythm, set by its lowest
+energy: $1.236\times 10^{20}$ times a second on a clock beside it, anywhere in
+the ordinary state, since that clock is made by the same rebuild. Other clocks
+count fewer: by $7.0\times 10^{-10}$ a far clock, with the electron at the
+Earth's surface; by $2.1\times 10^{-6}$ with it at the Sun's; by
+$4.9\times 10^{-9}$ a clock it passes as it travels with the Earth round the
+Sun. The measured magnet does not depend on any of these. It is the ratio of
+two of the electron's own rates, the turning of its magnet against its
+circling, and gravity and travel slow both alike.
+
+\subsection{The rebuild of one electron}
+
+The steps are an order of description at one moment, not of ticks.
+
+\begin{enumerate}
+\setcounter{enumi}{-1}
+\item \textbf{What keeps it running.} The Ocean's flow powers the dynamo; the
+dynamo keeps the plexus running and sustains the field that joins the
+electron's two hands. The flow's left twist is the twist every build carries.
+
+\item \textbf{Reclaiming.} The electron just made is taken down, with a right
+twist and the opposite books: unmade. The plexus law writes it as the backward
+solution of the same wave law, and backward means unmade
+(Section~\ref{sec:timemade}). It is not the build run in reverse: the build
+makes, and the reclaiming unmakes.
+
+\item \textbf{Handed forward.} Its energy and its motion are handed forward to
+the build.
+
+\item \textbf{Building.} The one build at its place rebuilds the plexus there
+as a whole, every kind of wave together, connected to the plexus beyond. The
+electron is built in it, with a left twist, on its own kind's wave, from what
+it carries and what is at that place: the plexus's waves there, the load, and
+the record arriving from others, here the record of the trap's currents.
+
+\item \textbf{The build meets its own reclaiming.} The two match exactly; the
+reclaiming stays hidden.
+
+\item \textbf{The motion is part of the build.} It is rebuilt a little farther
+along its path. The record of the trap's currents, their charge's part carried
+by light through the plexus at the one speed, differs a little from one side
+of the electron to the other. Its build takes in what has arrived at each part
+of it, so it is made a little differently on one side than the other, and it
+is rebuilt turned: it circles. Its half-angle wave also turns about the field;
+that is the turning of its magnet. The ratio of the two rates is $g/2$.
+
+\item \textbf{The loan.} Its build needs more than the electron carries, and
+borrows the rest from the Ocean next to it, and returns it. For the Earth the loan is its binding energy; for one electron it is what
+the light of step~9 needs, about a fifth of the electron's own energy.
+
+\item \textbf{Slower where there is more to rebuild.} The electron's own share
+is far too small to matter, about $3.5 \times 10^{-45}$ at $386$~fm. The Earth's slows
+its circling and the turning of its magnet alike, so their ratio, the measured
+magnet, does not change.
+
+\item \textbf{The surroundings are rebuilt with everything it carries.} Its
+energy sets the clocks' slowing, its motion the tilt, its pushes the rulers,
+and its charge the light around it, made in the one build at its place.
+
+\item \textbf{Light in its rebuild.} \textbf{[Candidate]} A free electron
+cannot lay down light that leaves: with its energy and motion handed forward,
+it would need more than it has. Within the one build at its place, the
+electron's build lays light down, and that light is then made by a second build,
+its own, while the electron's build goes on; the electron takes the light up
+again before it leaves. Until then the two builds need more than the electron
+carries, and the loan covers it, returned when the light is taken up. However
+many times light is laid down before it is taken up, the step is the same. The light at its place can likewise open into a build and a reclaiming of a charged kind, the electron's above all, that do not belong together, and close
+again, the loan covering it. Each build still meets its own reclaiming
+exactly. This is what makes the electron's magnet slightly stronger than the
+two laws alone give (Section~\ref{sec:electronlight}).
+
+\item \textbf{The record spreads at the one speed.} What it has just been, its
+energy, motion and pushes, and its charge's part, spreads outward through the
+plexus at $c_s$, aimed at where it is now.
+
+\item \textbf{Others rebuild themselves reading it.} The builds of the trap's
+electrodes, and of anything else near it, take in the electron's record where
+it arrives at each of their parts, and are made a little differently where it
+differs. Nothing reaches across.
+
+\item \textbf{The loan is returned, and the electron just built is the one
+reclaimed next.}
+\end{enumerate}
+
+\subsection{Under other conditions}
+
+\begin{itemize}
+\item \emph{Near a neutron star.} At the surface of one of $1.4$ solar masses
+and $12$~km, a far clock counts the electron rebuilt about $19$ percent fewer
+times. A clock beside it counts the same as anywhere.
+\item \emph{Travelling near the one speed.} At $0.99$ of it, a clock it passes
+counts it rebuilt $86$ percent fewer times; at the one speed nothing would
+remain to circulate, so no pattern reaches it (Section~\ref{sec:onespeed}).
+\item \emph{At a black hole's point of no return.} Seen from afar no more time
+is made there, and the count falls to zero. On its own clock the electron
+notices nothing as it crosses (Section~\ref{sec:blackholes}).
+\item \emph{In a collapsed core.} Each kind's lowest energy is set by the
+dynamo's field where the pattern is; if the core's state weakens that field,
+the electron's kind is no longer held there and dissolves into coherent waves.
+Whether compression strengthens or weakens it is not known
+(Section~\ref{sec:lawopen}).
+\item \emph{At the end of a beat.} The dynamo can no longer hold the electron's
+kind, and the electron can no longer form (Appendix~\ref{sec:beatrebuild}).
+\item \emph{In another beat.} The electron's mass belongs to the beat; another
+beat's may match or may not.
+\end{itemize}
+
+\subsection{What this account settles and what remains open}
+
+It settles that the electron is rebuilt as every pattern is, in the one build
+at its place, with the light at its place made in the same build; that its
+measured magnet is set by two of its own rates and so not by where it is or
+how it travels; and that nothing reaches the measured precision except the changes of step~9 and the small part the strong and weak carriers add, which together give the magnet as
+$1.001\,159\,652\,180\,20$, against the measured $1.001\,159\,652\,180\,59$
+(Section~\ref{sec:electronlight}). Open: how a build takes in a record across a
+body; and that the electron responds as a point to probes far finer than
+$386$~fm (Section~\ref{sec:lawopen}).
+
+"""
+
 # --- Appendix A -------------------------------------------------------------
 # One source for both PDFs: the paper takes this text as its Appendix A part,
 # and the standalone appendix is generated from the same text after the paper
@@ -7522,22 +7749,30 @@ pattern does, across the point of no return; each place's build produces the
 Ocean there, so nothing is carried in and nothing piles up.
 
 \item \textbf{Reclaiming and stripping.} Every part of the circulation just made
-is taken down, with a right twist. For any confined pattern that has fallen
-across the point of no return, this reclaiming is also its stripping. As the
-load rises and tides steepen across an infalling body, the pattern's form, its
-kind, its version, its lepton or baryon count, and its circulation sense
-(whether it entered as a build of matter or a reclaiming of antimatter) are
-unmade without annihilation. The black hole is the one setting in the Ocean
-where the matter/antimatter distinction is undone without a build meeting its
-partner.
+is taken down, with a right twist. A confined pattern that has fallen across the
+point of no return is reclaimed as it has been at every moment of its
+existence; what is new is that no build makes it into its pattern again. As the
+load rises and tides steepen across an infalling body, its form, its kind, its
+version, its lepton or baryon count, and its circulation sense (whether it
+entered as a build of matter or a reclaiming of antimatter) are not made again,
+and so are undone without annihilation. This is its stripping. The black hole is
+the one setting in the Ocean where the matter/antimatter distinction is undone
+without a build meeting its partner.
 
 \item \textbf{Handed forward.} What the reclaiming takes down supplies the
 build. Only the conserved carried quantities that couple to the Ocean's
 long-range state --- total energy (mass $M$), net circulation (spin $J$), and
 electric charge ($Q$, whose long-range field in the Ocean must be the plexus
 that carries light) --- are handed forward to the outside record, as the no-hair
-theorem requires. The fine-grained state is never destroyed; it is handed
-forward into the interior flow while the fallen patterns are scrambled.
+theorem requires; the hole's re-made state, its clocks, tilt and rulers, carries
+them. What is left is the pattern's fine-grained state: what each reclaiming
+has handed forward to the next build for the whole of the pattern's existence,
+less its surroundings and what goes to the hole. It was never separate from the
+Ocean's fine-grained state; it is part of the Ocean's one state, which stays
+connected across the hole (Step~0), and it is never destroyed
+(Section~\ref{sec:preservation}). No build makes it into its pattern again; it
+is handed forward with the interior flow while the fallen patterns are
+scrambled.
 
 \item \textbf{Building.} Each part of the circulation is built, with a left
 twist, on the plexus. Outside the core, no confined patterns belong to the black
@@ -7557,7 +7792,10 @@ from a region comparable in size to the hole (with a typical wavelength about
 eighty times the horizon radius), cold (about $1.4\times 10^{-14}\text{ K}$ for
 Sagittarius~A*, and reduced further by spin), shedding angular momentum faster
 than energy, and returning the hole's energy and state to the Ocean over
-immense times.
+immense times. The state never left the Ocean: what returns is the fallen
+patterns' fine-grained state becoming readable again by builds outside the hole.
+\textbf{[Open]} How what leaves at the edge does that is not yet derived
+(Section~\ref{sec:traveller}).
 
 \item \textbf{The motion is part of the build.} Outside the point of no return,
 the net circulation of the Ocean within the hole is handed forward in each rebuild as a
@@ -7716,9 +7954,10 @@ to pack quantized vortices together, preserving the stiffness measurement
 requires ($a \lesssim 10^{-23}$).
 \item \textbf{Unitarity and the no-hair theorem coexist in Step 1 and Step 2.}
 Stripping is not the destruction of fine-grained state. It is the reclaiming of
-confined plexus patterns scrambled by the tide and the load, handing only the
-conserved quantities ($M, J, Q$) to the outside record while carrying the
-fine-grained state through the core turnaround (Step 9) and the pairs at the point of no return (Step 4).
+confined patterns, as at every moment, with no build making them into their
+patterns again: the conserved quantities ($M, J, Q$) go to the outside record,
+and the fine-grained state, part of the Ocean's one state throughout, passes
+through the core turnaround (Step 9) and becomes readable again at the point of no return (Step 4).
 \item \textbf{Two open tasks from Section~\ref{sec:program} govern the exact
 interior and near-horizon profile.} First, while the isotropic rules
 $\nabla \cdot (\psi^2 \nabla U) = 0$ and $\nabla^2 \psi = 0$ give the exact
@@ -7750,6 +7989,7 @@ PART_STARTS = [
     ("Appendix A", r"\appendix"),
     ("Appendix B", r"\section{The Rebuild of the Milky Way's Eddy}\label{sec:eddyrebuild}"),
     ("Appendix C", r"\section{The Rebuild across a Change of Beat}\label{sec:beatrebuild}"),
+    ("Appendix D", r"\section{The Rebuild of One Electron}\label{sec:electronrebuild}"),
     ("References", r"\begin{thebibliography}{99}"),
 ]
 
@@ -7778,7 +8018,10 @@ def split_parts(body: str):
         elif line.startswith(r"\section{The Rebuild across a Change of Beat}"):
             starts.append(("Appendix C",
                            idx - 1 if lines[idx - 1] == r"\clearpage" else idx))
-        elif line.startswith(r"\section{") and starts[-1][0] not in ("Appendix A", "Appendix B", "Appendix C"):
+        elif line.startswith(r"\section{The Rebuild of One Electron}"):
+            starts.append(("Appendix D",
+                           idx - 1 if lines[idx - 1] == r"\clearpage" else idx))
+        elif line.startswith(r"\section{") and starts[-1][0] not in ("Appendix A", "Appendix B", "Appendix C", "Appendix D"):
             sec += 1
             # a section set to open a fresh page opens its part at the break
             starts.append((f"§{sec}",
@@ -7815,6 +8058,7 @@ def part_title(label: str, text: str) -> str:
             "Appendix A": "The Rebuild of a Spinning Black Hole",
             "Appendix B": "The Rebuild of the Milky Way's Eddy",
             "Appendix C": "The Rebuild across a Change of Beat",
+            "Appendix D": "The Rebuild of One Electron",
             "References": "References"}[label]
 
 
@@ -7824,7 +8068,8 @@ def build_document():
     body = (BODY.replace("@@NPARTS@@", str(nparts))
             .replace("@@APPENDIX_A@@", APPENDIX_A)
             .replace("@@APPENDIX_B@@", APPENDIX_B)
-            .replace("@@APPENDIX_C@@", APPENDIX_C))
+            .replace("@@APPENDIX_C@@", APPENDIX_C)
+            .replace("@@APPENDIX_D@@", APPENDIX_D))
     parts, head, tail = split_parts(body)
     rows, hashes, out = [], [], [head]
     for k, (label, text) in enumerate(parts):

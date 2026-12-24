@@ -1,6 +1,6 @@
-# Math check, version 3.20
+# Math check, version 3.21
 
-113 checks: 112 pass, 1 note, 0 fail.
+116 checks: 115 pass, 1 note, 0 fail.
 
 | Status | Where | Kind | Check | Result |
 |---|---|---|---|---|
@@ -32,6 +32,9 @@
 | PASS | §11.9, Eq. (38) with Eq. (6) | CONSISTENCY | With u = -grad(theta)/mu, the phase of Eq. (38) gives a flow forward in time and inward at every radius | future-directed inflow at r = 10M, 3M, 2.2M, 2.01M |
 | PASS | §2.5, Eq. (10) | FORMULA | n = 1 + 2GM/(rc^2) bends light by 4GM/(bc^2), twice the slowing-only value | deflection 4.000000 GM/(b c^2) |
 | PASS | §7.5, Eq. (25) | NUMBER | hbar c / 0.511 MeV = 386 femtometers | 386.16 fm |
+| PASS | §12.11, Appendix D | NUMBER | The electron's magnet: light once, light opening into a pair and light twice (worked in electron/), then the published sums for three to five times and the strong and weak carriers' share, give 1.001 159 652 180 20(9) with rubidium's strength of charge and ...181 55(23) with cesium's, 2.4 and 3.6 combined errors from the measured ...180 59(13); of it 2.75e-12 is pairs of the muon's and tau's kinds | of it 2.748e-12 from the muon's and tau's kinds; g/2 - 1 = 1.15965218019721e-03 +- 9.4e-14, -2.4 combined errors; cesium 1.15965218154915e-03 +- 2.3e-13, +3.6 |
+| PASS | §12.11 | NUMBER | Light off light: 79 nb against ATLAS 2021's 120 +- 22 (1.9 of its errors) and 95 nb against CMS 2025's 107 +- 27 (0.4); read from electron/light_off_light.json (light_off_light.py) | ATLAS 79.35 nb, 1.9 errors; CMS 94.74 nb, 0.45 errors |
+| PASS | §12.11, Appendix D | NUMBER | The electron's loan, (3 alpha/2 pi) ln(stop) plus its constant (electron/electron_loan.py): 95 keV, 0.19 of its energy, 91 and 99 keV for a dent costing ten times less and more; the electron rebuilt 1.236e20 times a second, slower by 7.0e-10, 2.1e-6 and 4.9e-9 by the three far clocks named; its own share 3.5e-45 at 386 fm | loan 94.9 keV (90.8 to 99.0); 1.236e+20 a second; slower by 7e-10, 2.1e-06, 4.9e-09 |
 | PASS | §13.2(3), Eq. (41) | NUMBER | alpha_G = G m_e^2/(hbar c) = (l_P/xi_0)^2 ~ 1.75e-45 | 1.7518e-45; (l_P/xi_0)^2 = 1.7518e-45 |
 | PASS | §13.2(3) | NUMBER | Planck length ~1.6e-35 m, about 1e22 below the electron's localization length xi_e | l_P = 1.616e-35 m; xi_0/l_P = 2.39e+22 |
 | PASS | Preface | NUMBER | Electric force between two electrons ~4e42 times their gravity | 4.166e+42 |
@@ -94,10 +97,10 @@
 | PASS | §12.7 | FORMULA | Under the build's law the settled Ocean's L_X = v^2 + s vanishes (s = -v^2): the phase carries no wave of its own | L_X = 5.6e-11 in the settled Ocean |
 | PASS | §13.2 | CONSISTENCY | Open Items list only what is open: the varying-m_e item (stated in §7), the rotation item (now in §12.4) and the stability item (now in §12.7, Health) are not in §13.2; every item reference resolves through a label | removed from 13.2: True; bare numbered references left: 0; §7 states the m_e result: True |
 | PASS | §12.7, Health | CONSISTENCY | Where the settled Ocean's fall lines meet the phase keeps one value; inside a single static mass they meet only at the center, arriving at the central escape speed (Earth, two-layer model: 14.7 km/s; surface 11.2), with the phase continuous there (a cone point) | inflow at the center 14.7 km/s, at the surface 11.2 km/s; phase offset center to surface 9.50e-07 s (finite); near the center theta grows as v0 /x//c^2 (ratio 1.000000) |
-| PASS | Preface, §13.1, §14, §15 | CONSISTENCY | What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list, in the same order; every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong | preface 3: ['The measured vacuum', 'The scale gap', "The settled Ocean's pressure"]; §13.1 3; §14 decisive 3; same order in all three: True; §13.1 fields complete: True; §15 3 predictions, fields complete: True |
+| PASS | Preface, §13.1, §14, §15 | CONSISTENCY | What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list, the first two in the same order (§14 is in dependency order); every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong | preface 2: ['The light elements', 'The scale gap']; §13.1 2; §14 decisive 2; same list, and same order in the first two: True; §13.1 fields complete: True; §15 3 predictions, fields complete: True |
 | PASS | whole paper | CONSISTENCY | Every \eqref and \ref has a \label; every \cite has a \bibitem | missing labels []; missing bibitems []; never cited [] |
 | PASS | bibliography | CONSISTENCY | Bibliography is in first-citation order (as 3.10 states) | in order |
-| PASS | preface | CONSISTENCY | The count in 'N revisions have followed' equals the number of revision entries | 17 entries (in order, last: the seventeenth); the sentence says Seventeen |
+| PASS | preface | CONSISTENCY | The count in 'N revisions have followed' equals the number of revision entries | 18 entries (in order, last: the eighteenth); the sentence says Eighteen |
 | PASS | whole paper | CONSISTENCY | Settled wording: phrases that go against the paper's own physics do not come back | none present |
 | PASS | whole paper | CONSISTENCY | Healing length stated consistently as 386 femtometers | values found: ['386'] (5 occurrences) |
 | PASS | §11.6, §11.7, §11.8 | CONSISTENCY | Symbol U is the rate of clocks only; the slowing is u (§11.6, Eq. 36); bold u is not reused for travel | U is the clock rate (§11.6-11.7); u the slowing; bold V the travel |
