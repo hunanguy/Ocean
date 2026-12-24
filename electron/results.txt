@@ -1,0 +1,95 @@
+What the scripts in this folder printed for version 3.21 (Python 3.13, numpy 2.5, scipy 1.18, mpmath 1.3, python-flint 0.9).
+
+$ python3 two_laws_alone.py
+A. change under a local turning: without light 2.38e-01, with light 1.13e-14
+B. one electron in an even magnetic field
+ field_b  added_direct_term  g_half_minus_1_electron  g_half_minus_1_backward_solution  levels_vs_exact
+   0.001            0.00000             4.447548e-13                      4.447548e-13     4.440892e-16
+   0.001            0.00116             1.161739e-03                      1.161739e-03              NaN
+   0.100            0.00000             4.553680e-14                      2.023858e-14     3.996803e-15
+   0.100            0.00116             1.321623e-03                      1.321623e-03              NaN
+
+$ python3 light_once.py
+the electron's waves solve the half-angle-wave law to 3e-15
+light's waves stopped at k =  50 electron energies: excess 1.1613321954e-03, short of alpha/2pi by 6.68e-05 of it
+light's waves stopped at k = 100 electron energies: excess 1.1613902543e-03, short of alpha/2pi by 1.68e-05 of it
+light's waves stopped at k = 200 electron energies: excess 1.1614047712e-03, short of alpha/2pi by 4.27e-06 of it
+light's waves stopped at k = 400 electron energies: excess 1.1614084005e-03, short of alpha/2pi by 1.15e-06 of it
+the shortfall times k^2 is 0.167, 0.168, 0.171, 0.183: it falls as 1/k^2, and the sum settles at alpha/2pi = 1.1614097319e-03
+g/2 with light laid down once: 1.001161410
+at the dent's width, k = 8.36e+22, the stop would change the magnet by 3e-50
+
+$ python3 light_opens_into_a_pair.py
+light at s =   4.5: how often it is a pair, summed 26.000000; exact 4s(1 + 2/s) = 26.000000
+light at s =  10.0: how often it is a pair, summed 48.000000; exact 4s(1 + 2/s) = 48.000000
+light at s = 100.0: how often it is a pair, summed 408.000000; exact 4s(1 + 2/s) = 408.000000
+light opening into a pair of the electron's kind adds 8.463682e-08
+
+$ python3 light_twice.py
+checks of the magnet reading: want 0, -1, 1: {} {(0, 0, 0, 0, 0): -1} {(0, 0, 0, 0, 0): 1}
+xi = 0  coefficient -0.3441663874382968
+xi = 1  coefficient -0.3441663874382968
+xi = -3/2  coefficient -0.3441663874382968
+light once                   0.0011614097318519
+light opening into a pair    8.4641331860376e-8
+light twice                  -1.8569463915735e-6
+sum                          0.0011596374267922
+measured                     0.00115965218059
+sum - measured               -1.4753797829927e-8
+
+$ python3 every_depth.py
+depth two: ours -0.328478965579, published -0.328478965579
+rubidium recoil (Morel 2020) 1/137.035999206
+   after depth 1   g/2 = 1.001161409731852   minus measured 1.76e-6
+   after depth 2   g/2 = 1.001159637429606   minus measured -1.48e-8
+   after depth 3   g/2 = 1.001159652233717   minus measured 5.31e-11
+   after depth 4   g/2 = 1.001159652178076   minus measured -2.51e-12
+   after depth 5   g/2 = 1.001159652178474   minus measured -2.12e-12
+   whole            g/2 = 1.001159652180197 +- 9.4e-14   minus measured -3.93e-13, -2.4 combined errors
+cesium recoil (Parker 2018) 1/137.035999046
+   after depth 1   g/2 = 1.001161409733208   minus measured 1.76e-6
+   after depth 2   g/2 = 1.001159637430958   minus measured -1.47e-8
+   after depth 3   g/2 = 1.001159652235069   minus measured 5.45e-11
+   after depth 4   g/2 = 1.001159652179428   minus measured -1.16e-12
+   after depth 5   g/2 = 1.001159652179826   minus measured -7.64e-13
+   whole            g/2 = 1.001159652181549 +- 2.3e-13   minus measured 9.59e-13, 3.6 combined errors
+
+$ python3 electron_loan.py
+waves stopped at k = 1e+04: loan 0.033925 of the electron's energy; less (3 alpha/2pi) ln k, 0.00183437
+waves stopped at k = 1e+08: loan 0.066016 of the electron's energy; less (3 alpha/2pi) ln k, 0.00183437
+waves stopped at k = 1e+12: loan 0.098107 of the electron's energy; less (3 alpha/2pi) ln k, 0.00183437
+waves stopped at k = 1e+16: loan 0.130198 of the electron's energy; less (3 alpha/2pi) ln k, 0.00183437
+dent of  0.35 Planck energies (costing ten times less), k = 8.36e+21: loan 0.1777 of its energy, 90.8 keV
+dent of  3.50 Planck energies (as the paper takes it), k = 8.36e+22: loan 0.1857 of its energy, 94.9 keV
+dent of 35.00 Planck energies (costing ten times more), k = 8.36e+23: loan 0.1938 of its energy, 99.0 keV
+
+$ python3 light_off_light.py
+1. our own sums against the closed form (sum over all twists of |amplitude|^2)
+   s/m^2 =  2.000  t/s = -0.30   ours 3.815677514   closed form 3.815677514   differ by 5e-12
+   s/m^2 =  3.333  t/s = -0.20   ours 58.45242819   closed form 58.45242819   differ by 5e-12
+   s/m^2 = 10.000  t/s = -0.50   ours 1259.235339   closed form 1259.235339   differ by 1e-12
+   s/m^2 =  6.000  t/s = -0.05   ours 978.7859085   closed form 978.7859085   differ by 4e-14
+   s/m^2 = 50.000  t/s = -0.30   ours 3096.301372   closed form 3096.301372   differ by 3e-12
+   far below the electron's threshold, over the exact limit 973 a^4 w^6/(10125 pi m^8): 1.00009
+2. light off light in lead passing lead, nanobarns
+   ATLAS 2019  calculated  50.6   measured    78 +- 15   apart by 1.8 of the measurement's errors
+   ATLAS 2021  calculated  79.3   measured   120 +- 22   apart by 1.9 of the measurement's errors
+   CMS 2025    calculated  94.7   measured   107 +- 27   apart by 0.4 of the measurement's errors
+   electron pairs, CMS cuts: 296 microbarns before any light the pair gives off
+
+$ python3 one_electron_numbers.py
+HOW OFTEN IT IS REBUILT: once per rhythm, 1.236e+20 times a second on a clock beside it
+  the Earth's share at its surface 1.39e-09; a far clock counts fewer by 7e-10
+  at the Sun's surface, fewer by 2.1e-06
+  a clock it passes, going round the Sun with the Earth, fewer by 4.9e-09
+  at a neutron star of 1.4 suns and 12 km, 19 percent fewer
+  passing at 0.99 of the one speed, 86 percent fewer
+  its own share at 386 fm: 3.5e-45
+WHAT ELSE REACHES ITS MAGNET (measured to 1.3e-13)
+  the stop at the dent's width: what is left out falls as 0.18/k^2 (light_once.py), k = 8.36e+22: 3e-50
+    stopped smoothly instead, a third of (alpha/pi)/k^2: 1.1e-49
+  gravity's own share, of the order of G m^2/(hbar c) over 2 pi: 3e-46
+  the amount's ripple at the dent, taken at charge's full strength, of the order of (alpha/pi)(m/dent)^2: 3e-49
+  a build against its own reclaiming: below 1e-45 each rebuild (Section 12.3, step 4)
+  the Earth's load slows its circling and the turning of its magnet alike, so their ratio does not change
+

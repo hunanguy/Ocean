@@ -1,0 +1,17 @@
+{
+ "ATLAS 2019": {
+  "calculated_nb": 50.55,
+  "measured_nb": 78,
+  "measured_error_nb": 15.07
+ },
+ "ATLAS 2021": {
+  "calculated_nb": 79.35,
+  "measured_nb": 120,
+  "measured_error_nb": 21.77
+ },
+ "CMS 2025": {
+  "calculated_nb": 94.74,
+  "measured_nb": 107,
+  "measured_error_nb": 27.29
+ }
+}

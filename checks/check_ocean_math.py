@@ -50,7 +50,7 @@ class Paper:
     def __init__(self, path):
         spec = importlib.util.spec_from_file_location("ocean_build", path)
         mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
-        body = mod.BODY.replace("@@APPENDIX_A@@", getattr(mod, "APPENDIX_A", "")).replace("@@APPENDIX_B@@", getattr(mod, "APPENDIX_B", "")).replace("@@APPENDIX_C@@", getattr(mod, "APPENDIX_C", ""))
+        body = mod.BODY.replace("@@APPENDIX_A@@", getattr(mod, "APPENDIX_A", "")).replace("@@APPENDIX_B@@", getattr(mod, "APPENDIX_B", "")).replace("@@APPENDIX_C@@", getattr(mod, "APPENDIX_C", "")).replace("@@APPENDIX_D@@", getattr(mod, "APPENDIX_D", ""))
         self.body = body; self.n = norm(body); self.version = mod.VERSION
     def has(self, anchor): return norm(anchor) in self.n
 
@@ -498,6 +498,38 @@ def _():
 def _():
     xi = hbar*c/(0.51099895*MeV)
     return verdict(close(xi*1e15, 386, 0.002), f"{xi*1e15:.2f} fm")
+
+@check("§12.11, Appendix D", "NUMBER", "The electron's magnet: light once, light opening into a pair and light twice (worked in electron/), then the published sums for three to five times and the strong and weak carriers' share, give 1.001 159 652 180 20(9) with rubidium's strength of charge and ...181 55(23) with cesium's, 2.4 and 3.6 combined errors from the measured ...180 59(13); of it 2.75e-12 is pairs of the muon's and tau's kinds",
+       anchor=r"$g/2 = 1.001\,159\,652\,180\,20(9)$, against the measured $1.001\,159\,652\,180\,59(13)$: apart by $4$ parts in $10^{13}$, $2.4$ times the combined error")
+def _():
+    twice, pair = -0.3441663874383, 119/36 - math.pi**2/3
+    co = (.5, twice + pair + 5.1973868e-7 + 1.8379e-9, 1.181234017, -1.91132213891, 5.891 - .00382); meas, um = 1.15965218059e-3, 1.3e-13; out = []
+    for ai, ui in ((137.035999206, 1.1e-8), (137.035999046, 2.7e-8)):
+        x = 1/ai/math.pi; part = [cc*x**(n+1) for n, cc in enumerate(co)]; a = sum(part) + 1.693e-12 + .0305e-12
+        e = math.sqrt((a*ui/ai)**2 + (.061*x**5)**2 + 1.2e-14**2); out.append((a, e, (a-meas)/math.hypot(e, um), part))
+    (a, e, k, p), (a2, e2, k2, _p) = out
+    ok = (abs(p[0]-1.161410e-3) < 5e-10 and abs(p[0]+p[1]-1.159637e-3) < 5e-10 and abs(sum(p)-1.15965217847e-3) < 6e-15 and abs(a-1.15965218020e-3) < 6e-15
+          and round(e*1e14) == 9 and abs(k+2.4) < .1 and abs(a2-1.15965218155e-3) < 6e-15 and round(e2*1e14) == 23 and abs(k2-3.6) < .1)
+    x = 1/137.035999206/math.pi; heavy = sum((cc-ce)*x**(n+1) for n, (cc, ce) in enumerate(zip(co, (.5, twice + pair, 1.181241456587, -1.912245764, 5.891)))); ok = ok and round(heavy*1e14) == 275
+    return verdict(ok, f"of it {heavy:.3e} from the muon's and tau's kinds; g/2 - 1 = {a:.14e} +- {e:.1e}, {k:+.1f} combined errors; cesium {a2:.14e} +- {e2:.1e}, {k2:+.1f}")
+
+@check("§12.11", "NUMBER", "Light off light: 79 nb against ATLAS 2021's 120 +- 22 (1.9 of its errors) and 95 nb against CMS 2025's 107 +- 27 (0.4); read from electron/light_off_light.json (light_off_light.py)",
+       anchor=r"It gives $79$ nanobarns where ATLAS measures $120 \pm 22$")
+def _():
+    import json as _json
+    R = _json.load(open(Path(__file__).resolve().parent.parent / "electron" / "light_off_light.json")); A, M = R["ATLAS 2021"], R["CMS 2025"]
+    f = lambda r: (r["measured_nb"]-r["calculated_nb"])/r["measured_error_nb"]
+    ok = round(A["calculated_nb"]) == 79 and round(M["calculated_nb"]) == 95 and round(A["measured_error_nb"]) == 22 and round(M["measured_error_nb"]) == 27 and abs(f(A)-1.9) < .06 and abs(f(M)-.4) < .06
+    return verdict(ok, f"ATLAS {A['calculated_nb']} nb, {f(A):.1f} errors; CMS {M['calculated_nb']} nb, {f(M):.2f} errors")
+
+@check("§12.11, Appendix D", "NUMBER", "The electron's loan, (3 alpha/2 pi) ln(stop) plus its constant (electron/electron_loan.py): 95 keV, 0.19 of its energy, 91 and 99 keV for a dent costing ten times less and more; the electron rebuilt 1.236e20 times a second, slower by 7.0e-10, 2.1e-6 and 4.9e-9 by the three far clocks named; its own share 3.5e-45 at 386 fm",
+       anchor=r"about $95$~keV, $0.19$ of its own energy")
+def _():
+    al, me = 1/137.035999206, 510.99895; loan = lambda x: 3*al/(2*math.pi)*math.log(x*1.220890e28/.51099895e6) + .00183437
+    L = [loan(x)*me for x in (.35, 3.5, 35.)]; rate = 9.1093837015e-31*c*c/6.62607015e-34
+    s = [1-math.sqrt(1-2*G*M/(c*c*r)) for M, r in ((5.9722e24, 6.371e6), (1.98841e30, 6.957e8))] + [1-math.sqrt(1-(29.78e3/c)**2)]
+    ok = [round(v) for v in L] == [91, 95, 99] and round(loan(3.5), 2) == .19 and close(rate, 1.236e20, 1e-3) and close(s[0], 7.0e-10, .01) and close(s[1], 2.1e-6, .02) and close(s[2], 4.9e-9, .01) and close(2*G*9.1093837015e-31/(c*c*3.8615927e-13), 3.5e-45, .01)
+    return verdict(ok, f"loan {L[1]:.1f} keV ({L[0]:.1f} to {L[2]:.1f}); {rate:.4g} a second; slower by {s[0]:.2g}, {s[1]:.2g}, {s[2]:.2g}")
 
 @check("§13.2(3), Eq. (41)", "NUMBER", "alpha_G = G m_e^2/(hbar c) = (l_P/xi_0)^2 ~ 1.75e-45",
        anchor=r"\;\approx\; 1.75 \times 10^{-45},")
@@ -1336,7 +1368,7 @@ def _():
     return verdict(ok, f"inflow at the center {v[0]/1e3:.1f} km/s, at the surface {v[i]/1e3:.1f} km/s; phase offset center to surface {f[i]-f[0]:.2e} s (finite); near the center theta grows as v0 |x|/c^2 (ratio {cone:.6f})")
 
 @check("Preface, §13.1, §14, §15", "CONSISTENCY",
-       "What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list, in the same order; every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong")
+       "What would kill it: the preface's entries, §13.1's items and §14's decisive items are the same list, the first two in the same order (§14 is in dependency order); every §13.1 item says what is open, what to do, what settles it and what fails it; every §15 prediction says its test, what settles it and what would show it wrong")
 def _():
     b = PAPER.body
     i0 = b.index(r"\subsection*{What would kill it}"); i1 = b.index(r"\paragraph{Conventions.}")
@@ -1351,9 +1383,9 @@ def _():
     l0 = b.index(r"\label{sec:program}"); dec = b[l0:k0].count(r"\emph{(decisive)}") - 1   # minus the definition sentence
     decn = re.findall(r"\\item \\textbf\{([^}]+?)\}\s*\\emph\{\(decisive\)\}", b[l0:k0])
     match = len(pref) == len(names) and all(any(n.startswith(pn) for n in names) for pn in pref)
-    same_order = pref == names == decn
+    same_order = pref == names and sorted(names) == sorted(decn)
     ok = match and same_order and fields_ok and pred_ok and dec == len(names)
-    return verdict(ok, f"preface {len(pref)}: {pref}; §13.1 {len(names)}; §14 decisive {dec}; same order in all three: {same_order}; §13.1 fields complete: {fields_ok}; §15 {len(preds)} predictions, fields complete: {pred_ok}")
+    return verdict(ok, f"preface {len(pref)}: {pref}; §13.1 {len(names)}; §14 decisive {dec}; same list, and same order in the first two: {same_order}; §13.1 fields complete: {fields_ok}; §15 {len(preds)} predictions, fields complete: {pred_ok}")
 
 @check("whole paper", "CONSISTENCY", "Every \\eqref and \\ref has a \\label; every \\cite has a \\bibitem")
 def _():
@@ -1381,9 +1413,9 @@ def _():
 @check("preface", "CONSISTENCY", "The count in 'N revisions have followed' equals the number of revision entries")
 def _():
     words = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
-             "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth"]
+             "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth", "eighteenth"]
     cards = ["One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
-             "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen"]
+             "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen"]
     entries = re.findall(r"\\textbf\{The (\w+)\}", PAPER.body)
     entries = [e for e in entries if e in words]
     m = re.search(r"(\w+) revisions have followed", PAPER.body)
